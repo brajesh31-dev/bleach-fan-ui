@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-ink-panel-collage",
+  "version": "0.1.0",
+  "description": "Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ink-panel-collage.css",
+    "ink-panel-collage.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "ink-panel-collage"
+  }
+}
