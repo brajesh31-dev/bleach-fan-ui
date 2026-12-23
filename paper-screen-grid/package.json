@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-paper-screen-grid",
+  "version": "0.1.0",
+  "description": "Preview a decorative paper-screen lattice with selectable row and column divisions and frame tone.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-screen-grid.css",
+    "paper-screen-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "paper-screen-grid"
+  }
+}
