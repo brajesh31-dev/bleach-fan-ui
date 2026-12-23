@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-school-library-list",
+  "version": "0.1.0",
+  "description": "Track fictional school library reading list progress, filtering by completion state.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-library-list.css",
+    "school-library-list.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "school-library-list"
+  }
+}
