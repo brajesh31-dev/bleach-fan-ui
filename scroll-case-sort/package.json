@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-scroll-case-sort",
+  "version": "0.1.0",
+  "description": "Order fictional scroll cases by title, reference number or displayed page count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scroll-case-sort.css",
+    "scroll-case-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "scroll-case-sort"
+  }
+}
