@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-school-bulletin",
+  "version": "0.1.0",
+  "description": "Compose a sample classroom notice with title, message and date and preview the printed notice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-bulletin.css",
+    "school-bulletin.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "school-bulletin"
+  }
+}
