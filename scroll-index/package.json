@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-scroll-index",
+  "version": "0.1.0",
+  "description": "Search a fictional collection of archive scroll records, filtering by archive section and reference number.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scroll-index.css",
+    "scroll-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "scroll-index"
+  }
+}
