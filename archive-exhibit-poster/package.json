@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-archive-exhibit-poster",
+  "version": "0.1.0",
+  "description": "Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "archive-exhibit-poster.css",
+    "archive-exhibit-poster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "archive-exhibit-poster"
+  }
+}
