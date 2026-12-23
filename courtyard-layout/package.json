@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-courtyard-layout",
+  "version": "0.1.0",
+  "description": "Place decorative lantern tokens across nine fictional exhibition spaces, remove tokens and count filled spaces. This is a paper diagram, not real event logistics.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "courtyard-layout.css",
+    "courtyard-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "courtyard-layout"
+  }
+}
