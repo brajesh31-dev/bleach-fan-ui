@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-calligraphy-card",
+  "version": "0.1.0",
+  "description": "Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "calligraphy-card.css",
+    "calligraphy-card.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "calligraphy-card"
+  }
+}
