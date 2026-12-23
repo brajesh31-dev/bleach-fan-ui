@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-classroom-desk-map",
+  "version": "0.1.0",
+  "description": "Assign fictional students to empty desks in a classroom chart, ensuring each student occupies at most one seat.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "classroom-desk-map.css",
+    "classroom-desk-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "classroom-desk-map"
+  }
+}
