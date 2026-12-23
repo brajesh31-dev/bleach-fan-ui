@@ -1,0 +1,51 @@
+{
+  "name": "@brajesh31-dev/bleach-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional peaceful spirit archive controls inspired by Bleach.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "archive-curator",
+    "scroll-index",
+    "scroll-case-sort",
+    "scroll-tags",
+    "archive-loan-desk",
+    "folio-bookmarks",
+    "shelf-labels",
+    "lantern-program",
+    "lantern-colors",
+    "courtyard-layout",
+    "butterfly-paper",
+    "garden-tile-pattern",
+    "courtyard-tea-tray",
+    "school-library-list",
+    "school-attendance",
+    "classroom-desk-map",
+    "school-bulletin",
+    "origami-supply-count",
+    "reflection-journal",
+    "calligraphy-card",
+    "ink-swatches",
+    "ink-panel-collage",
+    "butterfly-memory",
+    "paper-screen-grid",
+    "archive-exhibit-poster"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "archive",
+    "paper-craft",
+    "accessibility"
+  ]
+}
