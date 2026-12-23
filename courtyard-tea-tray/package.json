@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-courtyard-tea-tray",
+  "version": "0.1.0",
+  "description": "Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "courtyard-tea-tray.css",
+    "courtyard-tea-tray.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "courtyard-tea-tray"
+  }
+}
