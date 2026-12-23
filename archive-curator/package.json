@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-archive-curator",
+  "version": "0.1.0",
+  "description": "Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "archive-curator.css",
+    "archive-curator.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "archive-curator"
+  }
+}
