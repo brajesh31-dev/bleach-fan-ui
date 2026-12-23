@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-archive-loan-desk",
+  "version": "0.1.0",
+  "description": "Track fictional folio loans and returns with a one-copy availability limit for each title.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "archive-loan-desk.css",
+    "archive-loan-desk.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "archive-loan-desk"
+  }
+}
