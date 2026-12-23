@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-butterfly-paper",
+  "version": "0.1.0",
+  "description": "Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "butterfly-paper.css",
+    "butterfly-paper.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "butterfly-paper"
+  }
+}
