@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-lantern-program",
+  "version": "0.1.0",
+  "description": "Arrange an imaginary courtyard festival program in a sequence and preview the time slots.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-program.css",
+    "lantern-program.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "lantern-program"
+  }
+}
