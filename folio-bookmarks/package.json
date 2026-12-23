@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-folio-bookmarks",
+  "version": "0.1.0",
+  "description": "Save distinct numbered folio bookmarks with optional labels and sort them in page order.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folio-bookmarks.css",
+    "folio-bookmarks.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "folio-bookmarks"
+  }
+}
