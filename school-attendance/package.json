@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-school-attendance",
+  "version": "0.1.0",
+  "description": "Mark fictional class attendance and save a local attendance snapshot as JSON.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-attendance.css",
+    "school-attendance.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "school-attendance"
+  }
+}
