@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-garden-tile-pattern",
+  "version": "0.1.0",
+  "description": "Create an ornamental stepping-stone pattern on a decorative 4\u00d74 garden illustration with optional symmetrical pairs.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-tile-pattern.css",
+    "garden-tile-pattern.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "garden-tile-pattern"
+  }
+}
