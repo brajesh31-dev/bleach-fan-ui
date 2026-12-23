@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-ink-swatches",
+  "version": "0.1.0",
+  "description": "Design three transparent decorative ink swatches with an adjustable common opacity and editable colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ink-swatches.css",
+    "ink-swatches.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "ink-swatches"
+  }
+}
