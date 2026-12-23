@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-lantern-colors",
+  "version": "0.1.0",
+  "description": "Design an original stylized paper lantern with selectable paper color, trim and decorative label.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-colors.css",
+    "lantern-colors.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "lantern-colors"
+  }
+}
