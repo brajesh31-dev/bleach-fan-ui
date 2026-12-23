@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-origami-supply-count",
+  "version": "0.1.0",
+  "description": "Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "origami-supply-count.css",
+    "origami-supply-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "origami-supply-count"
+  }
+}
