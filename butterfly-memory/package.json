@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bleach-butterfly-memory",
+  "version": "0.1.0",
+  "description": "Match four pairs of original decorative archive motifs with keyboard controls and move counting.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "butterfly-memory.css",
+    "butterfly-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/bleach-fan-ui.git",
+    "directory": "butterfly-memory"
+  }
+}
