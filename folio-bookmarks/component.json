@@ -1,0 +1,18 @@
+{
+  "slug": "folio-bookmarks",
+  "title": "Folio Bookmarks",
+  "category": "Archive",
+  "description": "Save distinct numbered folio bookmarks with optional labels and sort them in page order.",
+  "package": "@brajesh31-dev/bleach-folio-bookmarks",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "folio-bookmarks.css",
+  "script": "folio-bookmarks.js",
+  "art": "assets/folio-bookmarks.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
