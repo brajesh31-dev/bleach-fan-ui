@@ -1,0 +1,21 @@
+{
+  "summary": "0/5 PRESENT",
+  "status": "",
+  "controls": {
+    "all": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "clear": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
