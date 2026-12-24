@@ -1,0 +1,18 @@
+{
+  "slug": "archive-loan-desk",
+  "title": "Archive Loan Desk",
+  "category": "Archive",
+  "description": "Track fictional folio loans and returns with a one-copy availability limit for each title.",
+  "package": "@brajesh31-dev/bleach-archive-loan-desk",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-loan-desk.css",
+  "script": "archive-loan-desk.js",
+  "art": "assets/archive-loan-desk.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
