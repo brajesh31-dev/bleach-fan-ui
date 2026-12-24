@@ -1,0 +1,35 @@
+{
+  "component": "school-bulletin",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "paper",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "title-out",
+      "tag": "h3",
+      "role": null
+    },
+    {
+      "id": "body-out",
+      "tag": "p",
+      "role": null
+    },
+    {
+      "id": "date-out",
+      "tag": "small",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
