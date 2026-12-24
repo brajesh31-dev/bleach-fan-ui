@@ -1,0 +1,21 @@
+{
+  "summary": "0 BOOKMARKS",
+  "status": "",
+  "controls": {
+    "page": {
+      "value": "12",
+      "checked": null,
+      "disabled": false
+    },
+    "label": {
+      "value": "Garden entry",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
