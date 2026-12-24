@@ -1,0 +1,81 @@
+{
+  "component": "lantern-program",
+  "controls": [
+    {
+      "id": "activity",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Activity",
+      "value": "Paper exhibition",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Paper exhibition",
+          "label": "Paper exhibition"
+        },
+        {
+          "value": "Tea table",
+          "label": "Tea table"
+        },
+        {
+          "value": "Garden songs",
+          "label": "Garden songs"
+        },
+        {
+          "value": "Lantern display",
+          "label": "Lantern display"
+        }
+      ]
+    },
+    {
+      "id": "slot",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Slot",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "1"
+        },
+        {
+          "value": "1",
+          "label": "2"
+        },
+        {
+          "value": "2",
+          "label": "3"
+        },
+        {
+          "value": "3",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "tag": "button",
+      "type": "submit",
+      "label": "Place activity",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
