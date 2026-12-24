@@ -1,0 +1,61 @@
+{
+  "component": "ink-swatches",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "type": "color",
+      "label": "Ink A",
+      "value": "#22202b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "type": "color",
+      "label": "Ink B",
+      "value": "#a93235",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "c",
+      "tag": "input",
+      "type": "color",
+      "label": "Ink C",
+      "value": "#9b79b6",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "alpha",
+      "tag": "input",
+      "type": "range",
+      "label": "Opacity",
+      "value": "80",
+      "checked": null,
+      "disabled": false,
+      "min": "10",
+      "max": "100",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
