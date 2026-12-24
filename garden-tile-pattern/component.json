@@ -1,0 +1,18 @@
+{
+  "slug": "garden-tile-pattern",
+  "title": "Garden Tile Pattern",
+  "category": "Courtyard",
+  "description": "Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs.",
+  "package": "@brajesh31-dev/bleach-garden-tile-pattern",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "garden-tile-pattern.css",
+  "script": "garden-tile-pattern.js",
+  "art": "assets/garden-tile-pattern.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
