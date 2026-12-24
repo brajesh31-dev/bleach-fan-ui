@@ -1,0 +1,16 @@
+{
+  "component": "ink-swatches",
+  "title": "Ink Swatches",
+  "description": "Set the common swatch opacity to 35 percent; each swatch updates simultaneously.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#alpha",
+      "value": "35"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "35% OPACITY"
+  }
+}
