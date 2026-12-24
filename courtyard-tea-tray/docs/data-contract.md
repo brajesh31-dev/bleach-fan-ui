@@ -1,18 +1,30 @@
-# Courtyard Tea Tray: data and state
+# Courtyard Tea Tray: DOM, state and data contract
 
-Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places.
+[Component](../README.md) · [Implementation](../courtyard-tea-tray.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0/6 CUPS**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Six zero-initialized places each hold a decoration code: 0 empty, 1 ink, 2 lavender, 3 ivory. Activation overwrites the selected index from Decoration; filled places display the 茶 glyph and a data-color value. The count measures nonzero cells, not how often they were clicked.
 
-- `#color` (select, Decoration); options: Ink, Lavender, Ivory, Empty
-- `#clear` (button, Clear arrangement)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#tray` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#color` | Decoration / select | 1; choices: Ink (`1`), Lavender (`2`), Ivory (`3`), Empty (`0`) |
+| `#clear` | Clear arrangement / button | — |
 
-The executable example expects `#summary` to become `2/6 CUPS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#tray` — div
+- `#status` — p, role=`status`
+
+The tray is a fictional ornament, not an order form, inventory of actual cups or drink preparation advice. Choosing a decoration without activating a slot does nothing. One cup token per slot; clearing the arrangement is not undoable within the UI.
+
+## Observable contract
+
+Initial fixture summary: `0/6 CUPS`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `2/6 CUPS`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
