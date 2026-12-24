@@ -32,6 +32,6 @@ Decorative imagery contributes atmosphere, while the actual controls expose beha
 
 ## Reporting a defect
 
-Use the [accessibility issue template](../.github/ISSUE_TEMPLATE/accessibility.yml), identify component/commit, source or package edition, browser/OS and assistive technology if appropriate, exact sequence, expected and actual focus/announcement/visible result. Include no personal data. Component-specific accessibility guides show the actual named controls and current verified behavior; use [the catalog](../README.md#component-catalog) to find one.
+Use the [accessibility issue template](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/ISSUE_TEMPLATE/accessibility.yml), identify component/commit, source or package edition, browser/OS and assistive technology if appropriate, exact sequence, expected and actual focus/announcement/visible result. Include no personal data. Component-specific accessibility guides show the actual named controls and current verified behavior; use [the catalog](../README.md#component-catalog) to find one.
 
 A fully verified fix requires meaningful regression and appropriate manual confirmation. The existence of this handbook and passing tests alone are not a guarantee of conformance.
