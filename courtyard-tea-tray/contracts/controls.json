@@ -1,0 +1,50 @@
+{
+  "component": "courtyard-tea-tray",
+  "controls": [
+    {
+      "id": "color",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Decoration",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1",
+          "label": "Ink"
+        },
+        {
+          "value": "2",
+          "label": "Lavender"
+        },
+        {
+          "value": "3",
+          "label": "Ivory"
+        },
+        {
+          "value": "0",
+          "label": "Empty"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear arrangement",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
