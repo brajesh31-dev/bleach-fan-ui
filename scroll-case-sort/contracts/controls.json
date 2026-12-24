@@ -1,0 +1,46 @@
+{
+  "component": "scroll-case-sort",
+  "controls": [
+    {
+      "id": "sort",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Sort",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Reference"
+        },
+        {
+          "value": "1",
+          "label": "Title"
+        },
+        {
+          "value": "2",
+          "label": "Page count"
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": false,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
