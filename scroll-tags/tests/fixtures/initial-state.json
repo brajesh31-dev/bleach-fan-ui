@@ -1,0 +1,21 @@
+{
+  "summary": "0 TAGS",
+  "status": "",
+  "controls": {
+    "tag": {
+      "value": "Garden",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
