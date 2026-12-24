@@ -1,0 +1,18 @@
+{
+  "slug": "shelf-labels",
+  "title": "Shelf Labels",
+  "category": "Archive",
+  "description": "Design a local set of printable shelf labels with prefix, quantity and separator choices.",
+  "package": "@brajesh31-dev/bleach-shelf-labels",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shelf-labels.css",
+  "script": "shelf-labels.js",
+  "art": "assets/shelf-labels.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
