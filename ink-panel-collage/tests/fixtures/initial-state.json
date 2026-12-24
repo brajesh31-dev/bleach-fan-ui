@@ -1,0 +1,21 @@
+{
+  "summary": "INK → IVORY → LAVENDER",
+  "status": "",
+  "controls": {
+    "panel": {
+      "value": "ink",
+      "checked": null,
+      "disabled": false
+    },
+    "front": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "alpha": {
+      "value": "100",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
