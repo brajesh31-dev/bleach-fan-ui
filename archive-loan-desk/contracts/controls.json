@@ -1,0 +1,73 @@
+{
+  "component": "archive-loan-desk",
+  "controls": [
+    {
+      "id": "folio",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Folio",
+      "value": "Moon archive",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Moon archive",
+          "label": "Moon archive"
+        },
+        {
+          "value": "Garden record",
+          "label": "Garden record"
+        },
+        {
+          "value": "Festival log",
+          "label": "Festival log"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Borrower",
+      "value": "Ichigo",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Ichigo",
+          "label": "Ichigo"
+        },
+        {
+          "value": "Rukia",
+          "label": "Rukia"
+        },
+        {
+          "value": "Orihime",
+          "label": "Orihime"
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "tag": "button",
+      "type": "submit",
+      "label": "Loan folio",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
