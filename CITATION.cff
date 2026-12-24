@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you reference the original software, please cite the repository and revision."
+title: "Bleach Fan UI — Spirit Archive"
+type: software
+authors:
+  - given-names: Brajesh
+    family-names: Kumar
+version: 0.1.0
+repository-code: "https://github.com/brajesh31-dev/bleach-fan-ui"
+url: "https://brajesh31-dev.github.io/bleach-fan-ui/"
+license: MIT
+abstract: "Unofficial fan-inspired static UI software. MIT is for original software only; anime intellectual property and fan illustrations are not relicensed."
