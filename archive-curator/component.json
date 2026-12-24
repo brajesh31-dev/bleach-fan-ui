@@ -1,0 +1,18 @@
+{
+  "slug": "archive-curator",
+  "title": "Archive Curator",
+  "category": "Archive",
+  "description": "Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset.",
+  "package": "@brajesh31-dev/bleach-archive-curator",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-curator.css",
+  "script": "archive-curator.js",
+  "art": "assets/archive-curator.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
