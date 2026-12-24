@@ -1,0 +1,20 @@
+{
+  "component": "archive-curator",
+  "title": "Archive Curator",
+  "description": "Assign the initially selected reader to School records. Each reader can occupy only one desk; Undo removes the assignment.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#desk",
+      "value": "1"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/5 ASSIGNED"
+  }
+}
