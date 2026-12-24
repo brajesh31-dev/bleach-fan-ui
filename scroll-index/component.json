@@ -1,0 +1,18 @@
+{
+  "slug": "scroll-index",
+  "title": "Scroll Index",
+  "category": "Archive",
+  "description": "Search a fictional collection of archive scroll records, filtering by archive section and reference number.",
+  "package": "@brajesh31-dev/bleach-scroll-index",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scroll-index.css",
+  "script": "scroll-index.js",
+  "art": "assets/scroll-index.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
