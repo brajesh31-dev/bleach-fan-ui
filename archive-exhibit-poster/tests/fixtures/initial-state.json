@@ -1,0 +1,21 @@
+{
+  "summary": "POSTER READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Moon Archive",
+      "checked": null,
+      "disabled": false
+    },
+    "symbol": {
+      "value": "✦",
+      "checked": null,
+      "disabled": false
+    },
+    "theme": {
+      "value": "Rice paper",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
