@@ -1,0 +1,15 @@
+{
+  "component": "garden-tile-pattern",
+  "title": "Garden Tile Pattern",
+  "description": "With symmetry enabled, place a tile and its mirrored counterpart. Undo restores the empty pattern.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#garden button:first-child"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/16 TILES"
+  }
+}
