@@ -1,0 +1,47 @@
+{
+  "component": "school-bulletin",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Title",
+      "value": "Library day",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "body",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Message",
+      "value": "Bring a favorite book.",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "date",
+      "tag": "input",
+      "type": "date",
+      "label": "Date",
+      "value": "2026-12-24",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
