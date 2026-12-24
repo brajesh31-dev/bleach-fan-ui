@@ -1,0 +1,16 @@
+{
+  "component": "scroll-case-sort",
+  "title": "Scroll Case Sort",
+  "description": "Order by page count; Lotus is the shortest fictional case. Toggle reverse to reverse ordering.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sort",
+      "value": "2"
+    }
+  ],
+  "expected": {
+    "selector": "#cases .card:first-child",
+    "text": "S-3 · Lotus · 13 pages"
+  }
+}
