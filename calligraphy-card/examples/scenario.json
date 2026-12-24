@@ -1,0 +1,21 @@
+{
+  "component": "calligraphy-card",
+  "title": "Calligraphy Card",
+  "description": "Enter a new phrase and switch to a horizontal decorative card.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#phrase",
+      "value": "Garden"
+    },
+    {
+      "kind": "value",
+      "selector": "#dir",
+      "value": "horizontal"
+    }
+  ],
+  "expected": {
+    "selector": "#ink",
+    "text": "Garden"
+  }
+}
