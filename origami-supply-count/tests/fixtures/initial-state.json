@@ -1,0 +1,21 @@
+{
+  "summary": "13 AVAILABLE",
+  "status": "",
+  "controls": {
+    "item": {
+      "value": "Ivory paper",
+      "checked": null,
+      "disabled": false
+    },
+    "reserve": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "return": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
