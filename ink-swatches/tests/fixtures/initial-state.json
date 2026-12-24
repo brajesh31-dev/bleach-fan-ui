@@ -1,0 +1,26 @@
+{
+  "summary": "80% OPACITY",
+  "status": "",
+  "controls": {
+    "a": {
+      "value": "#22202b",
+      "checked": null,
+      "disabled": false
+    },
+    "b": {
+      "value": "#a93235",
+      "checked": null,
+      "disabled": false
+    },
+    "c": {
+      "value": "#9b79b6",
+      "checked": null,
+      "disabled": false
+    },
+    "alpha": {
+      "value": "80",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
