@@ -1,0 +1,18 @@
+{
+  "slug": "butterfly-paper",
+  "title": "Butterfly Paper",
+  "category": "Courtyard",
+  "description": "Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions.",
+  "package": "@brajesh31-dev/bleach-butterfly-paper",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "butterfly-paper.css",
+  "script": "butterfly-paper.js",
+  "art": "assets/butterfly-paper.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
