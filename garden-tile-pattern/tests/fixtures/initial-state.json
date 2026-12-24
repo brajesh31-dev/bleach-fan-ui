@@ -1,0 +1,21 @@
+{
+  "summary": "0/16 TILES",
+  "status": "",
+  "controls": {
+    "tile": {
+      "value": "1",
+      "checked": null,
+      "disabled": false
+    },
+    "mirror": {
+      "value": "on",
+      "checked": true,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
