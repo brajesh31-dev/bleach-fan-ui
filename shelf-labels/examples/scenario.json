@@ -1,0 +1,21 @@
+{
+  "component": "shelf-labels",
+  "title": "Shelf Labels",
+  "description": "Generate six labels and switch the separator to slash. The preview updates without a server.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "6"
+    },
+    {
+      "kind": "value",
+      "selector": "#sep",
+      "value": "/"
+    }
+  ],
+  "expected": {
+    "selector": "#labels .card:first-child",
+    "text": "FOLIO/01"
+  }
+}
