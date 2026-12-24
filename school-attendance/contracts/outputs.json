@@ -1,0 +1,25 @@
+{
+  "component": "school-attendance",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "meter",
+      "tag": "progress",
+      "role": null
+    },
+    {
+      "id": "attendance",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
