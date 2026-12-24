@@ -1,0 +1,18 @@
+{
+  "slug": "school-bulletin",
+  "title": "School Bulletin",
+  "category": "School",
+  "description": "Compose a sample classroom notice with title, message and date and preview the printed notice.",
+  "package": "@brajesh31-dev/bleach-school-bulletin",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-bulletin.css",
+  "script": "school-bulletin.js",
+  "art": "assets/school-bulletin.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
