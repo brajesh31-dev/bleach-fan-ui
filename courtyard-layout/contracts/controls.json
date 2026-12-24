@@ -1,0 +1,46 @@
+{
+  "component": "courtyard-layout",
+  "controls": [
+    {
+      "id": "pattern",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Pattern",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1",
+          "label": "Lavender"
+        },
+        {
+          "value": "2",
+          "label": "Vermilion"
+        },
+        {
+          "value": "0",
+          "label": "Empty"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset diagram",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
