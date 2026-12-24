@@ -1,0 +1,21 @@
+{
+  "component": "scroll-index",
+  "title": "Scroll Index",
+  "description": "Select Garden, then search the exact reference A04. Clear the search to see both garden records.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#section",
+      "value": "Garden"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "A04"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 SCROLLS"
+  }
+}
