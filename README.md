@@ -22,6 +22,10 @@ A quiet, black-ink archive inspired by Bleach: Thousand-Year Blood War — The C
 - [Testing and quality](#testing-and-quality)
 - [Release and security](#release-and-security)
 - [Contribute and license](#contribute-and-license)
+- [Developer handbook](#developer-handbook-choose-a-route)
+- [Try three meaningful interactions](#try-three-meaningful-interactions)
+- [Project scope and guarantees](#what-the-project-does-and-does-not-promise)
+- [Documentation map](#documentation-map)
 
 ## Live gallery and design
 
@@ -76,7 +80,7 @@ The commands below are for the code-only registry edition **after publication**.
 | <img alt="Scroll Case Sort original fan-inspired illustration" src="scroll-case-sort/assets/scroll-case-sort.webp" width="148"> | [Scroll Case Sort](scroll-case-sort/) | Archive | Order fictional scroll cases by title, reference number or displayed page count. | `npm install @brajesh31-dev/bleach-scroll-case-sort@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Scroll Tags original fan-inspired illustration" src="scroll-tags/assets/scroll-tags.webp" width="148"> | [Scroll Tags](scroll-tags/) | Archive | Apply one or more distinct category tags to an imaginary archive case and export the tag list. | `npm install @brajesh31-dev/bleach-scroll-tags@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Archive Loan Desk original fan-inspired illustration" src="archive-loan-desk/assets/archive-loan-desk.webp" width="148"> | [Archive Loan Desk](archive-loan-desk/) | Archive | Track fictional folio loans and returns with a one-copy availability limit for each title. | `npm install @brajesh31-dev/bleach-archive-loan-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| <img alt="Folio Bookmarks original fan-inspired illustration" src="folio-bookmarks/assets/folio-bookmarks.webp" width="148"> | [Folio Bookmarks](folio-bookmarks/) | Archive | Save distinct numbered folio bookmarks with optional labels and sort them in page order. | `npm install @brajesh31-dev/bleach-folio-bookmarks@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Folio Bookmarks original fan-inspired illustration" src="folio-bookmarks/assets/folio-bookmarks.webp" width="148"> | [Folio Bookmarks](folio-bookmarks/) | Archive | Save distinct numbered folio bookmarks with required nonblank labels and sort them in page order. | `npm install @brajesh31-dev/bleach-folio-bookmarks@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Shelf Labels original fan-inspired illustration" src="shelf-labels/assets/shelf-labels.webp" width="148"> | [Shelf Labels](shelf-labels/) | Archive | Design a local set of printable shelf labels with prefix, quantity and separator choices. | `npm install @brajesh31-dev/bleach-shelf-labels@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Lantern Program original fan-inspired illustration" src="lantern-program/assets/lantern-program.webp" width="148"> | [Lantern Program](lantern-program/) | Courtyard | Arrange an imaginary courtyard festival program in a sequence and preview the time slots. | `npm install @brajesh31-dev/bleach-lantern-program@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Lantern Colors original fan-inspired illustration" src="lantern-colors/assets/lantern-colors.webp" width="148"> | [Lantern Colors](lantern-colors/) | Courtyard | Design an original stylized paper lantern with selectable paper color, trim and decorative label. | `npm install @brajesh31-dev/bleach-lantern-colors@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
@@ -90,7 +94,7 @@ The commands below are for the code-only registry edition **after publication**.
 | <img alt="School Bulletin original fan-inspired illustration" src="school-bulletin/assets/school-bulletin.webp" width="148"> | [School Bulletin](school-bulletin/) | School | Compose a sample classroom notice with title, message and date and preview the printed notice. | `npm install @brajesh31-dev/bleach-school-bulletin@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Origami Supply Count original fan-inspired illustration" src="origami-supply-count/assets/origami-supply-count.webp" width="148"> | [Origami Supply Count](origami-supply-count/) | School | Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions. | `npm install @brajesh31-dev/bleach-origami-supply-count@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Reflection Journal original fan-inspired illustration" src="reflection-journal/assets/reflection-journal.webp" width="148"> | [Reflection Journal](reflection-journal/) | School | Save dated imaginary school journal entries by theme, search local reflections and export the full journal. | `npm install @brajesh31-dev/bleach-reflection-journal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
-| <img alt="Calligraphy Card original fan-inspired illustration" src="calligraphy-card/assets/calligraphy-card.webp" width="148"> | [Calligraphy Card](calligraphy-card/) | Atelier | Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice. | `npm install @brajesh31-dev/bleach-calligraphy-card@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Calligraphy Card original fan-inspired illustration" src="calligraphy-card/assets/calligraphy-card.webp" width="148"> | [Calligraphy Card](calligraphy-card/) | Atelier | Compose original vertical or horizontal calligraphy text on a rice-paper card with ink color choice. | `npm install @brajesh31-dev/bleach-calligraphy-card@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Ink Swatches original fan-inspired illustration" src="ink-swatches/assets/ink-swatches.webp" width="148"> | [Ink Swatches](ink-swatches/) | Atelier | Design three transparent decorative ink swatches with an adjustable common opacity and editable colors. | `npm install @brajesh31-dev/bleach-ink-swatches@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Ink Panel Collage original fan-inspired illustration" src="ink-panel-collage/assets/ink-panel-collage.webp" width="148"> | [Ink Panel Collage](ink-panel-collage/) | Atelier | Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity. | `npm install @brajesh31-dev/bleach-ink-panel-collage@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
 | <img alt="Butterfly Memory original fan-inspired illustration" src="butterfly-memory/assets/butterfly-memory.webp" width="148"> | [Butterfly Memory](butterfly-memory/) | Atelier | Match four pairs of original decorative archive motifs with keyboard controls and move counting. | `npm install @brajesh31-dev/bleach-butterfly-memory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
@@ -158,3 +162,40 @@ Pages publishes only after integrity and browser checks. A manually dispatched r
 See [Contributing](CONTRIBUTING.md), [Code of conduct](CODE_OF_CONDUCT.md), [support](SUPPORT.md) and [attribution notice](NOTICE.md). Maintain a single `main` branch and one real changed path per commit. Keep changes independently reviewable and exercise their actual entry points.
 
 [MIT software license](LICENSE) covers the original software only. Anime property and fan-inspired illustrations are not relicensed. No endorsement or affiliation.
+
+## Developer handbook: choose a route
+
+The illustrated archive is a collection of independently usable pages, not a framework import library. Follow the route that matches your intent rather than mixing the package and development environments:
+
+| Goal | Start here | Evidence or result |
+| --- | --- | --- |
+| Common questions | [FAQ](docs/FAQ.md) | Edition, local use, data, publication and verification boundaries |
+| Try a component now | [Gallery](https://brajesh31-dev.github.io/bleach-fan-ui/) or [guided tutorial](docs/QUICKSTART.md) | Real controls, immediate local state changes |
+| Reuse one panel | [Installation](docs/INSTALLATION.md) and its own integration guide | Static folder with entry, styles, script and appropriate artwork |
+| Automate a sample | [DOM/fixture API reference](docs/API_REFERENCE.md), [examples](docs/EXAMPLES.md) | Exact selectors, actions and observed output |
+| Change a design | [Design system](docs/DESIGN_SYSTEM.md) and [theme customization](docs/THEME_CUSTOMIZATION.md) | Existing token contract and visual regression exercises |
+| Understand different state patterns | [Interaction recipes](docs/INTERACTION_PATTERNS.md), per-component data contracts | Search/filter, set membership, uniqueness, undo, bounded inputs and exports |
+| Review inclusive interaction | [Accessibility handbook](docs/ACCESSIBILITY.md) | What is automatically tested and what needs manual review |
+| Run quality checks | [Testing](docs/TESTING.md) and [failure triage](docs/ISSUE_TRIAGE.md) | Actual browser assertions, contracts, offline installs and reproducible diagnostics |
+| Prepare publication | [Packages](docs/PACKAGES.md), [release](docs/RELEASE.md), [workflow runbook](docs/WORKFLOW_RUNBOOK.md) | Separate illustrated Pages, code-only release and GitHub registry artifacts |
+| Maintain security | [Threat model](docs/THREAT_MODEL.md), [privacy](docs/PRIVACY.md), [dependencies](docs/DEPENDENCIES.md) | Scope, residual risks, checks and private reporting |
+
+## Try three meaningful interactions
+
+1. **Archive Curator:** start with the selected Ichigo reader, choose School records and assign. The summary reports 1/5 ASSIGNED. Reassign two readers to an occupied desk, check the clues, and undo; the puzzle is real state, not an animated screenshot. [Curator guide](archive-curator/docs/usage.md).
+2. **Garden Tile Pattern:** activate Tile 1 with Mirror enabled and observe both Tile 1 and Tile 13 fill. Undo restores the prior grid. [Tile state model](garden-tile-pattern/docs/data-contract.md).
+3. **Reflection Journal:** save the supplied fictional note, then search garden. The summary is 0/1 REFLECTIONS; the saved note is hidden, not deleted. Export produces the full fictional array locally. [Journal contract](reflection-journal/docs/data-contract.md).
+
+These examples are deliberately different: constrained assignment with history, a mirrored grid transaction, and a filtered data list with user-initiated export. A visual change in artwork never substitutes for their underlying logic.
+
+## What the project does and does not promise
+
+The browser regression suite checks each working panel plus the gallery at three viewport sizes. Executable examples add independent tests of real input actions and text output, including loading the image and remaining within the viewport. Source and code-only package checks use clean explicitly offline installations. The declared production manifests have no runtime npm dependencies; advisory audits concern the locked development tooling and do not prove that a vulnerability can never occur. The collection is not a verified production system for attendance, loans, real journals or event planning.
+
+A public code-only package is published only when its exact version is verified, and GitHub's npm registry requires its own authentication. The README install command is not itself evidence that the package is live. GitHub Pages is the illustrated experience; local archives preserve the appropriate edition, and software-only release archives substitute neutral geometry. No anime trademark, protected music or fan art is offered under the original-code license.
+
+## Documentation map
+
+Every component has a usage walkthrough, detailed native selector and local-state reference, integration steps, keyboard and accessibility review, design-token guidance and troubleshooting steps. These guides use the actual implementation and the executable scenario rather than a hypothetical feature list. Read its own README and choose the relevant guide; the catalog remains the entry point for all 25.
+
+At collection level, the [architecture](docs/ARCHITECTURE.md) explains the boundary between the gallery, component, example harness, test tools and release staging. [Performance and responsiveness](docs/PERFORMANCE.md) describes image behavior, measured checks and what performance claims are not supported. [Maintainer practices](docs/MAINTAINERS.md) and [architecture decisions](docs/DECISIONS.md) record why dependencies, artwork licensing and one-branch workflows are deliberately separated.
