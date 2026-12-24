@@ -1,0 +1,97 @@
+{
+  "component": "classroom-desk-map",
+  "controls": [
+    {
+      "id": "student",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Student",
+      "value": "Ichigo",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Ichigo",
+          "label": "Ichigo"
+        },
+        {
+          "value": "Uryu",
+          "label": "Uryu"
+        },
+        {
+          "value": "Chad",
+          "label": "Chad"
+        },
+        {
+          "value": "Orihime",
+          "label": "Orihime"
+        },
+        {
+          "value": "Rukia",
+          "label": "Rukia"
+        },
+        {
+          "value": "Empty",
+          "label": "Empty"
+        }
+      ]
+    },
+    {
+      "id": "desk",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Desk",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "1"
+        },
+        {
+          "value": "1",
+          "label": "2"
+        },
+        {
+          "value": "2",
+          "label": "3"
+        },
+        {
+          "value": "3",
+          "label": "4"
+        },
+        {
+          "value": "4",
+          "label": "5"
+        },
+        {
+          "value": "5",
+          "label": "6"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Assign desk",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
