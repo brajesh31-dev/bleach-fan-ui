@@ -1,18 +1,30 @@
-# School Library List: data and state
+# School Library List: DOM, state and data contract
 
-Track fictional school library reading list progress, filtering by completion state.
+[Component](../README.md) · [Implementation](../school-library-list.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0/4 READ**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Four fixed fictional titles are Moon stories, Paper folios, Garden notebook and Spring sketches. A Set stores completed titles. The Filter value maps to all, read or unread; new rows are generated from the filtered subset and each checkbox derives checked from the Set. Summary counts all completed titles over four, even while filtering.
 
-- `#filter` (select, Filter); options: All, Read, Unread
-- `#clear` (button, Reset reading list)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#books` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#filter` | Filter / select | All; choices: All (`All`), Read (`Read`), Unread (`Unread`) |
+| `#clear` | Reset reading list / button | — |
 
-The executable example expects `#summary` to become `1/4 READ`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#books` — div
+- `#status` — p, role=`status`
+
+The filter hides or shows rows without deleting titles or completion state. With Read selected and all state reset, no titles are rendered; switch to All to revisit the source list. There is no account, persistence or import/export.
+
+## Observable contract
+
+Initial fixture summary: `0/4 READ`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `1/4 READ`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
