@@ -1,0 +1,52 @@
+name: Publish code-only GitHub Packages
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Enter publish-github-packages to publish verified code-only archives
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: github-code-packages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'publish-github-packages'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify source and locked browser runtime
+        run: |
+          npm test
+          npm run test:security
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+      - name: Audit locked development dependencies
+        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
+      - name: Verify and stage code-only packages
+        run: |
+          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+          node tools/verify-all.cjs
+          node tools/test-examples.cjs
+          bash tools/verify-pack.sh
+          node tools/stage-code-packages.cjs dist/code-only
+          COMPONENT_ROOT="$PWD/dist/code-only/staged" GALLERY_ROOT="$PWD/dist/code-only/staged" node tools/verify-all.cjs
+          EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-examples.cjs
+      - name: Publish only to GitHub Packages and verify every version
+        env:
+          NODE_AUTH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          umask 077
+          NPMRC="$RUNNER_TEMP/bleach-package.npmrc"
+          trap 'rm -f "$NPMRC"' EXIT
+          printf '%s\n' '@brajesh31-dev:registry=https://npm.pkg.github.com' '//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}' > "$NPMRC"
+          NPM_CONFIG_USERCONFIG="$NPMRC" node tools/publish-code-packages.cjs dist/code-only/archives
