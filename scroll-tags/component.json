@@ -1,0 +1,18 @@
+{
+  "slug": "scroll-tags",
+  "title": "Scroll Tags",
+  "category": "Archive",
+  "description": "Apply one or more distinct category tags to an imaginary archive case and export the tag list.",
+  "package": "@brajesh31-dev/bleach-scroll-tags",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scroll-tags.css",
+  "script": "scroll-tags.js",
+  "art": "assets/scroll-tags.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
