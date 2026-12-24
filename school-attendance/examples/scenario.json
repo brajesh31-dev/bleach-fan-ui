@@ -1,0 +1,15 @@
+{
+  "component": "school-attendance",
+  "title": "School Attendance",
+  "description": "Mark all sample names present. Export gives a local JSON snapshot; no personal data is uploaded.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#all"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5/5 PRESENT"
+  }
+}
