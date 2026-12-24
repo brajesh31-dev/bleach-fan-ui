@@ -1,0 +1,21 @@
+{
+  "component": "school-bulletin",
+  "title": "School Bulletin",
+  "description": "Change the notice title and clear its body; missing content prevents ready status.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Paper exhibition"
+    },
+    {
+      "kind": "value",
+      "selector": "#body",
+      "value": ""
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "INCOMPLETE"
+  }
+}
