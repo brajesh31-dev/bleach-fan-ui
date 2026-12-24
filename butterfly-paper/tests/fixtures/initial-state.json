@@ -1,0 +1,21 @@
+{
+  "summary": "75 DRAWING UNITS",
+  "status": "",
+  "controls": {
+    "upper": {
+      "value": "#9b79b6",
+      "checked": null,
+      "disabled": false
+    },
+    "lower": {
+      "value": "#a93235",
+      "checked": null,
+      "disabled": false
+    },
+    "spread": {
+      "value": "75",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
