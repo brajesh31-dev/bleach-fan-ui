@@ -1,0 +1,20 @@
+{
+  "component": "school-library-list",
+  "title": "School Library List",
+  "description": "Mark the first title read and filter to completed books. Clear resets the sample progress.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#books input:first-of-type"
+    },
+    {
+      "kind": "value",
+      "selector": "#filter",
+      "value": "Read"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 READ"
+  }
+}
