@@ -1,0 +1,18 @@
+{
+  "slug": "school-attendance",
+  "title": "School Attendance",
+  "category": "School",
+  "description": "Mark fictional class attendance and save a local attendance snapshot as JSON.",
+  "package": "@brajesh31-dev/bleach-school-attendance",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-attendance.css",
+  "script": "school-attendance.js",
+  "art": "assets/school-attendance.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
