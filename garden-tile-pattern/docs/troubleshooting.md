@@ -1,11 +1,27 @@
-# Garden Tile Pattern: troubleshooting
+# Garden Tile Pattern: diagnose problems and verify fixes
 
-**Sample not changing?** Start from a fresh page and perform this sequence: With symmetry enabled, place a tile and its mirrored counterpart. Undo restores the empty pattern.
+[Usage](usage.md) · [Example fixture](../examples/scenario.json) · [Interaction suite](../tests/interaction.cjs)
 
-Expected result: `#summary` contains `2/16 TILES`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
+## Start with the symptom
 
-**Illustration missing?** Check that `assets/garden-tile-pattern.webp` exists in the illustrated source checkout; the code-only package intentionally substitutes neutral decoration and uses its own staged asset paths.
+If two cells fill from one activation, check Mirror, which starts enabled. If only one fills with Mirror enabled, test Tile 1 and Tile 13 names, then undo to verify both slots return to empty.
 
-**No export?** If this control supports exporting, confirm the browser permits user-initiated downloads and inspect the download shelf. Never paste real personal information into these fictional demos.
+The [validation constraints](data-contract.md#outputs-and-invariants) describe accepted input and expected boundary behavior.
 
-**Reproduce in the browser:** from the repo root, `TEST_ONLY=garden-tile-pattern node tools/verify-all.cjs` with the verified Playwright module configured. Attach the failing viewport and exact steps, not credentials, to a bug report.
+## Minimal reproducible check
+
+Reload the component, verify the initial summary is `0/16 TILES`, then follow the [actual sample](usage.md#exact-executable-fixture). The expected value of `#summary` is `2/16 TILES`. If a scripted value does not update the preview, verify a real appropriate input/change event or activate its explicit button. Test standalone first; if standalone works but the example fails, confirm HTTP and same-origin fixture access.
+
+## Targeted test commands (repository checkout)
+
+```sh
+node --test garden-tile-pattern/tests/contract.test.cjs
+TEST_ONLY=garden-tile-pattern node tools/test-components.cjs
+TEST_ONLY=garden-tile-pattern node tools/test-examples.cjs
+```
+
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/garden-tile-pattern.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+
+## When to report an issue
+
+Include a fresh reproduction, expected versus actual visible result, browser version, viewport, package edition and relevant assertion. Do not attach private credentials or real personal data; use the supplied fictional fixtures. For security issues use the [private policy](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/SECURITY.md).
