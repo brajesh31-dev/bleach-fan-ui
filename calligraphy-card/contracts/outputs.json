@@ -1,0 +1,25 @@
+{
+  "component": "calligraphy-card",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "card",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "ink",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
