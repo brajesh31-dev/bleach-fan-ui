@@ -1,0 +1,60 @@
+{
+  "component": "ink-panel-collage",
+  "controls": [
+    {
+      "id": "panel",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Bring panel forward",
+      "value": "ink",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "ink",
+          "label": "Ink"
+        },
+        {
+          "value": "ivory",
+          "label": "Ivory"
+        },
+        {
+          "value": "lavender",
+          "label": "Lavender"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "tag": "button",
+      "type": "submit",
+      "label": "Bring to front",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "alpha",
+      "tag": "input",
+      "type": "range",
+      "label": "Panel opacity",
+      "value": "100",
+      "checked": null,
+      "disabled": false,
+      "min": "25",
+      "max": "100",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
