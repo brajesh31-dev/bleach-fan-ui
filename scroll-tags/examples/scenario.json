@@ -1,0 +1,19 @@
+{
+  "component": "scroll-tags",
+  "title": "Scroll Tags",
+  "description": "Add Garden twice; duplicate tags are rejected. Export creates a local JSON file.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 TAGS"
+  }
+}
