@@ -8,7 +8,7 @@ Consult [GitHub Advisory Database](https://github.com/advisories), [Playwright r
 
 ## Runtime versus test-time dependencies
 
-The production manifests intentionally contain no regular, optional, peer or bundled runtime dependencies: all 26 entries are independent static HTML/CSS/JS assets. They have no install/postinstall/prepublish lifecycle behavior. The [security verifier](../tools/verify-security.cjs) asserts these properties; adding a dependency changes the maintenance model, archive assumptions and trust boundary.
+The production manifests intentionally contain no regular, optional, peer or bundled runtime dependencies: all 26 entries are independent static HTML/CSS/JS assets. They have no install/postinstall/prepublish lifecycle behavior. The [security verifier](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/tools/verify-security.cjs) asserts these properties; adding a dependency changes the maintenance model, archive assumptions and trust boundary.
 
 The development test runtime is intentionally separate under tools/test-runtime. Playwright is pinned to an exact version and the lock carries integrity information for Playwright and Playwright Core. CI uses npm ci, ignoring lifecycle scripts and with audit/fund output disabled during installation. The managed browser itself is installed separately through Playwright's Chromium shell-only command and is not one of the shipped UI dependencies.
 
