@@ -35,7 +35,16 @@
     "ink-panel-collage",
     "butterfly-memory",
     "paper-screen-grid",
-    "archive-exhibit-poster"
+    "archive-exhibit-poster",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "SUPPORT.md",
+    "NOTICE.md",
+    "docs",
+    "catalog.json",
+    "CITATION.cff"
   ],
   "repository": {
     "type": "git",
@@ -47,5 +56,18 @@
     "archive",
     "paper-craft",
     "accessibility"
-  ]
+  ],
+  "private": true,
+  "scripts": {
+    "test": "node tools/verify-contracts.cjs",
+    "test:browser": "node tools/verify-all.cjs",
+    "test:examples": "node tools/test-examples.cjs",
+    "test:pack": "bash tools/verify-pack.sh",
+    "test:security": "node tools/verify-security.cjs",
+    "pack:code-only": "node tools/stage-code-packages.cjs"
+  },
+  "homepage": "https://brajesh31-dev.github.io/bleach-fan-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/bleach-fan-ui/issues"
+  }
 }
