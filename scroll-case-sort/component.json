@@ -1,0 +1,18 @@
+{
+  "slug": "scroll-case-sort",
+  "title": "Scroll Case Sort",
+  "category": "Archive",
+  "description": "Order fictional scroll cases by title, reference number or displayed page count.",
+  "package": "@brajesh31-dev/bleach-scroll-case-sort",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "scroll-case-sort.css",
+  "script": "scroll-case-sort.js",
+  "art": "assets/scroll-case-sort.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
