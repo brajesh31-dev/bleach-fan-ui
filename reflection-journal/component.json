@@ -1,0 +1,18 @@
+{
+  "slug": "reflection-journal",
+  "title": "Reflection Journal",
+  "category": "School",
+  "description": "Save dated imaginary school journal entries by theme, search local reflections and export the full journal.",
+  "package": "@brajesh31-dev/bleach-reflection-journal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reflection-journal.css",
+  "script": "reflection-journal.js",
+  "art": "assets/reflection-journal.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
