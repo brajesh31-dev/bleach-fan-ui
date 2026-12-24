@@ -1,0 +1,18 @@
+{
+  "slug": "courtyard-layout",
+  "title": "Courtyard Layout",
+  "category": "Courtyard",
+  "description": "Place decorative lantern tokens across nine fictional exhibition spaces, remove tokens and count filled spaces. This is a paper diagram, not real event logistics.",
+  "package": "@brajesh31-dev/bleach-courtyard-layout",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "courtyard-layout.css",
+  "script": "courtyard-layout.js",
+  "art": "assets/courtyard-layout.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
