@@ -1,0 +1,96 @@
+{
+  "component": "archive-curator",
+  "controls": [
+    {
+      "id": "desk",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Desk",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Moonlit ink"
+        },
+        {
+          "value": "1",
+          "label": "School records"
+        },
+        {
+          "value": "2",
+          "label": "Festival lanterns"
+        },
+        {
+          "value": "3",
+          "label": "Garden folios"
+        },
+        {
+          "value": "4",
+          "label": "Paper geometry"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Assign reader",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "check",
+      "tag": "button",
+      "type": "submit",
+      "label": "Check clues",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo assignment",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset puzzle",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
