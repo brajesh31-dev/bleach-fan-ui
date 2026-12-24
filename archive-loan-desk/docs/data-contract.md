@@ -1,19 +1,31 @@
-# Archive Loan Desk: data and state
+# Archive Loan Desk: DOM, state and data contract
 
-Track fictional folio loans and returns with a one-copy availability limit for each title.
+[Component](../README.md) · [Implementation](../archive-loan-desk.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0 ON LOAN**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+The stock object maps Moon archive, Garden record and Festival log to either null or one fictional borrower value. A row displays Available when null and the borrower otherwise. The source accepts only the three offered borrower values. Counts are the number of truthy assignments, not a transaction tally.
 
-- `#folio` (select, Folio); options: Moon archive, Garden record, Festival log
-- `#person` (select, Borrower); options: Ichigo, Rukia, Orihime
-- `#loan` (button, Loan folio)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#loans` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#folio` | Folio / select | Moon archive; choices: Moon archive (`Moon archive`), Garden record (`Garden record`), Festival log (`Festival log`) |
+| `#person` | Borrower / select | Ichigo; choices: Ichigo (`Ichigo`), Rukia (`Rukia`), Orihime (`Orihime`) |
+| `#loan` | Loan folio / button | — |
 
-The executable example expects `#summary` to become `1 ON LOAN`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#loans` — div
+- `#status` — p, role=`status`
+
+An occupied folio cannot be reassigned until returned; repeated requests leave total active loans unchanged. Return sets that key to null. This fictional one-copy demonstration has no real loan dates, borrowing history, checkout service, or export.
+
+## Observable contract
+
+Initial fixture summary: `0 ON LOAN`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `1 ON LOAN`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
