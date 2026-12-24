@@ -4,9 +4,9 @@ This collection's issue forms and security reporting are intended for genuine de
 
 ## Choose the appropriate route
 
-- Reproducible component or gallery bug: [bug issue form](../.github/ISSUE_TEMPLATE/bug.yml) or the repository's issue chooser. Include exact slug, source/package edition, revision and observed behavior.
-- Accessibility problem: [accessibility form](../.github/ISSUE_TEMPLATE/accessibility.yml), including keyboard/assistive-tech details that affect the reported behavior.
-- Feature request with a clear user need: [feature form](../.github/ISSUE_TEMPLATE/feature.yml); explain meaningful benefit and independent use. Avoid requests whose only effect is visual padding.
+- Reproducible component or gallery bug: [bug issue form](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/ISSUE_TEMPLATE/bug.yml) or the repository's issue chooser. Include exact slug, source/package edition, revision and observed behavior.
+- Accessibility problem: [accessibility form](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/ISSUE_TEMPLATE/accessibility.yml), including keyboard/assistive-tech details that affect the reported behavior.
+- Feature request with a clear user need: [feature form](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/ISSUE_TEMPLATE/feature.yml); explain meaningful benefit and independent use. Avoid requests whose only effect is visual padding.
 - Suspected security vulnerability or private exposure: [security policy](../SECURITY.md) and private report channel. Do not post credentials, private records or working attack details to an issue.
 
 ## Reproduction card
