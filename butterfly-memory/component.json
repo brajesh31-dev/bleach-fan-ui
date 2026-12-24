@@ -1,0 +1,18 @@
+{
+  "slug": "butterfly-memory",
+  "title": "Butterfly Memory",
+  "category": "Atelier",
+  "description": "Match four pairs of original decorative archive motifs with keyboard controls and move counting.",
+  "package": "@brajesh31-dev/bleach-butterfly-memory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "butterfly-memory.css",
+  "script": "butterfly-memory.js",
+  "art": "assets/butterfly-memory.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
