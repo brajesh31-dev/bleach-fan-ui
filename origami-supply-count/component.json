@@ -1,0 +1,18 @@
+{
+  "slug": "origami-supply-count",
+  "title": "Origami Supply Count",
+  "category": "School",
+  "description": "Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions.",
+  "package": "@brajesh31-dev/bleach-origami-supply-count",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "origami-supply-count.css",
+  "script": "origami-supply-count.js",
+  "art": "assets/origami-supply-count.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
