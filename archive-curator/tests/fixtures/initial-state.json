@@ -1,0 +1,31 @@
+{
+  "summary": "0/5 ASSIGNED",
+  "status": "",
+  "controls": {
+    "desk": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "assign": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "check": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
