@@ -1,19 +1,31 @@
-# Lantern Program: data and state
+# Lantern Program: DOM, state and data contract
 
-Arrange an imaginary courtyard festival program in a sequence and preview the time slots.
+[Component](../README.md) · [Implementation](../lantern-program.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **4 ACTIVITIES**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+The source holds a four-element activity array. Placement removes the chosen activity and inserts it at the requested zero-based position. Display times are computed from the final index as 18:00 through 21:00. This is a stable move (intervening activities shift), not a literal two-way swap. No activity is duplicated by the operation.
 
-- `#activity` (select, Activity); options: Paper exhibition, Tea table, Garden songs, Lantern display
-- `#slot` (select, Slot); options: 1, 2, 3, 4
-- `#move` (button, Place activity)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#program` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#activity` | Activity / select | Paper exhibition; choices: Paper exhibition (`Paper exhibition`), Tea table (`Tea table`), Garden songs (`Garden songs`), Lantern display (`Lantern display`) |
+| `#slot` | Slot / select | 0; choices: 1 (`0`), 2 (`1`), 3 (`2`), 4 (`3`) |
+| `#move` | Place activity / button | — |
 
-The executable example expects `#program .card:first-child` to become `18:00 · Lantern display`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#program` — div
+- `#status` — p, role=`status`
+
+Slots displayed 1–4 have internal values 0–3. A move to the current position leaves the ordering equivalent. Count stays 4 ACTIVITIES and there is no addition, removal, time entry or real event scheduling. Reload returns to the original fictional schedule.
+
+## Observable contract
+
+Initial fixture summary: `4 ACTIVITIES`. After the [sample actions](../examples/scenario.json), `#program .card:first-child` has the exact text `18:00 · Lantern display`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
