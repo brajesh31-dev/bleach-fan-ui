@@ -1,0 +1,31 @@
+{
+  "summary": "0/0 REFLECTIONS",
+  "status": "",
+  "controls": {
+    "note": {
+      "value": "Read a new folio.",
+      "checked": null,
+      "disabled": false
+    },
+    "theme": {
+      "value": "School",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "search": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
