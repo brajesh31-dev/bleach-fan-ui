@@ -1,0 +1,35 @@
+{
+  "component": "archive-exhibit-poster",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "poster",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "stamp",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "title-out",
+      "tag": "h3",
+      "role": null
+    },
+    {
+      "id": "date-out",
+      "tag": "p",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
