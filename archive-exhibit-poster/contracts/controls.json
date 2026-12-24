@@ -1,0 +1,83 @@
+{
+  "component": "archive-exhibit-poster",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Exhibit title",
+      "value": "Moon Archive",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "date",
+      "tag": "input",
+      "type": "date",
+      "label": "Date",
+      "value": "2026-12-24",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "symbol",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Stamp",
+      "value": "✦",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "✦",
+          "label": "✦"
+        },
+        {
+          "value": "◈",
+          "label": "◈"
+        },
+        {
+          "value": "○",
+          "label": "○"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Theme",
+      "value": "Rice paper",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Rice paper",
+          "label": "Rice paper"
+        },
+        {
+          "value": "Ink",
+          "label": "Ink"
+        }
+      ]
+    }
+  ]
+}
