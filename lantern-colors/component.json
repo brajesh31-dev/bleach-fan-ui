@@ -1,0 +1,18 @@
+{
+  "slug": "lantern-colors",
+  "title": "Lantern Colors",
+  "category": "Courtyard",
+  "description": "Design an original stylized paper lantern with selectable paper color, trim and decorative label.",
+  "package": "@brajesh31-dev/bleach-lantern-colors",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lantern-colors.css",
+  "script": "lantern-colors.js",
+  "art": "assets/lantern-colors.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
