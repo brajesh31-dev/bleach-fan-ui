@@ -1,0 +1,18 @@
+{
+  "slug": "ink-swatches",
+  "title": "Ink Swatches",
+  "category": "Atelier",
+  "description": "Design three transparent decorative ink swatches with an adjustable common opacity and editable colors.",
+  "package": "@brajesh31-dev/bleach-ink-swatches",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "ink-swatches.css",
+  "script": "ink-swatches.js",
+  "art": "assets/ink-swatches.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
