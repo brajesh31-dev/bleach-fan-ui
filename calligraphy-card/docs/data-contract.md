@@ -1,20 +1,32 @@
-# Calligraphy Card: data and state
+# Calligraphy Card: DOM, state and data contract
 
-Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice.
+[Component](../README.md) · [Implementation](../calligraphy-card.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **VERTICAL CARD**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+The phrase input is assigned to #ink using textContent. Orientation selector sets #card data-dir to vertical or horizontal and the Ink color sets the inline color style. The summary reflects the uppercased orientation, not the typed phrase. Changes run on native input events.
 
-- `#phrase` (input, Short phrase)
-- `#dir` (select, Orientation); options: Vertical, Horizontal
-- `#color` (input, Ink)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#card` (div)
-- `#ink` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#phrase` | Short phrase / input | Moon Folio |
+| `#dir` | Orientation / select | vertical; choices: Vertical (`vertical`), Horizontal (`horizontal`) |
+| `#color` | Ink / input | #22202b |
 
-The executable example expects `#ink` to become `Garden`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#card` — div
+- `#ink` — div
+- `#status` — p, role=`status`
+
+There is no typeface loading, export, handwriting recognition or language translation. Input may be empty; the orientation summary still reports the selected orientation. Long phrases are not guaranteed to fit every narrow layout, so choose short decorative text as labelled.
+
+## Observable contract
+
+Initial fixture summary: `VERTICAL CARD`. After the [sample actions](../examples/scenario.json), `#ink` has the exact text `Garden`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
