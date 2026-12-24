@@ -1,0 +1,18 @@
+{
+  "slug": "calligraphy-card",
+  "title": "Calligraphy Card",
+  "category": "Atelier",
+  "description": "Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice.",
+  "package": "@brajesh31-dev/bleach-calligraphy-card",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "calligraphy-card.css",
+  "script": "calligraphy-card.js",
+  "art": "assets/calligraphy-card.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
