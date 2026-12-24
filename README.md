@@ -1,37 +1,160 @@
-# Bleach — Unofficial Fan UI
+# Bleach Fan UI — Spirit Archive
 
-25 independent functional archive, lantern courtyard, school and paper atelier controls. Inspired by Bleach Thousand-Year Blood War The Calamity, featured in [Anime Corner Summer 2026 rankings](https://animecorner.me/summer-2026-anime-of-the-season-rankings/). Original generated fan-inspired illustrations, no official assets, copied frames, official script or logos, no endorsement or affiliation. MIT original software only, excludes anime IP and fan illustrations. Fictional peaceful stationery and creative activities only; no external actions.
+![Original unofficial Bleach-inspired rice-paper archive and quiet companions](art/diary-cover.webp)
 
-Open index.html via a local static server or each component independently without network. Local archive install: `npm install --offline ./component-archive.tgz`. No registry publishing.
+**25 independently functional controls · 26 original fan-inspired illustrations · 78 responsive browser cases · 26 local archive installation checks**
 
-## Components
+[Explore the live gallery](https://brajesh31-dev.github.io/bleach-fan-ui/) · [Releases](https://github.com/brajesh31-dev/bleach-fan-ui/releases) · [Owner packages](https://github.com/brajesh31-dev?tab=packages) · [Report an issue](https://github.com/brajesh31-dev/bleach-fan-ui/issues/new/choose)
 
-- [Archive Curator](archive-curator/): Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset.
-- [Scroll Index](scroll-index/): Search a fictional collection of archive scroll records, filtering by archive section and reference number.
-- [Scroll Case Sort](scroll-case-sort/): Order fictional scroll cases by title, reference number or displayed page count.
-- [Scroll Tags](scroll-tags/): Apply one or more distinct category tags to an imaginary archive case and export the tag list.
-- [Archive Loan Desk](archive-loan-desk/): Track fictional folio loans and returns with a one-copy availability limit for each title.
-- [Folio Bookmarks](folio-bookmarks/): Save distinct numbered folio bookmarks with optional labels and sort them in page order.
-- [Shelf Labels](shelf-labels/): Design a local set of printable shelf labels with prefix, quantity and separator choices.
-- [Lantern Program](lantern-program/): Arrange an imaginary courtyard festival program in a sequence and preview the time slots.
-- [Lantern Colors](lantern-colors/): Design an original stylized paper lantern with selectable paper color, trim and decorative label.
-- [Courtyard Layout](courtyard-layout/): Place decorative lantern tokens across nine fictional exhibition spaces, remove tokens and count filled spaces. This is a paper diagram, not real event logistics.
-- [Butterfly Paper](butterfly-paper/): Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions.
-- [Garden Tile Pattern](garden-tile-pattern/): Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs.
-- [Courtyard Tea Tray](courtyard-tea-tray/): Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places.
-- [School Library List](school-library-list/): Track fictional school library reading list progress, filtering by completion state.
-- [School Attendance](school-attendance/): Mark fictional class attendance and save a local attendance snapshot as JSON.
-- [Classroom Desk Map](classroom-desk-map/): Assign fictional students to empty desks in a classroom chart, ensuring each student occupies at most one seat.
-- [School Bulletin](school-bulletin/): Compose a sample classroom notice with title, message and date and preview the printed notice.
-- [Origami Supply Count](origami-supply-count/): Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions.
-- [Reflection Journal](reflection-journal/): Save dated imaginary school journal entries by theme, search local reflections and export the full journal.
-- [Calligraphy Card](calligraphy-card/): Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice.
-- [Ink Swatches](ink-swatches/): Design three transparent decorative ink swatches with an adjustable common opacity and editable colors.
-- [Ink Panel Collage](ink-panel-collage/): Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity.
-- [Butterfly Memory](butterfly-memory/): Match four pairs of original decorative archive motifs with keyboard controls and move counting.
-- [Paper Screen Grid](paper-screen-grid/): Preview a decorative paper-screen lattice with selectable row and column divisions and frame tone.
-- [Archive Exhibit Poster](archive-exhibit-poster/): Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme.
+A quiet, black-ink archive inspired by Bleach: Thousand-Year Blood War — The Calamity, featured in [Anime Corner's Summer 2026 rankings](https://animecorner.me/summer-2026-anime-of-the-season-rankings/). The illustrations are original fan-inspired compositions, not official frames, logos or scripts. The independent, dependency-free panels focus on creative stationery, records, ornamental design and fictional puzzles; no combat, hazardous activity or external action.
 
-## Verification
+> **Unofficial fan project.** MIT is for the original software only. Fan illustrations, character and series references are excluded; underlying IP belongs to its respective rights holders. The source and live gallery retain original fan-inspired artwork. The optional registry edition is code-only, with neutral decorative placeholders.
 
-Run `node tools/verify-all.cjs` with Playwright and `bash tools/verify-pack.sh` for clean offline archives.
+## Table of contents
+
+- [Live gallery and design](#live-gallery-and-design)
+- [Quick start](#quick-start)
+- [Installation and packages](#installation-and-packages)
+- [Component catalog](#component-catalog)
+- [Embedding and examples](#embedding-and-examples)
+- [Architecture](#architecture)
+- [Accessibility and privacy](#accessibility-and-privacy)
+- [Testing and quality](#testing-and-quality)
+- [Release and security](#release-and-security)
+- [Contribute and license](#contribute-and-license)
+
+## Live gallery and design
+
+[Open GitHub Pages](https://brajesh31-dev.github.io/bleach-fan-ui/) to filter chapters, search plain-language descriptions and try panels inline or independently. The archive uses ivory rice paper, ink black, vermilion stamps and lavender details. Every artwork supports a working panel, rather than standing in for functionality.
+
+![Archive Curator illustrated character strip](archive-curator/assets/archive-curator.webp)
+
+The **Archive Curator** puzzle asks you to match five fictional readers to unique folio desks, check clues and undo assignments. The Courtyard chapter adds decorative arrangements and palettes; School handles fictional lists and records; Atelier offers paper design, grid and memory controls.
+
+| Section | Panels | Example |
+| --- | ---: | --- |
+| Archive | 7 | Curator puzzle, scroll index, loans |
+| Courtyard | 6 | Lantern layout, ornamental tiles, tea tray |
+| School | 6 | Desk assignments, attendance, journals |
+| Atelier | 6 | Ink swatches, calligraphy, paper screens |
+
+## Quick start
+
+```bash
+git clone https://github.com/brajesh31-dev/bleach-fan-ui.git
+cd bleach-fan-ui
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Navigate to `http://127.0.0.1:8080/`. The standalone panels also work directly from their local HTML files; an HTTP server is needed for the JSON-backed embedding examples. No build step, account or network API is required to use them.
+
+## Installation and packages
+
+For the illustrated local archive (not a registry publication), use:
+
+```bash
+npm pack . --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-bleach-fan-ui-0.1.0.tgz --ignore-scripts
+```
+
+After the code-only GitHub Packages release is published, authenticate using a classic token with `read:packages` as explained in [Installation](docs/INSTALLATION.md) and use:
+
+```bash
+npm install @brajesh31-dev/bleach-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The component commands below target the GitHub registry only, not npmjs.org. They require the corresponding version to have been published. The local illustrated packages continue to work offline. See [package editions](docs/PACKAGES.md) for differences.
+
+## Component catalog
+
+The commands below are for the code-only registry edition **after publication**. Each panel's README also includes an offline archive command and links to its real example, contracts and tests.
+
+| Original preview | Component | Chapter | Interaction | GitHub Packages install |
+| --- | --- | --- | --- | --- |
+| <img alt="Archive Curator original fan-inspired illustration" src="archive-curator/assets/archive-curator.webp" width="148"> | [Archive Curator](archive-curator/) | Archive | Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset. | `npm install @brajesh31-dev/bleach-archive-curator@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Scroll Index original fan-inspired illustration" src="scroll-index/assets/scroll-index.webp" width="148"> | [Scroll Index](scroll-index/) | Archive | Search a fictional collection of archive scroll records, filtering by archive section and reference number. | `npm install @brajesh31-dev/bleach-scroll-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Scroll Case Sort original fan-inspired illustration" src="scroll-case-sort/assets/scroll-case-sort.webp" width="148"> | [Scroll Case Sort](scroll-case-sort/) | Archive | Order fictional scroll cases by title, reference number or displayed page count. | `npm install @brajesh31-dev/bleach-scroll-case-sort@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Scroll Tags original fan-inspired illustration" src="scroll-tags/assets/scroll-tags.webp" width="148"> | [Scroll Tags](scroll-tags/) | Archive | Apply one or more distinct category tags to an imaginary archive case and export the tag list. | `npm install @brajesh31-dev/bleach-scroll-tags@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Archive Loan Desk original fan-inspired illustration" src="archive-loan-desk/assets/archive-loan-desk.webp" width="148"> | [Archive Loan Desk](archive-loan-desk/) | Archive | Track fictional folio loans and returns with a one-copy availability limit for each title. | `npm install @brajesh31-dev/bleach-archive-loan-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Folio Bookmarks original fan-inspired illustration" src="folio-bookmarks/assets/folio-bookmarks.webp" width="148"> | [Folio Bookmarks](folio-bookmarks/) | Archive | Save distinct numbered folio bookmarks with optional labels and sort them in page order. | `npm install @brajesh31-dev/bleach-folio-bookmarks@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Shelf Labels original fan-inspired illustration" src="shelf-labels/assets/shelf-labels.webp" width="148"> | [Shelf Labels](shelf-labels/) | Archive | Design a local set of printable shelf labels with prefix, quantity and separator choices. | `npm install @brajesh31-dev/bleach-shelf-labels@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Lantern Program original fan-inspired illustration" src="lantern-program/assets/lantern-program.webp" width="148"> | [Lantern Program](lantern-program/) | Courtyard | Arrange an imaginary courtyard festival program in a sequence and preview the time slots. | `npm install @brajesh31-dev/bleach-lantern-program@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Lantern Colors original fan-inspired illustration" src="lantern-colors/assets/lantern-colors.webp" width="148"> | [Lantern Colors](lantern-colors/) | Courtyard | Design an original stylized paper lantern with selectable paper color, trim and decorative label. | `npm install @brajesh31-dev/bleach-lantern-colors@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Courtyard Layout original fan-inspired illustration" src="courtyard-layout/assets/courtyard-layout.webp" width="148"> | [Courtyard Layout](courtyard-layout/) | Courtyard | Place decorative lantern tokens across nine fictional exhibition spaces, remove tokens and count filled spaces. This is a paper diagram, not real event logistics. | `npm install @brajesh31-dev/bleach-courtyard-layout@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Butterfly Paper original fan-inspired illustration" src="butterfly-paper/assets/butterfly-paper.webp" width="148"> | [Butterfly Paper](butterfly-paper/) | Courtyard | Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions. | `npm install @brajesh31-dev/bleach-butterfly-paper@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Garden Tile Pattern original fan-inspired illustration" src="garden-tile-pattern/assets/garden-tile-pattern.webp" width="148"> | [Garden Tile Pattern](garden-tile-pattern/) | Courtyard | Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs. | `npm install @brajesh31-dev/bleach-garden-tile-pattern@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Courtyard Tea Tray original fan-inspired illustration" src="courtyard-tea-tray/assets/courtyard-tea-tray.webp" width="148"> | [Courtyard Tea Tray](courtyard-tea-tray/) | Courtyard | Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places. | `npm install @brajesh31-dev/bleach-courtyard-tea-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="School Library List original fan-inspired illustration" src="school-library-list/assets/school-library-list.webp" width="148"> | [School Library List](school-library-list/) | School | Track fictional school library reading list progress, filtering by completion state. | `npm install @brajesh31-dev/bleach-school-library-list@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="School Attendance original fan-inspired illustration" src="school-attendance/assets/school-attendance.webp" width="148"> | [School Attendance](school-attendance/) | School | Mark fictional class attendance and save a local attendance snapshot as JSON. | `npm install @brajesh31-dev/bleach-school-attendance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Classroom Desk Map original fan-inspired illustration" src="classroom-desk-map/assets/classroom-desk-map.webp" width="148"> | [Classroom Desk Map](classroom-desk-map/) | School | Assign fictional students to empty desks in a classroom chart, ensuring each student occupies at most one seat. | `npm install @brajesh31-dev/bleach-classroom-desk-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="School Bulletin original fan-inspired illustration" src="school-bulletin/assets/school-bulletin.webp" width="148"> | [School Bulletin](school-bulletin/) | School | Compose a sample classroom notice with title, message and date and preview the printed notice. | `npm install @brajesh31-dev/bleach-school-bulletin@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Origami Supply Count original fan-inspired illustration" src="origami-supply-count/assets/origami-supply-count.webp" width="148"> | [Origami Supply Count](origami-supply-count/) | School | Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions. | `npm install @brajesh31-dev/bleach-origami-supply-count@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Reflection Journal original fan-inspired illustration" src="reflection-journal/assets/reflection-journal.webp" width="148"> | [Reflection Journal](reflection-journal/) | School | Save dated imaginary school journal entries by theme, search local reflections and export the full journal. | `npm install @brajesh31-dev/bleach-reflection-journal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Calligraphy Card original fan-inspired illustration" src="calligraphy-card/assets/calligraphy-card.webp" width="148"> | [Calligraphy Card](calligraphy-card/) | Atelier | Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice. | `npm install @brajesh31-dev/bleach-calligraphy-card@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Ink Swatches original fan-inspired illustration" src="ink-swatches/assets/ink-swatches.webp" width="148"> | [Ink Swatches](ink-swatches/) | Atelier | Design three transparent decorative ink swatches with an adjustable common opacity and editable colors. | `npm install @brajesh31-dev/bleach-ink-swatches@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Ink Panel Collage original fan-inspired illustration" src="ink-panel-collage/assets/ink-panel-collage.webp" width="148"> | [Ink Panel Collage](ink-panel-collage/) | Atelier | Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity. | `npm install @brajesh31-dev/bleach-ink-panel-collage@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Butterfly Memory original fan-inspired illustration" src="butterfly-memory/assets/butterfly-memory.webp" width="148"> | [Butterfly Memory](butterfly-memory/) | Atelier | Match four pairs of original decorative archive motifs with keyboard controls and move counting. | `npm install @brajesh31-dev/bleach-butterfly-memory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Paper Screen Grid original fan-inspired illustration" src="paper-screen-grid/assets/paper-screen-grid.webp" width="148"> | [Paper Screen Grid](paper-screen-grid/) | Atelier | Preview a decorative paper-screen lattice with selectable row and column divisions and frame tone. | `npm install @brajesh31-dev/bleach-paper-screen-grid@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+| <img alt="Archive Exhibit Poster original fan-inspired illustration" src="archive-exhibit-poster/assets/archive-exhibit-poster.webp" width="148"> | [Archive Exhibit Poster](archive-exhibit-poster/) | Atelier | Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme. | `npm install @brajesh31-dev/bleach-archive-exhibit-poster@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts` |
+
+## Embedding and examples
+
+Each panel has an executable local example that loads its standalone HTML in an iframe and applies an actual sample interaction, with expected-state verification. Visit [Archive Curator example](archive-curator/examples/index.html) with the local server running; press **Run sample**. Examples are local and deliberately omit remote actions.
+
+```html
+<iframe src="archive-curator/index.html" title="Archive Curator interactive panel"></iframe>
+```
+
+See [examples guide](docs/EXAMPLES.md) and [architecture](docs/ARCHITECTURE.md). A machine-readable [catalog](catalog.json) links every component, independent package, fixture and test.
+
+## Architecture
+
+```text
+index.html, gallery.js, gallery.css       # searchable gallery
+art/diary-cover.webp                    # original unofficial cover
+component-name/
+  index.html, component-name.css, component-name.js
+  assets/                               # original fan-inspired image
+  component.json, package.json, LICENSE  # package & component metadata
+  contracts/, types/, design/            # DOM and CSS design contracts
+  docs/, examples/, tests/               # runbook, fixtures, interaction tests
+docs/                                    # collection-level developer guides
+tools/                                   # browser, static, pack and security validation
+.github/                                 # CI, Pages, manual release/packages and templates
+```
+
+The gallery's iframe loads local component pages; component source uses native DOM APIs and CSS. There are zero runtime npm dependencies. Only the browser-test runtime uses version-locked development tooling.
+
+## Accessibility and privacy
+
+Native labels and controls, keyboard-accessible interactions, visible focus treatment, reduced-motion support and responsive panels are checked at 930, 390, and 320 CSS pixels. Component-specific [accessibility review guides](archive-curator/docs/accessibility.md) document the actual controls and feedback. No blanket accessibility certification is asserted.
+
+No tracking, service calls, sign-in, external posting or database is required. Fictional state remains in the page; explicitly downloading an export creates a local file. Do not use the demos to store personal or sensitive information. See [privacy](docs/PRIVACY.md).
+
+## Testing and quality
+
+```bash
+npm test                             # structural and component contract checks
+npm run test:security                # local source/manifest safeguards
+npm run test:pack                    # clean offline installation of 26 source archives
+npm ci --prefix tools/test-runtime --ignore-scripts
+tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+npm run test:browser                 # 78 actual cases at three viewport widths
+npm run test:examples                # executable fixture-driven embedding checks
+```
+
+[Testing guide](docs/TESTING.md) explains the gates, expected checks and how failures are investigated. Browser installer and audit require access to their own official services; the production panel and offline archive tests do not require network access.
+
+## Release and security
+
+- [Changelog](CHANGELOG.md) · [release process](docs/RELEASE.md) · [package editions](docs/PACKAGES.md)
+- [Security policy](SECURITY.md) · [threat model](docs/THREAT_MODEL.md) · [dependency update policy](docs/DEPENDENCIES.md)
+
+Pages publishes only after integrity and browser checks. A manually dispatched release workflow builds code-only, checksummed archives; a separate manual GitHub Packages workflow publishes only staged registry packages after checks. Nothing is published automatically to the public npm registry.
+
+## Contribute and license
+
+See [Contributing](CONTRIBUTING.md), [Code of conduct](CODE_OF_CONDUCT.md), [support](SUPPORT.md) and [attribution notice](NOTICE.md). Maintain a single `main` branch and one real changed path per commit. Keep changes independently reviewable and exercise their actual entry points.
+
+[MIT software license](LICENSE) covers the original software only. Anime property and fan-inspired illustrations are not relicensed. No endorsement or affiliation.
