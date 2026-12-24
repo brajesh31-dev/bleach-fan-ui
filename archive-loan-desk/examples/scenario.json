@@ -1,0 +1,19 @@
+{
+  "component": "archive-loan-desk",
+  "title": "Archive Loan Desk",
+  "description": "Request the same folio twice. The one-copy availability limit prevents duplicate loans.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#loan"
+    },
+    {
+      "kind": "click",
+      "selector": "#loan"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 ON LOAN"
+  }
+}
