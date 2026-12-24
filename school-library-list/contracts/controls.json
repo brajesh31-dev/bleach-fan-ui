@@ -1,0 +1,46 @@
+{
+  "component": "school-library-list",
+  "controls": [
+    {
+      "id": "filter",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Filter",
+      "value": "All",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Read",
+          "label": "Read"
+        },
+        {
+          "value": "Unread",
+          "label": "Unread"
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset reading list",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
