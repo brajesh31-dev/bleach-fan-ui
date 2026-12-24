@@ -1,0 +1,47 @@
+{
+  "component": "folio-bookmarks",
+  "controls": [
+    {
+      "id": "page",
+      "tag": "input",
+      "type": "number",
+      "label": "Page",
+      "value": "12",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "200",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "label",
+      "tag": "input",
+      "type": "text",
+      "label": "Label",
+      "value": "Garden entry",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save bookmark",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
