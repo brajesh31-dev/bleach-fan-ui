@@ -1,0 +1,18 @@
+{
+  "slug": "school-library-list",
+  "title": "School Library List",
+  "category": "School",
+  "description": "Track fictional school library reading list progress, filtering by completion state.",
+  "package": "@brajesh31-dev/bleach-school-library-list",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-library-list.css",
+  "script": "school-library-list.js",
+  "art": "assets/school-library-list.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
