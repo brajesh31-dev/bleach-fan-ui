@@ -1,0 +1,22 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const fs = require('node:fs');
+const base = path.join(__dirname, '..');
+const read = file => JSON.parse(fs.readFileSync(path.join(base,file),'utf8'));
+test('Scroll Tags: published contract and source are coherent', () => {
+  const m = read('component.json'), controls = read('contracts/controls.json'), outputs = read('contracts/outputs.json');
+  const manifest = read('package.json'), fixture = read('examples/scenario.json'), initial = read('tests/fixtures/initial-state.json');
+  const expected = read('tests/fixtures/expected-state.json'), tokens = read('design/tokens.json');
+  assert.equal(m.slug, 'scroll-tags'); assert.equal(m.package, manifest.name); assert.equal(m.version, manifest.version);
+  assert.equal(m.slug, controls.component); assert.equal(m.slug, outputs.component); assert.equal(m.slug, fixture.component); assert.equal(m.slug,tokens.component);
+  const source = fs.readFileSync(path.join(base,m.entry),'utf8'), css=fs.readFileSync(path.join(base,m.style),'utf8');
+  for (const field of ['entry','style','script','art','controls','types','example','exampleScenario','browserTest','staticTest']) assert.ok(fs.existsSync(path.join(base,m[field])),field);
+  const ids = controls.controls.map(c=>c.id); assert.equal(ids.length,new Set(ids).size);
+  for (const id of [...ids,...outputs.outputs.map(c=>c.id)]) assert.ok(source.includes('id="'+id+'"')||source.includes("id='"+id+"'"),id);
+  for (const id of Object.keys(initial.controls)) assert.ok(ids.includes(id));
+  assert.equal(typeof initial.summary,'string'); assert.deepEqual(expected,fixture.expected); assert.ok(fixture.actions.length>0);
+  for (const [token,value] of Object.entries(tokens.customProperties)) assert.ok(css.includes(token)&&css.includes(value.trim()),token);
+  const types = fs.readFileSync(path.join(base,m.types),'utf8');
+  for (const id of [...ids,...outputs.outputs.map(c=>c.id)]) assert.ok(types.includes(JSON.stringify(id)),id);
+});
