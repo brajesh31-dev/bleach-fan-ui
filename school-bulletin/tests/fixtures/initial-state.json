@@ -1,0 +1,16 @@
+{
+  "summary": "NOTICE READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Library day",
+      "checked": null,
+      "disabled": false
+    },
+    "body": {
+      "value": "Bring a favorite book.",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
