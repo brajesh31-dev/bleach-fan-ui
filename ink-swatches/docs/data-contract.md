@@ -1,20 +1,32 @@
-# Ink Swatches: data and state
+# Ink Swatches: DOM, state and data contract
 
-Design three transparent decorative ink swatches with an adjustable common opacity and editable colors.
+[Component](../README.md) · [Implementation](../ink-swatches.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **80% OPACITY**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Three native color values are read by IDs a, b and c. The renderer creates a card for each with its hex text and a child swatch using the selected background. A common #alpha range from 10–100 is divided by 100 for CSS opacity; the text labels remain unaffected.
 
-- `#a` (input, Ink A)
-- `#b` (input, Ink B)
-- `#c` (input, Ink C)
-- `#alpha` (input, Opacity)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#swatches` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#a` | Ink A / input | #22202b |
+| `#b` | Ink B / input | #a93235 |
+| `#c` | Ink C / input | #9b79b6 |
+| `#alpha` | Opacity / input | 80; range 10–100 |
 
-The executable example expects `#summary` to become `35% OPACITY`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#swatches` — div
+- `#status` — p, role=`status`
+
+Opacity is shared across three colors, not per-color. This is a screen preview over its actual background; no new blended color values or printer calibration data are derived, and nothing is exported. Slider value is a percentage, while CSS opacity is fractional.
+
+## Observable contract
+
+Initial fixture summary: `80% OPACITY`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `35% OPACITY`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
