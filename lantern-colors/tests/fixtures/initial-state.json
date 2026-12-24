@@ -1,0 +1,21 @@
+{
+  "summary": "#AD92C4 PAPER",
+  "status": "",
+  "controls": {
+    "paper": {
+      "value": "#ad92c4",
+      "checked": null,
+      "disabled": false
+    },
+    "trim": {
+      "value": "#a93235",
+      "checked": null,
+      "disabled": false
+    },
+    "label": {
+      "value": "Moon",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
