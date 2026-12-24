@@ -1,0 +1,18 @@
+{
+  "slug": "archive-exhibit-poster",
+  "title": "Archive Exhibit Poster",
+  "category": "Atelier",
+  "description": "Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme.",
+  "package": "@brajesh31-dev/bleach-archive-exhibit-poster",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-exhibit-poster.css",
+  "script": "archive-exhibit-poster.js",
+  "art": "assets/archive-exhibit-poster.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
