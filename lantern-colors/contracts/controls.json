@@ -1,0 +1,47 @@
+{
+  "component": "lantern-colors",
+  "controls": [
+    {
+      "id": "paper",
+      "tag": "input",
+      "type": "color",
+      "label": "Paper",
+      "value": "#ad92c4",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "trim",
+      "tag": "input",
+      "type": "color",
+      "label": "Trim",
+      "value": "#a93235",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "label",
+      "tag": "input",
+      "type": "text",
+      "label": "Label",
+      "value": "Moon",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
