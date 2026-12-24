@@ -1,0 +1,21 @@
+{
+  "component": "lantern-colors",
+  "title": "Lantern Colors",
+  "description": "Choose a warm paper color and rename the decorative lantern. Only the drawn model changes.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#paper",
+      "value": "#ffcc88"
+    },
+    {
+      "kind": "value",
+      "selector": "#label",
+      "value": "Iris"
+    }
+  ],
+  "expected": {
+    "selector": "#lantern text",
+    "text": "Iris"
+  }
+}
