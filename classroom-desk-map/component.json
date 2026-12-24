@@ -1,0 +1,18 @@
+{
+  "slug": "classroom-desk-map",
+  "title": "Classroom Desk Map",
+  "category": "School",
+  "description": "Assign fictional students to empty desks in a classroom chart, ensuring each student occupies at most one seat.",
+  "package": "@brajesh31-dev/bleach-classroom-desk-map",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "classroom-desk-map.css",
+  "script": "classroom-desk-map.js",
+  "art": "assets/classroom-desk-map.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
