@@ -1,0 +1,15 @@
+{
+  "component": "origami-supply-count",
+  "title": "Origami Supply Count",
+  "description": "Reserve one unit from a finite imaginary stock. Return restores the available amount.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reserve"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "12 AVAILABLE"
+  }
+}
