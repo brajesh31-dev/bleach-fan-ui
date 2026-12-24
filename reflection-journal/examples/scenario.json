@@ -1,0 +1,20 @@
+{
+  "component": "reflection-journal",
+  "title": "Reflection Journal",
+  "description": "Save the default sample reflection and filter by garden; the unrelated entry is hidden, not deleted.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#save"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "garden"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/1 REFLECTIONS"
+  }
+}
