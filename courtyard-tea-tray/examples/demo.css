@@ -1,0 +1,7 @@
+/* Standalone embedding layout for the Courtyard Tea Tray example; does not alter component styles. */
+:root { color-scheme: light; --ink: #22202b; --paper: #f8f3e9; --accent: #a93235; --lavender: #c4b0dc; }
+* { box-sizing: border-box; } body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 72rem; padding: clamp(0.6rem, 3vw, 2rem); margin: auto; } h1 { line-height: 1.1; } header { border-bottom: 2px solid var(--ink); padding-bottom: 1rem; }
+.toolbar { display: flex; flex-wrap: wrap; gap: .7rem; padding-top: 1rem; } button { border: solid 1px var(--ink); border-radius: .3rem; background: white; color: var(--ink); padding: .75rem 1rem; font: inherit; cursor: pointer; } button:disabled { opacity: .55; cursor: not-allowed; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; } #result { padding: .7rem; border: 2px solid var(--lavender); overflow-wrap: anywhere; } #result[data-pass="false"] { border-color: var(--accent); }
+iframe { display: block; width: 100%; min-height: 38rem; border: 1px solid var(--ink); background: white; } footer { padding: 1rem 0; } a { color: var(--accent); } @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
