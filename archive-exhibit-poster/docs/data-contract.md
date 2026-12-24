@@ -1,23 +1,35 @@
-# Archive Exhibit Poster: data and state
+# Archive Exhibit Poster: DOM, state and data contract
 
-Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme.
+[Component](../README.md) · [Implementation](../archive-exhibit-poster.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **POSTER READY**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Title and date are mirrored into output text, Stamp writes the selected character, and Theme writes #poster data-theme. Summary is POSTER READY if the trimmed title is nonempty and date exists; the chosen stamp and theme do not determine readiness.
 
-- `#title` (input, Exhibit title)
-- `#date` (input, Date)
-- `#symbol` (select, Stamp); options: ✦, ◈, ○
-- `#theme` (select, Theme); options: Rice paper, Ink
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#poster` (div)
-- `#stamp` (div)
-- `#title-out` (h3)
-- `#date-out` (p)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#title` | Exhibit title / input | Moon Archive |
+| `#date` | Date / input | 2026-12-24 |
+| `#symbol` | Stamp / select | ✦; choices: ✦ (`✦`), ◈ (`◈`), ○ (`○`) |
+| `#theme` | Theme / select | Rice paper; choices: Rice paper (`Rice paper`), Ink (`Ink`) |
 
-The executable example expects `#stamp` to become `◈`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#poster` — div
+- `#stamp` — div
+- `#title-out` — h3
+- `#date-out` — p
+- `#status` — p, role=`status`
+
+Ready means only the required title/date are present. Whitespace-only title is incomplete. Stamp is one of ✦, ◈, ○ and theme is Rice paper or Ink; text is inserted literally. There is no remote exhibit booking or invitation service.
+
+## Observable contract
+
+Initial fixture summary: `POSTER READY`. After the [sample actions](../examples/scenario.json), `#stamp` has the exact text `◈`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
