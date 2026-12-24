@@ -1,0 +1,24 @@
+{
+  "component": "courtyard-layout",
+  "title": "Courtyard Layout",
+  "description": "Place two decorative lantern tokens into distinct spaces. Clear empties the local display.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#layout button:first-child"
+    },
+    {
+      "kind": "value",
+      "selector": "#pattern",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "#layout button:nth-child(2)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/9 FILLED"
+  }
+}
