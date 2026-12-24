@@ -1,0 +1,21 @@
+{
+  "summary": "0 ON LOAN",
+  "status": "",
+  "controls": {
+    "folio": {
+      "value": "Moon archive",
+      "checked": null,
+      "disabled": false
+    },
+    "person": {
+      "value": "Ichigo",
+      "checked": null,
+      "disabled": false
+    },
+    "loan": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
