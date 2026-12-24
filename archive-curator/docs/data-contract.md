@@ -1,23 +1,35 @@
-# Archive Curator: data and state
+# Archive Curator: DOM, state and data contract
 
-Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset.
+[Component](../README.md) · [Implementation](../archive-curator.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0/5 ASSIGNED**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Five reader indices 0–4 represent Ichigo, Rukia, Uryu, Orihime and Renji. The five desk slots initially contain null. The renderer maps indices to names and uses the matching crop from the portrait strip. Moving a reader already assigned swaps the prior and target seat contents; selecting an unassigned reader for an occupied desk replaces its former occupant. The selected reader and the checked flag are independent of the desk array. Undo retains snapshots of assignments, not the selected-reader control.
 
-- `#desk` (select, Desk); options: Moonlit ink, School records, Festival lanterns, Garden folios, Paper geometry
-- `#assign` (button, Assign reader)
-- `#check` (button, Check clues)
-- `#undo` (button, Undo assignment)
-- `#reset` (button, Reset puzzle)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#readers` (div)
-- `#desks` (div)
-- `#clues` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#desk` | Desk / select | 0; choices: Moonlit ink (`0`), School records (`1`), Festival lanterns (`2`), Garden folios (`3`), Paper geometry (`4`) |
+| `#assign` | Assign reader / button | — |
+| `#check` | Check clues / button | — |
+| `#undo` | Undo assignment / button | —; initially disabled |
+| `#reset` | Reset puzzle / button | — |
 
-The executable example expects `#summary` to become `1/5 ASSIGNED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#readers` — div
+- `#desks` — div
+- `#clues` — div
+- `#status` — p, role=`status`
+
+A repeated assignment to the same desk makes no new history entry and shows Reader already at this desk. Correctness feedback becomes pending after an assignment or undo. The uniqueness invariant is the number of distinct non-null reader indices, not the number of clicks. There is no export or persistent progress.
+
+## Observable contract
+
+Initial fixture summary: `0/5 ASSIGNED`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `1/5 ASSIGNED`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
