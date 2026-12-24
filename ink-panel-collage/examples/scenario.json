@@ -1,0 +1,15 @@
+{
+  "component": "ink-panel-collage",
+  "title": "Ink Panel Collage",
+  "description": "Move the selected layer to the front. Existing layers remain independent.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#front"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "IVORY → LAVENDER → INK"
+  }
+}
