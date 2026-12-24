@@ -1,0 +1,18 @@
+{
+  "slug": "paper-screen-grid",
+  "title": "Paper Screen Grid",
+  "category": "Atelier",
+  "description": "Preview a decorative paper-screen lattice with selectable row and column divisions and frame tone.",
+  "package": "@brajesh31-dev/bleach-paper-screen-grid",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "paper-screen-grid.css",
+  "script": "paper-screen-grid.js",
+  "art": "assets/paper-screen-grid.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
