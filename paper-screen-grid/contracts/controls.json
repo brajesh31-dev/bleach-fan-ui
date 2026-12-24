@@ -1,0 +1,47 @@
+{
+  "component": "paper-screen-grid",
+  "controls": [
+    {
+      "id": "rows",
+      "tag": "input",
+      "type": "range",
+      "label": "Rows",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "2",
+      "max": "8",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "cols",
+      "tag": "input",
+      "type": "range",
+      "label": "Columns",
+      "value": "5",
+      "checked": null,
+      "disabled": false,
+      "min": "2",
+      "max": "8",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Frame color",
+      "value": "#22202b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
