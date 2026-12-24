@@ -1,0 +1,60 @@
+{
+  "component": "shelf-labels",
+  "controls": [
+    {
+      "id": "prefix",
+      "tag": "input",
+      "type": "text",
+      "label": "Prefix",
+      "value": "FOLIO",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Count",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "sep",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Separator",
+      "value": "-",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "-",
+          "label": "-"
+        },
+        {
+          "value": "·",
+          "label": "·"
+        },
+        {
+          "value": "/",
+          "label": "/"
+        }
+      ]
+    }
+  ]
+}
