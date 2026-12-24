@@ -1,19 +1,31 @@
-# Garden Tile Pattern: data and state
+# Garden Tile Pattern: DOM, state and data contract
 
-Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs.
+[Component](../README.md) · [Implementation](../garden-tile-pattern.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0/16 TILES**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+A 16-cell array represents a four by four decorative grid. Each activation stores a copy of the prior array before assigning 0, 1 or 2. With Mirror enabled, the code writes the corresponding cell on the opposite row in the same column (zero-based 12 - 4*floor(i/4) + i%4). Undo restores a whole previous array.
 
-- `#tile` (select, Tile); options: Ivory, Ink, Clear
-- `#mirror` (input, unlabeled visual button)
-- `#undo` (button, Undo tile)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#garden` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#tile` | Tile / select | 1; choices: Ivory (`1`), Ink (`2`), Clear (`0`) |
+| `#mirror` | (see enclosing visible label) / input | checked |
+| `#undo` | Undo tile / button | —; initially disabled |
 
-The executable example expects `#summary` to become `2/16 TILES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#garden` — div
+- `#status` — p, role=`status`
+
+The mirror axis is across rows, not left-right across columns; this is why tile 1 relates to tile 13. Undo snapshots each activation including a mirror pair. The renderer counts nonzero cells, so recolor need not change occupancy. The arrangement has no external plan or physical dimensions.
+
+## Observable contract
+
+Initial fixture summary: `0/16 TILES`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `2/16 TILES`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
