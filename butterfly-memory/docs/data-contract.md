@@ -1,17 +1,29 @@
-# Butterfly Memory: data and state
+# Butterfly Memory: DOM, state and data contract
 
-Match four pairs of original decorative archive motifs with keyboard controls and move counting.
+[Component](../README.md) · [Implementation](../butterfly-memory.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **0/4 MATCHES · 0 MOVES**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+The eight-card deck is fixed: Iris, Butterfly, Moon, Lantern, Moon, Iris, Lantern, Butterfly. Open indices represent turned unmatched cards, a Set holds matched indices, and moves increments for every pair of distinct cards opened. Matching leaves both indices disabled; a mismatch stays open until the next activation clears the pair and reveals a new card.
 
-- `#reset` (button, Reset puzzle)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#cards` (div)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#reset` | Reset puzzle / button | — |
 
-The executable example expects `#summary` to become `1/4 MATCHES · 1 MOVES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#cards` — div
+- `#status` — p, role=`status`
+
+Clicking the same open index again before its partner does not count a move. Matched buttons are disabled; they cannot add further pairs. After a mismatch the next valid activation closes the previous pair, not a delayed timer. There is no leaderboard, export or saved progress.
+
+## Observable contract
+
+Initial fixture summary: `0/4 MATCHES · 0 MOVES`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `1/4 MATCHES · 1 MOVES`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
