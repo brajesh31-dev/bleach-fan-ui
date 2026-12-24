@@ -1,0 +1,20 @@
+{
+  "component": "lantern-program",
+  "title": "Lantern Program",
+  "description": "Move Lantern display into the first fictional slot. Existing activities swap rather than duplicate.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#activity",
+      "value": "Lantern display"
+    },
+    {
+      "kind": "click",
+      "selector": "#move"
+    }
+  ],
+  "expected": {
+    "selector": "#program .card:first-child",
+    "text": "18:00 · Lantern display"
+  }
+}
