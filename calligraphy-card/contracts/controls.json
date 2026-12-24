@@ -1,0 +1,56 @@
+{
+  "component": "calligraphy-card",
+  "controls": [
+    {
+      "id": "phrase",
+      "tag": "input",
+      "type": "text",
+      "label": "Short phrase",
+      "value": "Moon Folio",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "dir",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Orientation",
+      "value": "vertical",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "vertical",
+          "label": "Vertical"
+        },
+        {
+          "value": "horizontal",
+          "label": "Horizontal"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Ink",
+      "value": "#22202b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
