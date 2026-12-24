@@ -1,0 +1,16 @@
+{
+  "summary": "4 SCROLLS",
+  "status": "",
+  "controls": {
+    "search": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "section": {
+      "value": "All",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
