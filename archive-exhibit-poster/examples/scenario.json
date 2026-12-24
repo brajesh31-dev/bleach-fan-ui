@@ -1,0 +1,21 @@
+{
+  "component": "archive-exhibit-poster",
+  "title": "Archive Exhibit Poster",
+  "description": "Choose the diamond stamp and ink theme; the poster remains a local decorative preview.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#symbol",
+      "value": "◈"
+    },
+    {
+      "kind": "value",
+      "selector": "#theme",
+      "value": "Ink"
+    }
+  ],
+  "expected": {
+    "selector": "#stamp",
+    "text": "◈"
+  }
+}
