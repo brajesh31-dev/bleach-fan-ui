@@ -1,0 +1,21 @@
+{
+  "summary": "4 LABELS",
+  "status": "",
+  "controls": {
+    "prefix": {
+      "value": "FOLIO",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    },
+    "sep": {
+      "value": "-",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
