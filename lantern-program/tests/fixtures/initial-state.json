@@ -1,0 +1,21 @@
+{
+  "summary": "4 ACTIVITIES",
+  "status": "",
+  "controls": {
+    "activity": {
+      "value": "Paper exhibition",
+      "checked": null,
+      "disabled": false
+    },
+    "slot": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "move": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
