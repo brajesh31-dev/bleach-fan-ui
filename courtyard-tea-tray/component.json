@@ -1,0 +1,18 @@
+{
+  "slug": "courtyard-tea-tray",
+  "title": "Courtyard Tea Tray",
+  "category": "Courtyard",
+  "description": "Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places.",
+  "package": "@brajesh31-dev/bleach-courtyard-tea-tray",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "courtyard-tea-tray.css",
+  "script": "courtyard-tea-tray.js",
+  "art": "assets/courtyard-tea-tray.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
