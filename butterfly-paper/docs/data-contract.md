@@ -1,19 +1,31 @@
-# Butterfly Paper: data and state
+# Butterfly Paper: DOM, state and data contract
 
-Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions.
+[Component](../README.md) · [Implementation](../butterfly-paper.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **75 DRAWING UNITS**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+The SVG uses four mirrored polygons around x=125 and a center body rectangle. Spread is a drawing-coordinate value from 45 to 105, applied symmetrically to the horizontal wing endpoints. Upper and lower wings are colored separately with the two native color inputs. Each input event reconstructs the geometry.
 
-- `#upper` (input, Upper wings)
-- `#lower` (input, Lower wings)
-- `#spread` (input, Wing spread)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#butterfly` (svg)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#upper` | Upper wings / input | #9b79b6 |
+| `#lower` | Lower wings / input | #a93235 |
+| `#spread` | Wing spread / input | 75; range 45–105 |
 
-The executable example expects `#summary` to become `90 DRAWING UNITS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#butterfly` — svg
+- `#status` — p, role=`status`
+
+The spread range is a bounded ornamental drawing control, not a measurement of a living creature. The renderer does not generate instructions, animate wing motion or export SVG. Color changes preserve geometry and spread changes preserve the selected color values.
+
+## Observable contract
+
+Initial fixture summary: `75 DRAWING UNITS`. After the [sample actions](../examples/scenario.json), `#summary` has the exact text `90 DRAWING UNITS`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
