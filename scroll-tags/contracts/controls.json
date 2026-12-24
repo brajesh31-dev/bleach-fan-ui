@@ -1,0 +1,64 @@
+{
+  "component": "scroll-tags",
+  "controls": [
+    {
+      "id": "tag",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Case tag",
+      "value": "Garden",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "School",
+          "label": "School"
+        },
+        {
+          "value": "Lantern",
+          "label": "Lantern"
+        },
+        {
+          "value": "Paper",
+          "label": "Paper"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add tag",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export tags",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
