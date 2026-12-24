@@ -1,0 +1,18 @@
+{
+  "slug": "ink-panel-collage",
+  "title": "Ink Panel Collage",
+  "category": "Atelier",
+  "description": "Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity.",
+  "package": "@brajesh31-dev/bleach-ink-panel-collage",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "ink-panel-collage.css",
+  "script": "ink-panel-collage.js",
+  "art": "assets/ink-panel-collage.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
