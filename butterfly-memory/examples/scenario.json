@@ -1,0 +1,19 @@
+{
+  "component": "butterfly-memory",
+  "title": "Butterfly Memory",
+  "description": "Reveal a matching pair in the fixed sample deck; one move and one match are counted.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#cards button:nth-child(1)"
+    },
+    {
+      "kind": "click",
+      "selector": "#cards button:nth-child(6)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 MATCHES · 1 MOVES"
+  }
+}
