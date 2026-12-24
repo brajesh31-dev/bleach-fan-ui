@@ -1,0 +1,24 @@
+{
+  "component": "courtyard-tea-tray",
+  "title": "Courtyard Tea Tray",
+  "description": "Place two fictional cup tokens in different positions. Clear empties the diagram.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#tray button:first-child"
+    },
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "#tray button:nth-child(3)"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/6 CUPS"
+  }
+}
