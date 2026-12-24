@@ -1,0 +1,21 @@
+{
+  "summary": "VERTICAL CARD",
+  "status": "",
+  "controls": {
+    "phrase": {
+      "value": "Moon Folio",
+      "checked": null,
+      "disabled": false
+    },
+    "dir": {
+      "value": "vertical",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#22202b",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
