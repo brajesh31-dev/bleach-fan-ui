@@ -1,0 +1,18 @@
+{
+  "slug": "lantern-program",
+  "title": "Lantern Program",
+  "category": "Courtyard",
+  "description": "Arrange an imaginary courtyard festival program in a sequence and preview the time slots.",
+  "package": "@brajesh31-dev/bleach-lantern-program",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lantern-program.css",
+  "script": "lantern-program.js",
+  "art": "assets/lantern-program.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
