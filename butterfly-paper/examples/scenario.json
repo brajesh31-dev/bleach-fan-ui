@@ -1,0 +1,21 @@
+{
+  "component": "butterfly-paper",
+  "title": "Butterfly Paper",
+  "description": "Adjust mirrored drawing geometry and upper wing color. It is an ornamental drawing only.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#spread",
+      "value": "90"
+    },
+    {
+      "kind": "value",
+      "selector": "#upper",
+      "value": "#aabbcc"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "90 DRAWING UNITS"
+  }
+}
