@@ -1,22 +1,43 @@
 # Shelf Labels
 
-Design a local set of printable shelf labels with prefix, quantity and separator choices.
+![Shelf Labels original fan-inspired illustration](assets/shelf-labels.webp)
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional peaceful archive only.
+Design a local set of printable shelf labels with prefix, quantity and separator choices. This independent interactive panel uses browser-native controls and a local visual model; there is no framework, external service or account requirement.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-bleach-shelf-labels-0.1.0.tgz`.
+**Category:** Archive · **Version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/shelf-labels/) · [Runnable worked example](examples/index.html)
 
-## Examples, tests and contracts
+## Start here
 
-- [Usage walkthrough](docs/usage.md) and [executable embedding example](examples/index.html)
-- [Accessibility](docs/accessibility.md) · [integration](docs/integration.md) · [design tokens](docs/design-tokens.md)
-- [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
-- [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
+Open [the standalone component](index.html) and follow the [worked scenario](docs/usage.md#a-worked-interaction). The default state is `4 LABELS`. The included fixture expects `#labels .card:first-child` to report `FOLIO/01`. See the full [usage walkthrough](docs/usage.md) for the exact action sequence.
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+## Install or embed
+
+From the collection checkout:
+
+```sh
+npm pack ./shelf-labels --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-bleach-shelf-labels-0.1.0.tgz --ignore-scripts
+```
+
+The code-only GitHub Packages command, once the corresponding version is visibly published, is:
 
 ```sh
 npm install @brajesh31-dev/bleach-shelf-labels@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+
+## Detailed reference
+
+- [Usage and worked scenario](docs/usage.md)
+- [State model, selectors, constraints and output contract](docs/data-contract.md)
+- [Accessibility and keyboard review](docs/accessibility.md)
+- [Integration and executable examples](docs/integration.md)
+- [Visual tokens and customization](docs/design-tokens.md)
+- [Troubleshooting and targeted QA](docs/troubleshooting.md)
+- [Machine-readable manifest](component.json), [control schema](contracts/controls.json), [typed selectors](types/component.d.ts)
+- [Behavioral browser scenario](tests/interaction.cjs), [static contract test](tests/contract.test.cjs), [initial fixture](tests/fixtures/initial-state.json), [expected fixture](tests/fixtures/expected-state.json)
+
+## Scope and rights
+
+Review the [constraints](docs/usage.md#constraints-and-recovery) before reuse. Original generated fan-inspired illustration does not imply affiliation or authorization from anime rights holders. The [software license](LICENSE) covers original code only; underlying anime property and fan illustration rights remain excluded.
