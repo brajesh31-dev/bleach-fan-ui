@@ -1,0 +1,24 @@
+{
+  "component": "classroom-desk-map",
+  "title": "Classroom Desk Map",
+  "description": "Move the selected fictional student from the first to the third desk, preserving uniqueness.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#desk",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/6 OCCUPIED"
+  }
+}
