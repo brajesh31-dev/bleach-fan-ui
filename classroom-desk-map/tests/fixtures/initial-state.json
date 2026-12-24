@@ -1,0 +1,21 @@
+{
+  "summary": "0/6 OCCUPIED",
+  "status": "",
+  "controls": {
+    "student": {
+      "value": "Ichigo",
+      "checked": null,
+      "disabled": false
+    },
+    "desk": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "assign": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
