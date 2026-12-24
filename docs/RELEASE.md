@@ -30,7 +30,7 @@ A package lifecycle version is a distribution identity, not merely a tag in READ
 
 ## Dispatch the correct GitHub action
 
-The [release workflow](../.github/workflows/release.yml) and [packages workflow](../.github/workflows/packages.yml) are separate manual dispatches with typed confirmation values. Their jobs use the current main ref and require successful source/contract checks, locked dependency advisory audit, actual browser/embedding cases, offline illustrated packaging, then code-only stage and its browser/embedding checks. The dispatch target must be verified in GitHub: the workflow itself does not authorize a publication to another repository.
+The [release workflow](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/release.yml) and [packages workflow](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/packages.yml) are separate manual dispatches with typed confirmation values. Their jobs use the current main ref and require successful source/contract checks, locked dependency advisory audit, actual browser/embedding cases, offline illustrated packaging, then code-only stage and its browser/embedding checks. The dispatch target must be verified in GitHub: the workflow itself does not authorize a publication to another repository.
 
 The release workflow creates the version tag only if not already present as a release. Attachments are the 26 code-only .tgz archives, SHA256SUMS and packages.json. GitHub may automatically expose source ZIP/tar archives for the tag containing already-public source art; those are not the code-only approved distributable assets and the software-only license does not grant art rights.
 
