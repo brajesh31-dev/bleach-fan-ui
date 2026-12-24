@@ -1,0 +1,102 @@
+{
+  "component": "reflection-journal",
+  "controls": [
+    {
+      "id": "date",
+      "tag": "input",
+      "type": "date",
+      "label": "Date",
+      "value": "2026-12-24",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "note",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Reflection",
+      "value": "Read a new folio.",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "theme",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Theme",
+      "value": "School",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "School",
+          "label": "School"
+        },
+        {
+          "value": "Friendship",
+          "label": "Friendship"
+        },
+        {
+          "value": "Art",
+          "label": "Art"
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save reflection",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "search",
+      "tag": "input",
+      "type": "search",
+      "label": "Search",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export journal",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
