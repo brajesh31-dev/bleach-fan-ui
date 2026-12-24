@@ -1,0 +1,19 @@
+{
+  "component": "butterfly-memory",
+  "controls": [
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset puzzle",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
