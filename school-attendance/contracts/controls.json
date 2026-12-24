@@ -1,0 +1,47 @@
+{
+  "component": "school-attendance",
+  "controls": [
+    {
+      "id": "all",
+      "tag": "button",
+      "type": "submit",
+      "label": "Mark all present",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear attendance",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export attendance",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
