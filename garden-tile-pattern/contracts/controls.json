@@ -1,0 +1,60 @@
+{
+  "component": "garden-tile-pattern",
+  "controls": [
+    {
+      "id": "tile",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Tile",
+      "value": "1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1",
+          "label": "Ivory"
+        },
+        {
+          "value": "2",
+          "label": "Ink"
+        },
+        {
+          "value": "0",
+          "label": "Clear"
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": true,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo tile",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
