@@ -1,0 +1,60 @@
+{
+  "component": "origami-supply-count",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Supply",
+      "value": "Ivory paper",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Ivory paper",
+          "label": "Ivory paper"
+        },
+        {
+          "value": "Lavender paper",
+          "label": "Lavender paper"
+        },
+        {
+          "value": "Red paper",
+          "label": "Red paper"
+        }
+      ]
+    },
+    {
+      "id": "reserve",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reserve sheet",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "return",
+      "tag": "button",
+      "type": "submit",
+      "label": "Return sheet",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
