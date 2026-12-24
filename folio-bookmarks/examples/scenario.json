@@ -1,0 +1,24 @@
+{
+  "component": "folio-bookmarks",
+  "title": "Folio Bookmarks",
+  "description": "Save the initial folio, then page 3. Bookmarks sort by page; local removal is reversible by re-adding.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#save"
+    },
+    {
+      "kind": "value",
+      "selector": "#page",
+      "value": "3"
+    },
+    {
+      "kind": "click",
+      "selector": "#save"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 BOOKMARKS"
+  }
+}
