@@ -6,10 +6,10 @@ The repository keeps one upstream main branch and genuine single-file commits. T
 
 | Workflow | Trigger | Job privileges and gate |
 | --- | --- | --- |
-| [gallery.yml](../.github/workflows/gallery.yml) | push to main, pull_request verification, manual | verify read-only source, contract/security, managed Playwright browser, real interactions and examples, offline source packages, Pages artifact and examples; deploy only on main, with pages and id-token writes |
-| [security.yml](../.github/workflows/security.yml) | schedule, manual, selected main dependency/security path pushes | read-only source policy and locked advisory audit |
-| [release.yml](../.github/workflows/release.yml) | manual confirmation only | source, lock audit, browser, examples, source and code-only stage checks before contents-write release publication at exact main |
-| [packages.yml](../.github/workflows/packages.yml) | manual confirmation only | same evidence then packages-write only, GitHub scoped registry, exact integrity verification |
+| [gallery.yml](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/gallery.yml) | push to main, pull_request verification, manual | verify read-only source, contract/security, managed Playwright browser, real interactions and examples, offline source packages, Pages artifact and examples; deploy only on main, with pages and id-token writes |
+| [security.yml](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/security.yml) | schedule, manual, selected main dependency/security path pushes | read-only source policy and locked advisory audit |
+| [release.yml](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/release.yml) | manual confirmation only | source, lock audit, browser, examples, source and code-only stage checks before contents-write release publication at exact main |
+| [packages.yml](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/.github/workflows/packages.yml) | manual confirmation only | same evidence then packages-write only, GitHub scoped registry, exact integrity verification |
 
 GitHub-hosted workflow execution verifies the pinned managed browser install step separate from any local fallback. Use the current workflow files, not a stale command from an older commit, when assessing a run.
 
