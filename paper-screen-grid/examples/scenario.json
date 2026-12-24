@@ -1,0 +1,16 @@
+{
+  "component": "paper-screen-grid",
+  "title": "Paper Screen Grid",
+  "description": "Change rows to 6 while keeping 5 columns; the decorative grid has 30 panels.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#rows",
+      "value": "6"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "30 PAPER PANELS"
+  }
+}
