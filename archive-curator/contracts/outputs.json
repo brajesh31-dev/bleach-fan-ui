@@ -1,0 +1,30 @@
+{
+  "component": "archive-curator",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "readers",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "desks",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "clues",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
