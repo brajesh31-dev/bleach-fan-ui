@@ -1,0 +1,20 @@
+{
+  "component": "shelf-labels",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "labels",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
