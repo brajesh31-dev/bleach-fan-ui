@@ -1,19 +1,31 @@
-# Lantern Colors: data and state
+# Lantern Colors: DOM, state and data contract
 
-Design an original stylized paper lantern with selectable paper color, trim and decorative label.
+[Component](../README.md) · [Implementation](../lantern-colors.js) · [Interaction test](../tests/interaction.cjs)
 
-Initial summary: **#AD92C4 PAPER**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+## State model
 
-## Input targets
+Every change redraws an SVG with a paper-filled ellipse, trim-colored rectangular caps and horizontal rules, and one centered text node. Paper and trim come from native color inputs; label is assigned via textContent. The summary is the uppercase paper hex value followed by PAPER.
 
-- `#paper` (input, Paper)
-- `#trim` (input, Trim)
-- `#label` (input, Label)
+The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
-## Application outputs
+## Native inputs
 
-- `#summary` (span)
-- `#lantern` (svg)
-- `#status` (p, role=status)
+| Document selector | Native control | Initial state and accepted options |
+| --- | --- | --- |
+| `#paper` | Paper / input | #ad92c4 |
+| `#trim` | Trim / input | #a93235 |
+| `#label` | Label / input | Moon |
 
-The executable example expects `#lantern text` to become `Iris`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+These are the actual static controls captured by [controls.json](../contracts/controls.json). A document-level selector is scoped to this one page; dynamic rows/buttons are deliberately rendered by the actual script rather than listed as fixed IDs.
+
+## Outputs and invariants
+
+- `#summary` — span
+- `#lantern` — svg
+- `#status` — p, role=`status`
+
+Changes are drawn on input, not stored to a backend or exported. Arbitrary text remains text, and there is no guarantee a very long label will fit inside the drawing. Colors are native input values, not arbitrary CSS expressions.
+
+## Observable contract
+
+Initial fixture summary: `#AD92C4 PAPER`. After the [sample actions](../examples/scenario.json), `#lantern text` has the exact text `Iris`. The [expected-state fixture](../tests/fixtures/expected-state.json) supplies this comparison to the example harness. Read the [typed selector definitions](../types/component.d.ts) for the selector union and scenario shape. The static contract test checks manifest/fixture/selector references; the browser scenario checks behavior at three widths. Neither exposes a mutable application object or a network service.
