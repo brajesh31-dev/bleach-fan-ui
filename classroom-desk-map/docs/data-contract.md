@@ -8,6 +8,10 @@ A six-slot array holds null or a fictional student name. Selecting an existing s
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Selecting a student or desk does not immediately update the map: only Assign commits the change. Moving to another occupied desk discards its former occupant rather than swapping, and the original slot clears. Native select values for desks are zero based (0–5), whereas cards are labeled 1–6. Native choices are the input boundary; there is no external roster or slot validation API. The illustrated HTML presets are not supplied in code-only packages; use your own neutral fictional roster with an exact compatible desk-value set in authorized host markup.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
