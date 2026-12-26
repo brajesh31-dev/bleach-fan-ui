@@ -20,7 +20,7 @@ Continuous Pages verification is separate from scheduled read-only security revi
 
 ## Decision 5: illustrated source distinct from code-only distribution
 
-The public source and Pages contain original unofficial fan-inspired illustrations; the MIT notice is limited to original code and does not grant anime IP or fan-art rights. Registry and explicit release assets are produced with neutral original geometric SVG decoration and verified separate output. Source manifests retain their private publication guard, while only staged copies are adjusted for GitHub's npm registry. This avoids accidental licensing expansion and wrong registry targets at the price of two projections that both need tests. The code-only edition is intentionally visually different and transparently labeled.
+The public source and Pages contain original unofficial fan-inspired illustrations; the MIT notice is limited to original code and does not grant anime IP or fan-art rights. Historical v0.1.0 used a neutral SVG/HTML archive design and remains immutable. Proposed v0.1.1 is strict original JS/CSS plus reviewed existing declarations/docs/license/metadata, no markup/art/examples; two named-character held runtimes stay source-only. No registry stage or publication is requested.
 
 ## Decision 6: precise evidence rather than inflated counts
 
