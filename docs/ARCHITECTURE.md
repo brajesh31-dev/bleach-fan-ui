@@ -4,7 +4,7 @@ The root gallery builds cards from its chapter catalog, filters by category/sear
 
 The independent component manifest points to DOM contracts, design tokens, example and browser test. The root catalog indexes them. Per-component fixture/contract checks catch mismatched IDs, package names, paths and expected state. The browser runner loads each scenario and checks actual control transitions. Examples load a local fixture, interact with native controls and compare output text; they are not replacements for the deeper scenario tests.
 
-Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration; proposed v0.1.1 excludes all markup/art, examples and held runtime.
+Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration; verified v0.1.1 excludes all markup/art, examples and held runtime.
 
 See [testing](TESTING.md) and [package editions](PACKAGES.md).
 
