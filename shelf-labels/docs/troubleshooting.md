@@ -20,7 +20,11 @@ TEST_ONLY=shelf-labels node tools/test-components.cjs
 TEST_ONLY=shelf-labels node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/shelf-labels.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/shelf-labels.webp` decodes in the illustrated source; the new v0.1.1 code-only preview omits HTML and all artwork, including neutral SVG placeholders. Test compatible authorized consumer markup rather than expecting an illustrated standalone page from the new archive.
+
+## Actual state diagnostic
+
+The output is only a browser screen preview; there is no print dialog, printer command, PDF or file export. Native trimmed prefix plus selected separator and two-digit index; blank/fractional/invalid count clears all labels and marks INVALID rather than retaining stale result. Inputs/select use input events.
 
 ## When to report an issue
 
