@@ -6,9 +6,8 @@ Use Node 20+ for development. Production demos have no runtime package dependenc
 npm test
 npm run test:security
 npm run test:pack
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already installed compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to the installed module path if needed
 npm run test:browser
 npm run test:examples
 ```
@@ -53,12 +52,10 @@ Use the component slug (comma-separated slugs are accepted by the component/exam
 ```sh
 node tools/build-pages.cjs /tmp/bleach-pages-check
 EXAMPLE_ROOT=/tmp/bleach-pages-check node tools/test-examples.cjs
-node tools/stage-code-packages.cjs /tmp/bleach-code-check
-COMPONENT_ROOT=/tmp/bleach-code-check/staged GALLERY_ROOT=/tmp/bleach-code-check/staged node tools/verify-all.cjs
-EXAMPLE_ROOT=/tmp/bleach-code-check/staged node tools/test-examples.cjs
+# Historical neutral stage omitted: not v0.1.1 evidence.
 ```
 
-Use fresh empty destinations; the tools intentionally refuse to reuse nonempty output directories. The stage creates verified local archives but never contacts a package registry. Source and staged browser checks are separate because neutral SVG transforms and allowlists affect what a consumer really receives.
+Historical source/neutral archive gates validate their respective formats, not the narrower candidate. Proposed v0.1.1 requires exact original installed JS/CSS response paths/bytes, independently authorized fixture markup, audited existing type declarations and artifact allowlist. Archive Curator and School Attendance stay source-only. No actual npm staging, polling or publication is requested.
 
 ## Advisory checks and distinct environments
 
