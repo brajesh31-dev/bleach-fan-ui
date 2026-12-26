@@ -15,3 +15,7 @@ Do not include personal data, access tokens or protected external material. See 
 - **Suspected vulnerability:** use private security reporting rather than public steps containing sensitive details.
 
 We do not claim a paid support SLA, guarantee every browser configuration, provide a server API, or represent the anime rights holders. The sample data is fictional and the gallery is a demonstration of local controls. The support goal is to make genuine issues reproducible and assessable; a clear description with the exact component and actual result is more helpful than a long log with unrelated private data.
+
+## Identify the edition
+
+The illustrated source/Pages, historical neutral v0.1.0 and deferred JS/CSS-only v0.1.1 are distinct. Archive Curator and School Attendance remain source-only. The proposed candidate has no markup/art/examples. Use authorized source if a new artifact is unavailable; do not guess registry names, poll or authenticate unnecessarily. Include exact source revision, chapter and fictional native actions in a support request.
