@@ -25,3 +25,7 @@ Example: changing Garden Tile Pattern's mirrored placement requires understandin
 - Describe exact changed behavior, test commands/results and any limitations. Provide review evidence rather than self-approving, forcing a merge or bypassing branch rules.
 
 See [interaction patterns](docs/INTERACTION_PATTERNS.md) for reusable concepts, [issue triage](docs/ISSUE_TRIAGE.md) for defect reports, and [workflow runbook](docs/WORKFLOW_RUNBOOK.md) for release and CI checks. Do not report a package as published unless the registry and exact version were verified.
+
+## Edition and code review scope
+
+Keep illustrated source and historical v0.1.0 unchanged. The deferred original JS/CSS-only v0.1.1 scope holds Archive Curator and School Attendance; other 23 technical candidates and umbrella require reviewed declarations/docs/license/metadata, no markup/art/examples or franchise data. Source-side rich examples remain independent. Do not invoke legacy publisher or treat source fallback as installed evidence. No actual npm staging/submission now.
