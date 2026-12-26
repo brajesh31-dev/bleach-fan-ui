@@ -8,6 +8,10 @@ The model initializes Ivory paper 6, Lavender paper 4 and Red paper 3 available.
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+The UI disables Reserve at zero and Return at the original stock cap; click handlers themselves simply decrement/increment without a second bounds guard. Do not re-enable or invoke disabled controls. Returning an item always increments the currently selected supply, not a separate reservation history. Refresh restores simulated inventory; this is no real stock reservation service.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
