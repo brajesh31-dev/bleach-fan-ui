@@ -8,6 +8,10 @@ Entries form an array of objects with date, note, theme. Save requires a nonempt
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+A rejected Save writes an error to #status; subsequent successful saves or removals do not explicitly clear it, so that message can be stale. Save trims note before storing; date and theme remain selected, even when note clears. Duplicate date/note/theme records may exist independently and removal compares object identity. Search uses literal lowercased substring without trimming; export includes all records regardless of filter. A downloaded file may contain sensitive entered text, so only use deliberately shared fictional notes; no export executed in this review.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
