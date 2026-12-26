@@ -20,7 +20,11 @@ TEST_ONLY=folio-bookmarks node tools/test-components.cjs
 TEST_ONLY=folio-bookmarks node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/folio-bookmarks.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/folio-bookmarks.webp` decodes in the illustrated source; the new v0.1.1 code-only preview omits HTML and all artwork, including neutral SVG placeholders. Test compatible authorized consumer markup rather than expecting an illustrated standalone page from the new archive.
+
+## Actual state diagnostic
+
+Save overwrites existing page label, not a second count. Integer page1–200 and nonblank trimmed label required. Blank/fraction/out of range leaves current Map intact and writes validation status; a later successful edit does not clear prior status. Remove by page; no undo/export. Compare actual rows and numeric sort.
 
 ## When to report an issue
 
