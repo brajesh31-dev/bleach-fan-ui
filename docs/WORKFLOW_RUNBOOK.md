@@ -25,11 +25,11 @@ The scheduled read-only review detects matching known advisories in locked depen
 
 ## Explicit publication cases
 
-The release dispatch input must match release-code-only; the package dispatch input must match publish-github-packages. Both are manually initiated from main, not triggered automatically by any push. Before dispatch, confirm exact candidate, code-only artifacts, version availability, GitHub account and included usage. Public package visibility is separate from the archive name; verify it explicitly afterward. Never set an npmjs.org destination or copy a token into a project file. GitHub Actions uses a short-lived token passed in job environment and a temporary config path for registry operations.
+These dispatch inputs describe historical neutral v0.1.0 workflow routines. Do not invoke them for the deferred v0.1.1 candidate. Future authorization must cover exact reviewed original JS/CSS and existing declaration/docs/license/metadata scope, exclude two held runtimes, markup/art/examples, and verify installed source bytes before any publication. Actual npm stage/poll/submission remains deferred.
 
-Expected release evidence: exact version tag/revision, intended code-only archive count 26, SHA256SUMS and packages.json, and successful tested workflow. The automatic GitHub source archive of a tag is separate and can contain already-public illustrated source; do not portray it as a code-only archive.
+Historical neutral release evidence referred to the earlier 26 archives. Proposed v0.1.1 instead has 24 candidate artifacts (23 eligible controls plus umbrella), exact original JS/CSS and declaration provenance, no HTML/art/examples, two source-only holds and independently verified archive/checksum evidence before any approved release. The automatic GitHub source archive of a tag is separate and can contain already-public illustrated source; do not portray it as a code-only archive.
 
-Expected registry evidence: each scoped @brajesh31-dev version, verified SHA512 integrity and desired public visibility confirmed at actual package record. A currently staged local candidate or successful dispatch click is not proof of publication.
+For any future separately authorized new registry operation, verify exact package identity, version, artifact integrity and actual visibility; current npm staging, polling and submission remain deferred. A currently staged local candidate or successful dispatch click is not proof of publication.
 
 ## Failure and partial mutation handling
 
