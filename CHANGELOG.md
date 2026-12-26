@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — first enhanced release candidate
+## 0.1.0 — historical release edition
 
 ### Added
 - 25 independent working archive, courtyard, school and paper atelier panels.
@@ -9,4 +9,11 @@
 - Independently executable behavioral tests and package verification.
 - Root security policy, contribution/support guidance, structured issue templates, Pages verification, manual code-only release and registry workflows.
 
-The tag and GitHub Packages publication date are recorded by GitHub when the maintainer releases this candidate; this changelog alone is not a publication claim.
+Preserve the earlier v0.1.0 package/release versions; this record does not establish new publication or current registry state.
+
+## v0.1.1 — deferred proposed code-only candidate
+
+- Keep all 25 source controls, original gallery assets and local scenarios.
+- Archive Curator and School Attendance remain source-only for named character data/art coupling.
+- Proposed 23 original JS/CSS candidate controls and umbrella (24 artifacts) include audited existing type declarations, approved docs/license/metadata, no HTML/art/neutral replacements/examples.
+- Exact installed runtime provenance is separate from historical neutral-edition tests. No new registry/publish verification or npm preparation claimed.
