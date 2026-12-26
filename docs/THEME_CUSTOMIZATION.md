@@ -1,6 +1,6 @@
 # Theme customization and visual change workflow
 
-The archive style uses quiet editorial panels, original decorative artwork, black-ink text, rice paper, lavender and vermilion. Customization is possible because each independent component has its own CSS, HTML and script. Historical v0.1.0 neutral edition differs from proposed v0.1.1, which has no markup/art or neutral fallback. Host-owned compatible markup and independently licensed assets are required.
+The archive style uses quiet editorial panels, original decorative artwork, black-ink text, rice paper, lavender and vermilion. Customization is possible because each independent component has its own CSS, HTML and script. Historical v0.1.0 neutral edition differs from verified v0.1.1, which has no markup/art or neutral fallback. Host-owned compatible markup and independently licensed assets are required.
 
 ## 1. Start with a verified visual baseline
 
@@ -29,7 +29,7 @@ For [Ink Swatches](../ink-swatches/docs/design-tokens.md) keep opacity on swatch
 
 ## 3. Replace decoration legitimately
 
-The illustrated source displays original unofficial fan-inspired art. Do not redistribute it as if the original-code MIT license included anime imagery. Historical neutral art is not the proposed distribution; deferred v0.1.1 is strictly original JS/CSS and approved existing declaration/docs/license/metadata only. Archive Curator and School Attendance remain source-only.
+The illustrated source displays original unofficial fan-inspired art. Do not redistribute it as if the original-code MIT license included anime imagery. Historical neutral art is not the proposed distribution; verified v0.1.1 is strictly original JS/CSS and approved existing declaration/docs/license/metadata only. Archive Curator and School Attendance remain source-only.
 
 ## 4. Verify one change at a time
 
