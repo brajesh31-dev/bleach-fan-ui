@@ -65,3 +65,8 @@ There is no import endpoint, remote transmission, account, persistence guarantee
 ## Test extension boundary
 
 Examples test exact text and successful browser operation. Deeper behavioral cases may assert attribute values, reorder, dynamic disablement, focus, downloaded JSON or undo history through UI. Keep these assertions inside each component's test file, then invoke the shared test runner. An output check on only one static screenshot cannot establish correct behavior.
+
+
+## Candidate consumer boundary
+
+Existing selectors and type-only scenario interfaces are not runtime component exports. Archive Curator and School Attendance are source-only due to named character records and Curator artwork coupling. Proposed JS/CSS-only candidate requires independently supplied compatible native markup. The source examples are separate fixtures; future installed tests must assert actual installed runtime paths and bytes rather than source fallback.
