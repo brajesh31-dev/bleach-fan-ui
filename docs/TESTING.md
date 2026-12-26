@@ -55,7 +55,7 @@ EXAMPLE_ROOT=/tmp/bleach-pages-check node tools/test-examples.cjs
 # Historical neutral stage omitted: not v0.1.1 evidence.
 ```
 
-Historical source/neutral archive gates validate their respective formats, not the narrower candidate. Proposed v0.1.1 requires exact original installed JS/CSS response paths/bytes, independently authorized fixture markup, audited existing type declarations and artifact allowlist. Archive Curator and School Attendance stay source-only. No actual npm staging, polling or publication is requested.
+Historical source/neutral archive gates validate their respective formats, not the narrower candidate. Verified v0.1.1 requires exact original installed JS/CSS response paths/bytes, independently authorized fixture markup, audited existing type declarations and artifact allowlist. Archive Curator and School Attendance stay source-only. No actual npm staging, polling or publication is requested.
 
 ## Advisory checks and distinct environments
 
@@ -68,3 +68,5 @@ This queries advisory data for the locked development dependency graph and requi
 ## When evidence is incomplete
 
 If a screenshot looks right but the interaction assertion fails, the component is not verified. If a package archive installs while its runtime path is wrong, the real browser test must catch it. If only one width or fixture passed, do not report all widths. Record actual commands and results, browser version and tested SHA. [Accessibility](ACCESSIBILITY.md) describes the necessary manual review beyond automated cases; [issue triage](ISSUE_TRIAGE.md) guides a reproducible report.
+
+The verified exact installed individual and umbrella browser tests passed 138 cases (69 per mode). See [distribution inventory](STAGING-INVENTORY.md).
