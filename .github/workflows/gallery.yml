@@ -33,6 +33,7 @@ jobs:
       - name: Assemble and verify gallery artifact
         run: |
           node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           EXAMPLE_ROOT="$PWD/_site" node tools/test-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
