@@ -8,6 +8,10 @@ The stacking order begins [ink, ivory, lavender]. Bringing a selected panel forw
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Selecting a panel alone does not reorder layers; Bring to front commits by removing its name and appending it. Repeating the same front selection is idempotent. Opacity applies to whole layer nodes, including their captions, and the order summary is back-to-front. This is decorative CSS stacking rather than an exported image or print process.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
