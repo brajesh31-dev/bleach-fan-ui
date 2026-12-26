@@ -8,6 +8,10 @@ Rows and Columns are native ranges bounded 2–8; initial values 4 and 5. The SV
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+The two range values define a decorative rectangular subdivision. The number of internal lines is rows minus one plus columns minus one; the single outer rect is not counted as another panel. Stroke widths do not reduce the mathematical panel count. Coordinates are SVG viewBox units, not physical dimensions or construction instructions.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
