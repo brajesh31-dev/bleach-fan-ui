@@ -8,6 +8,10 @@ Three native color values are read by IDs a, b and c. The renderer creates a car
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Opacity changes the three child swatch elements uniformly, not the hex labels. It is the CSS opacity fraction against the host background, rather than an ink mixing model or a measurement of an actual material. Rebuilding cards preserves the three input nodes and range focus. It does not compute accessible contrast ratios or color-space conversions.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
