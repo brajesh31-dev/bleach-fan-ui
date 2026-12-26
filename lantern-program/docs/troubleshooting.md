@@ -20,7 +20,11 @@ TEST_ONLY=lantern-program node tools/test-components.cjs
 TEST_ONLY=lantern-program node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/lantern-program.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/lantern-program.webp` decodes in the illustrated source; the new v0.1.1 code-only preview omits HTML and all artwork, including neutral SVG placeholders. Test compatible authorized consumer markup rather than expecting an illustrated standalone page from the new archive.
+
+## Actual state diagnostic
+
+Changing selected activity/slot does not move anything until Place activity click. The chosen item is removed then inserted at zero-based slot; intervening items shift, not a swap. Displayed hourly times 18:00–21:00 are derived from positions, all four remain unique. Activity labels are text only—no song/audio playback, scheduling or real event service.
 
 ## When to report an issue
 
