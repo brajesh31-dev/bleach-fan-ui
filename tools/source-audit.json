@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "31fcbf60607fb9b2b1a74ea9c44cc69fc8214b49",
+  "repo": "brajesh31-dev/bleach-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "c68e697109784ee01eba943784f9c7c1bd77c80ec2597353425e8e81ccc154f8",
+  "umbrellaBaseName": "bleach-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "archive-curator",
+      "reasons": [
+        "CSS references excluded fan artwork assets/archive-curator.webp; JS hardcodes named franchise characters. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "archive-curator/archive-curator.js": "baa72b230c4a2603dbe644f4d972c3838f68a518e47a65f608519b80fde810cd",
+        "archive-curator/archive-curator.css": "d5f30ec02822c18962f0b1c0336d2ec2a312f275a068cbde9204f6d49bca9557",
+        "archive-curator/types/component.d.ts": "801a62c45688adfd70ac8bff226ee823426b1a157e010a6880fd28b6a5139376"
+      }
+    },
+    {
+      "slug": "school-attendance",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "school-attendance/school-attendance.js": "5f582f1487615a81e5d50dff957072a71c91d5660b14513e2a15bde9f7a77dc0",
+        "school-attendance/school-attendance.css": "496343fe9d74c44a532e877689be504d11d6190553a57d2d80e5dc0fa7e19dac",
+        "school-attendance/types/component.d.ts": "a3894181a0f792f1a25f6211d2300d776a9b3a91831e1796b6532636d9aebfb6"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "scroll-index",
+      "baseName": "bleach-scroll-index",
+      "description": "Search a fictional collection of archive scroll records, filtering by archive section and reference number.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "records",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "section",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "School"
+            },
+            {
+              "value": "Lantern"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-index/scroll-index.js": "0a7cfc6b2bf05a577cf926c1d78113b1ff6cbc97b66f30a71b1904ca34447f13",
+        "scroll-index/scroll-index.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "scroll-index/types/component.d.ts": "ef3339426a6a00a4de7f4b253d87cbb9024b2cfc21a0ea658ecf10f4275cca4a"
+      }
+    },
+    {
+      "slug": "scroll-case-sort",
+      "baseName": "bleach-scroll-case-sort",
+      "description": "Order fictional scroll cases by title, reference number or displayed page count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cases",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "reverse",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-case-sort/scroll-case-sort.js": "42f68883dacc6865e15440f064a085c4ddcd4db8773a2f06b52017e8eabede1a",
+        "scroll-case-sort/scroll-case-sort.css": "bd7824061bb1cfca1cb98fc6bb7cd740e012abc7e07338c3dc3f623d7a004b68",
+        "scroll-case-sort/types/component.d.ts": "465a6b5eb4f853752f3ff036a7634468f7fd386586211f34a890c3df82b7d5b2"
+      }
+    },
+    {
+      "slug": "scroll-tags",
+      "baseName": "bleach-scroll-tags",
+      "description": "Apply one or more distinct category tags to an imaginary archive case and export the tag list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tags",
+          "element": "div"
+        },
+        {
+          "id": "tag",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "School"
+            },
+            {
+              "value": "Lantern"
+            },
+            {
+              "value": "Paper"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-tags/scroll-tags.js": "f0032afeb660d0731164befcd3f78eb9728884e68ee44641f0ddc7056754c88c",
+        "scroll-tags/scroll-tags.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "scroll-tags/types/component.d.ts": "bd48322603683652009e227337eefb14a2e5c3fe89f9c4699a1f6b6793ffc28c"
+      }
+    },
+    {
+      "slug": "archive-loan-desk",
+      "baseName": "bleach-archive-loan-desk",
+      "description": "Track fictional folio loans and returns with a one-copy availability limit for each title.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "loans",
+          "element": "div"
+        },
+        {
+          "id": "folio",
+          "element": "select",
+          "options": [
+            {
+              "value": "Moon archive"
+            },
+            {
+              "value": "Garden record"
+            },
+            {
+              "value": "Festival log"
+            }
+          ]
+        },
+        {
+          "id": "person",
+          "element": "select",
+          "options": [
+            {
+              "value": "Borrower A"
+            },
+            {
+              "value": "Borrower B"
+            },
+            {
+              "value": "Borrower C"
+            }
+          ]
+        },
+        {
+          "id": "loan",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "archive-loan-desk/archive-loan-desk.js": "ddaf60dbbe8d5301eeffad9a7847a449e46dc5bd1eebc4cb8f62ba91ce68fcde",
+        "archive-loan-desk/archive-loan-desk.css": "496343fe9d74c44a532e877689be504d11d6190553a57d2d80e5dc0fa7e19dac",
+        "archive-loan-desk/types/component.d.ts": "636e8d4720915472e226e5e61eefa28a0580c80b76d4c57e90017edb381c8a88"
+      }
+    },
+    {
+      "slug": "folio-bookmarks",
+      "baseName": "bleach-folio-bookmarks",
+      "description": "Save distinct numbered folio bookmarks with optional labels and sort them in page order.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "marks",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Garden entry",
+          "maxlength": "32"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-bookmarks/folio-bookmarks.js": "36a58c39e20d2416658efaf81233e46821f5d650afb2f887945782179960f578",
+        "folio-bookmarks/folio-bookmarks.css": "496343fe9d74c44a532e877689be504d11d6190553a57d2d80e5dc0fa7e19dac",
+        "folio-bookmarks/types/component.d.ts": "124b6ff7eae58825a659e072e3af94f803c0eaf0bf8cdf07fda9e2c55e77f5ff"
+      }
+    },
+    {
+      "slug": "shelf-labels",
+      "baseName": "bleach-shelf-labels",
+      "description": "Design a local set of printable shelf labels with prefix, quantity and separator choices.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "prefix",
+          "element": "input",
+          "value": "FOLIO",
+          "maxlength": "12"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "sep",
+          "element": "select",
+          "options": [
+            {
+              "value": "-"
+            },
+            {
+              "value": "·"
+            },
+            {
+              "value": "/"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shelf-labels/shelf-labels.js": "9745b6fe2800f1b9a43a982afa12074dc6a4ce2820230ddd468bcf7fcdcb14b2",
+        "shelf-labels/shelf-labels.css": "8d147e09c2d08b5a64b4c735f8ceee582267d01209fe2c524ad92d7475b2f613",
+        "shelf-labels/types/component.d.ts": "570cde8f832ac2fae1cbef1130482a8ddfc3e4250288f5f42adc96ef843632e3"
+      }
+    },
+    {
+      "slug": "lantern-program",
+      "baseName": "bleach-lantern-program",
+      "description": "Arrange an imaginary courtyard festival program in a sequence and preview the time slots.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "program",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper exhibition"
+            },
+            {
+              "value": "Tea table"
+            },
+            {
+              "value": "Garden songs"
+            },
+            {
+              "value": "Lantern display"
+            }
+          ]
+        },
+        {
+          "id": "slot",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "move",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-program/lantern-program.js": "30f96510e8791368842b16d60d100eb50c2d0bea1599bbc743e0e5f5c5b19f9d",
+        "lantern-program/lantern-program.css": "bd7824061bb1cfca1cb98fc6bb7cd740e012abc7e07338c3dc3f623d7a004b68",
+        "lantern-program/types/component.d.ts": "ee2b21f9021a1422eeb5e7e832aa9589fbfe7766fea2b27cfe326007bb108c3e"
+      }
+    },
+    {
+      "slug": "lantern-colors",
+      "baseName": "bleach-lantern-colors",
+      "description": "Design an original stylized paper lantern with selectable paper color, trim and decorative label.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lantern",
+          "element": "svg",
+          "viewbox": "0 0 240 210",
+          "aria-label": "Decorative lantern"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "color",
+          "value": "#ad92c4"
+        },
+        {
+          "id": "trim",
+          "element": "input",
+          "type": "color",
+          "value": "#a93235"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Moon",
+          "maxlength": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-colors/lantern-colors.js": "cd77ad050681bb36693211d36ab3526e00c0ecaf2c54cb38898d1f97da584ab7",
+        "lantern-colors/lantern-colors.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "lantern-colors/types/component.d.ts": "b8b3999b7379a75591e51dcb81744938a78d843d406907d61830104ec516c30e"
+      }
+    },
+    {
+      "slug": "courtyard-layout",
+      "baseName": "bleach-courtyard-layout",
+      "description": "Place decorative lantern tokens across nine fictional exhibition spaces, remove tokens and count filled spaces. This is a paper diagram, not real event logistics.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "layout",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "courtyard-layout/courtyard-layout.js": "b359b71fa6b99c87bdd18894993a89d0d19068f9cf4e7c8c1df0da82d0fae969",
+        "courtyard-layout/courtyard-layout.css": "8165ad3622aa06c43f19507123eafcd456d6a3242860610e19cf8009eca3b8f9",
+        "courtyard-layout/types/component.d.ts": "0274d33f7d231c0ab432393e6998aa6c4b9dd95369c2eef56476d30a2f1dab48"
+      }
+    },
+    {
+      "slug": "butterfly-paper",
+      "baseName": "bleach-butterfly-paper",
+      "description": "Select the original geometric paper butterfly colors and display symmetrical wing shapes. No living insects or real-world instructions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "butterfly",
+          "element": "svg",
+          "viewbox": "0 0 250 170",
+          "aria-label": "Decorative folded butterfly"
+        },
+        {
+          "id": "upper",
+          "element": "input",
+          "type": "color",
+          "value": "#9b79b6"
+        },
+        {
+          "id": "lower",
+          "element": "input",
+          "type": "color",
+          "value": "#a93235"
+        },
+        {
+          "id": "spread",
+          "element": "input",
+          "type": "range",
+          "value": "75",
+          "min": "45",
+          "max": "105"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "butterfly-paper/butterfly-paper.js": "e3c4803763d4715f1c83f0ec54159bc2ab17a9f9394d8cb0c05f85342496e230",
+        "butterfly-paper/butterfly-paper.css": "496343fe9d74c44a532e877689be504d11d6190553a57d2d80e5dc0fa7e19dac",
+        "butterfly-paper/types/component.d.ts": "82722f4a6407ade48774f4c418144a356d5257d53f042802c0afbe1c885c8330"
+      }
+    },
+    {
+      "slug": "garden-tile-pattern",
+      "baseName": "bleach-garden-tile-pattern",
+      "description": "Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "garden",
+          "element": "div"
+        },
+        {
+          "id": "tile",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-tile-pattern/garden-tile-pattern.js": "2e9da442f5330d2ea38e4f7f8ecb5e728bf5fa509e449f98e16378d536c6ede9",
+        "garden-tile-pattern/garden-tile-pattern.css": "451ae54f94838266c6a39fd8b3b33a1db327b919a009a12c817d15d4820f592d",
+        "garden-tile-pattern/types/component.d.ts": "add6be4d95963b55e27c3be28bde1787c8a42829a99b2db38ca6fb4e32d5260f"
+      }
+    },
+    {
+      "slug": "courtyard-tea-tray",
+      "baseName": "bleach-courtyard-tea-tray",
+      "description": "Reserve fictional cup-shaped tiles on a paper courtyard tea tray and display occupied places.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "courtyard-tea-tray/courtyard-tea-tray.js": "418e44c85375e0aca121b10187fb1848b60d62a65ce50a6e033ab947dd4a4ec2",
+        "courtyard-tea-tray/courtyard-tea-tray.css": "9344590a497500d0ba022709b913238f44318e7448614ddf64b9d86f4e1fbb62",
+        "courtyard-tea-tray/types/component.d.ts": "a5a8bc6109e8f561a7179fbe9dce812411c7db8904a7efe393f477124b048d4b"
+      }
+    },
+    {
+      "slug": "school-library-list",
+      "baseName": "bleach-school-library-list",
+      "description": "Track fictional school library reading list progress, filtering by completion state.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "filter",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Read"
+            },
+            {
+              "value": "Unread"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-library-list/school-library-list.js": "50f73cb8b35fd27b6e4e8206701c21fc74d7bf9fa7f7712ea0e46ce0c60b0055",
+        "school-library-list/school-library-list.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "school-library-list/types/component.d.ts": "af4c17a81f71f511f6bf9c5ad86f76514015b0bfa2502c207dec1cd82197cdc1"
+      }
+    },
+    {
+      "slug": "classroom-desk-map",
+      "baseName": "bleach-classroom-desk-map",
+      "description": "Assign fictional students to empty desks in a classroom chart, ensuring each student occupies at most one seat.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "desks",
+          "element": "div"
+        },
+        {
+          "id": "student",
+          "element": "select",
+          "options": [
+            {
+              "value": "Student A"
+            },
+            {
+              "value": "Student B"
+            },
+            {
+              "value": "Student C"
+            },
+            {
+              "value": "Student D"
+            },
+            {
+              "value": "Student E"
+            },
+            {
+              "value": "Empty"
+            }
+          ]
+        },
+        {
+          "id": "desk",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "5"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "classroom-desk-map/classroom-desk-map.js": "5e87aac7388360e7926b236dccb89aa14635634817acb95744b948b1aa7b9392",
+        "classroom-desk-map/classroom-desk-map.css": "17625e9ba84483c4ae6c8bc0af40101cda78135d7b94d21c5c75fba9714d6ac0",
+        "classroom-desk-map/types/component.d.ts": "26716f6ec4bab79420b4aae141112aae13f25cf55523cb92d77a31c6ec69bd19"
+      }
+    },
+    {
+      "slug": "school-bulletin",
+      "baseName": "bleach-school-bulletin",
+      "description": "Compose a sample classroom notice with title, message and date and preview the printed notice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "body-out",
+          "element": "p"
+        },
+        {
+          "id": "date-out",
+          "element": "small"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Library day",
+          "maxlength": "35"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Bring a favorite book."
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-bulletin/school-bulletin.js": "203eefb91d4e4aeba595c13e299d2fcfa827349deb4017b2012c647d4048242f",
+        "school-bulletin/school-bulletin.css": "ebfef026a5f57660e105e0764497ce9c715305b1a03f1802f9b8f81b59ddb175",
+        "school-bulletin/types/component.d.ts": "2cb4579cbea9d4e10e4bb090181a0879ae3e02aef8751f5d728184ebef1eca62"
+      }
+    },
+    {
+      "slug": "origami-supply-count",
+      "baseName": "bleach-origami-supply-count",
+      "description": "Track imaginary paper-craft stock with a maximum cap and independent reserves. No physical crafting instructions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "supply",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Ivory paper"
+            },
+            {
+              "value": "Lavender paper"
+            },
+            {
+              "value": "Red paper"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "return",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "origami-supply-count/origami-supply-count.js": "b4023de9c0c618b078f4ec09c257b5896d79551870406a80a7587866c256060d",
+        "origami-supply-count/origami-supply-count.css": "bd7824061bb1cfca1cb98fc6bb7cd740e012abc7e07338c3dc3f623d7a004b68",
+        "origami-supply-count/types/component.d.ts": "72f3f692e05789e8d733d668ddf63de9dbb0210cc9258677c11f08f383b66523"
+      }
+    },
+    {
+      "slug": "reflection-journal",
+      "baseName": "bleach-reflection-journal",
+      "description": "Save dated imaginary school journal entries by theme, search local reflections and export the full journal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "Read a new folio."
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "School"
+            },
+            {
+              "value": "Friendship"
+            },
+            {
+              "value": "Art"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reflection-journal/reflection-journal.js": "346520a26ac417fd68943b2e251f6451d98207476de34cd5ffedc6e8bf66e6b0",
+        "reflection-journal/reflection-journal.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "reflection-journal/types/component.d.ts": "84c21cfcc8538819b7667fc13153b2aa29e3313ace867986fcb026498fd20ba2"
+      }
+    },
+    {
+      "slug": "calligraphy-card",
+      "baseName": "bleach-calligraphy-card",
+      "description": "Compose original vertical or horizontal calligraphy text on a rice-paper card with decorative border choice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "div"
+        },
+        {
+          "id": "ink",
+          "element": "div"
+        },
+        {
+          "id": "phrase",
+          "element": "input",
+          "value": "Moon Folio",
+          "maxlength": "22"
+        },
+        {
+          "id": "dir",
+          "element": "select",
+          "options": [
+            {
+              "value": "vertical"
+            },
+            {
+              "value": "horizontal"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#22202b"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "calligraphy-card/calligraphy-card.js": "b903d268e7bd58782a7536f86ae0c07fda5b67cab43eeb3cb62d0a32fb1a4c4d",
+        "calligraphy-card/calligraphy-card.css": "1cdf86ec96e7e479048337e91e781bdd438f489e80f47b808fa1a57cc72165bf",
+        "calligraphy-card/types/component.d.ts": "aad9464c449e4dd67fc2baa1a49fb4040aed446979e3219f787b1f3590f6d8b7"
+      }
+    },
+    {
+      "slug": "ink-swatches",
+      "baseName": "bleach-ink-swatches",
+      "description": "Design three transparent decorative ink swatches with an adjustable common opacity and editable colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatches",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#22202b"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#a93235"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#9b79b6"
+        },
+        {
+          "id": "alpha",
+          "element": "input",
+          "type": "range",
+          "value": "80",
+          "min": "10",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-swatches/ink-swatches.js": "5c85df5d0a816820e24a61418ed89ad704db5b9a654aba827ab04877cf46fa79",
+        "ink-swatches/ink-swatches.css": "ece4452354d9ade9c8460e6fda1effe74f7be89e34c41f6a5c17f9bf674fcc0e",
+        "ink-swatches/types/component.d.ts": "ea9ead33b8dd3ad4d9f0e6eb69d3c9d4ae581f8ed9cb7c110c206263fe6a2aa3"
+      }
+    },
+    {
+      "slug": "ink-panel-collage",
+      "baseName": "bleach-ink-panel-collage",
+      "description": "Layer three original decorative paper rectangles in a collage; reorder their stacking sequence and adjust opacity.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "collage",
+          "element": "div"
+        },
+        {
+          "id": "panel",
+          "element": "select",
+          "options": [
+            {
+              "value": "ink"
+            },
+            {
+              "value": "ivory"
+            },
+            {
+              "value": "lavender"
+            }
+          ]
+        },
+        {
+          "id": "front",
+          "element": "button"
+        },
+        {
+          "id": "alpha",
+          "element": "input",
+          "type": "range",
+          "value": "100",
+          "min": "25",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-panel-collage/ink-panel-collage.js": "0a38bda4cd03ed6305b1df700faa1e00fc20a73351c35cff43a56f341a61e93f",
+        "ink-panel-collage/ink-panel-collage.css": "b179209de86f617fd48f9a4e1063c7701de125dffeaf891a6e2b73cf3e24aca4",
+        "ink-panel-collage/types/component.d.ts": "a862e336383d42d5b462f6f7c5e78ce2d3f58050101b1a39dbe411a1ae7f7b03"
+      }
+    },
+    {
+      "slug": "butterfly-memory",
+      "baseName": "bleach-butterfly-memory",
+      "description": "Match four pairs of original decorative archive motifs with keyboard controls and move counting.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "butterfly-memory/butterfly-memory.js": "3be6b93fb5c817d45616409b796ec5e70e3fc183e1bfc93ba5926978f05e3022",
+        "butterfly-memory/butterfly-memory.css": "a6e98fa7c9d059694084b85f47f4caa5f0ac9d9c348d8c592dd04ab77a638d35",
+        "butterfly-memory/types/component.d.ts": "4b3e725452cc62b98dd8c9f30202b0d78ba7ad062bae6a1a1d07af5529d43f0c"
+      }
+    },
+    {
+      "slug": "paper-screen-grid",
+      "baseName": "bleach-paper-screen-grid",
+      "description": "Preview a decorative paper-screen lattice with selectable row and column divisions and frame tone.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "screen",
+          "element": "svg",
+          "viewbox": "0 0 300 190",
+          "aria-label": "Decorative paper screen"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#22202b"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-screen-grid/paper-screen-grid.js": "fce488d231417f673542a9c18253f1b5a8664c5054559b20af4490d99eca917a",
+        "paper-screen-grid/paper-screen-grid.css": "f758aeded455392f86f10704448e7645912594cab2280627f813e356ef873023",
+        "paper-screen-grid/types/component.d.ts": "df9fdc178f348c807b273c214df550dc157e04253903d1d5f9ccf7d3ee25b07d"
+      }
+    },
+    {
+      "slug": "archive-exhibit-poster",
+      "baseName": "bleach-archive-exhibit-poster",
+      "description": "Compose a peaceful fictional archive exhibit poster with a title, date, stamp and ink theme.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "stamp",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "date-out",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Moon Archive",
+          "maxlength": "45"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "symbol",
+          "element": "select",
+          "options": [
+            {
+              "value": "✦"
+            },
+            {
+              "value": "◈"
+            },
+            {
+              "value": "○"
+            }
+          ]
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rice paper"
+            },
+            {
+              "value": "Ink"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "archive-exhibit-poster/archive-exhibit-poster.js": "a23357a507b7c161b5eed24d0d56d746d1585be82a6a5ac0e2e558e265125316",
+        "archive-exhibit-poster/archive-exhibit-poster.css": "146cc7e4f9043249c5b86163641cd37c8d39f3174ff0af70d5fcd7737fedf9ca",
+        "archive-exhibit-poster/types/component.d.ts": "e3834450b223acb8fed17132905bf6ab8aa8d59bd0a04cc29f192dba6ea8cee9"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Archive Loan Desk and Classroom Desk Map use neutral borrowed/assigned person labels in package documentation, not franchise-named original HTML options. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
