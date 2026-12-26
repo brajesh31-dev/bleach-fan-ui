@@ -25,9 +25,9 @@ The scheduled read-only review detects matching known advisories in locked depen
 
 ## Explicit publication cases
 
-These dispatch inputs describe historical neutral v0.1.0 workflow routines. Do not invoke them for the deferred v0.1.1 candidate. Future authorization must cover exact reviewed original JS/CSS and existing declaration/docs/license/metadata scope, exclude two held runtimes, markup/art/examples, and verify installed source bytes before any publication. Actual npm stage/poll/submission remains deferred.
+These dispatch inputs describe historical neutral v0.1.0 workflow routines. Do not invoke them for the verified v0.1.1 candidate. Future authorization must cover exact reviewed original JS/CSS and existing declaration/docs/license/metadata scope, exclude two held runtimes, markup/art/examples, and verify installed source bytes before any publication. Actual npm stage/poll/submission remains deferred.
 
-Historical neutral release evidence referred to the earlier 26 archives. Proposed v0.1.1 instead has 24 candidate artifacts (23 eligible controls plus umbrella), exact original JS/CSS and declaration provenance, no HTML/art/examples, two source-only holds and independently verified archive/checksum evidence before any approved release. The automatic GitHub source archive of a tag is separate and can contain already-public illustrated source; do not portray it as a code-only archive.
+Historical neutral release evidence referred to the earlier 26 archives. Verified v0.1.1 instead has 24 candidate artifacts (23 eligible controls plus umbrella), exact original JS/CSS and declaration provenance, no HTML/art/examples, two source-only holds and independently verified archive/checksum evidence before any approved release. The automatic GitHub source archive of a tag is separate and can contain already-public illustrated source; do not portray it as a code-only archive.
 
 For any future separately authorized new registry operation, verify exact package identity, version, artifact integrity and actual visibility; current npm staging, polling and submission remain deferred. A currently staged local candidate or successful dispatch click is not proof of publication.
 
