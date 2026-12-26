@@ -8,6 +8,10 @@ Title and date are mirrored into output text, Stamp writes the selected characte
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+The date output mirrors the native date input value. Readiness trims only the title and checks date presence; theme and symbol are independent native options. Text uses textContent rather than parsed markup; theme sets a CSS data attribute. No download, print, posting or event scheduling occurs on POSTER READY.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
