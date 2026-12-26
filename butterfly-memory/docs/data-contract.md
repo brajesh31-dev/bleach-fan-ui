@@ -8,6 +8,10 @@ The eight-card deck is fixed: Iris, Butterfly, Moon, Lantern, Moon, Iris, Lanter
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Activating the same single revealed card again is a no-op and does not count a move. After a mismatch, activating either currently open card clears the prior pair and starts a new attempt with that card. Correct matches become disabled; draw tries to focus the clicked replacement even when disabled, which a browser may reject. Reset restores the same deck order, not a shuffle. No scoring service or saved progress.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
