@@ -1,91 +1,37 @@
-# Installation
+# Local source and candidate consumer integration
 
 ## Illustrated source
 
-Clone the public repository and start a local static HTTP server from its root:
+Use an authorized source checkout, then serve the repository root via local HTTP:
 
-```sh
-git clone https://github.com/brajesh31-dev/bleach-fan-ui.git
-cd bleach-fan-ui
-python3 -m http.server 8080 --bind 127.0.0.1
-```
+    python3 -m http.server 8080 --bind 127.0.0.1
 
-Open `http://127.0.0.1:8080`. The default gallery searches and previews independent panels. A component HTML file may also be opened directly; local fixture examples require HTTP. No build step or authentication is required.
+Open http://127.0.0.1:8080/. The gallery search and categories select a real local component iframe; the standalone link opens the same chapter document. Retain relative asset/script/style paths. Example scenarios need an HTTP origin for local fixture JSON; no production runtime npm dependency or account is needed.
 
-For local archives, from the repository root:
+For an original-source example, open [Archive Curator](../archive-curator/index.html) and inspect its five reader/desk assignments, local uniqueness and Undo. Its named character records and artwork CSS atlas are source dependencies, so it remains held from proposed v0.1.1. [School Attendance](../school-attendance/index.html) likewise remains source-only due to named character records. All 25 source controls remain intact.
 
-```sh
-npm pack ./archive-curator --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-bleach-archive-curator-0.1.0.tgz --ignore-scripts
-```
+## Historical v0.1.0 and proposed v0.1.1
 
-For the umbrella illustrated package replace `./archive-curator` with `.` and use the corresponding archive filename.
+The earlier neutral geometry/HTML package edition is historical; preserve existing v0.1.0 versions and artifacts. Proposed v0.1.1 instead contains reviewed original JS/CSS, audited existing type-only declaration files and approved code-focused docs/license/metadata only. No HTML, WebP, neutral SVG replacements, artwork, examples or held runtime. The 23 technical candidates plus umbrella require exact review.
 
-## GitHub Packages (code-only edition)
+Actual npm staging, login, registry polling/submission and new publication remain deferred. If a specific reviewed local code-only archive is later available under authorization, install the exact artifact in a clean consumer directory with scripts disabled:
 
-Only when the release and package version are visible in GitHub, configure npm authentication with a GitHub classic PAT with the minimum `read:packages` permission to your local environment. Do not enter the token in project source or share it. In your user-level npm configuration use an environment-variable reference, not a literal token:
+    npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-```ini
-@brajesh31-dev:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
-```
+This example path is conditional, not an available artifact or permission to prepare an archive now.
 
-Set NODE_AUTH_TOKEN privately by your normal secret-management approach and run:
+## Compatible consumer document
 
-```sh
-npm install @brajesh31-dev/bleach-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-npm install @brajesh31-dev/bleach-archive-curator@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+The existing scripts are standalone document-level IIFEs. Inspect the original chapter markup and selector/type/fixture contracts to build compatible host-owned HTML with native control names, fields and output regions. Load the stylesheet and script in the intended document after markup is ready. Keep expected IDs unique; the existing code does not provide multi-instance factory, framework import, custom-element mount or CustomEvent API.
 
-Every component has its exact command in the catalog and its README. Use the installed HTML, CSS and JS together; this is static software, not a framework module with an import API. The registry package contains neutral decorative art; browse Pages for the unofficial illustrated version.
+A future code-only consumer must independently supply compatible markup and appropriately licensed assets; the candidate contains no runnable illustrated page. Source markup/art may be used as authorized local verification fixtures outside archive payload. Browser testing should assert actual installed runtime URLs, exact source-approved JS/CSS response bytes, declaration integrity and real visible state changes; source-runtime fallback is not a package pass.
 
-[Official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
+## Troubleshooting
 
-## Choose the correct installation route
+- Blank or partial source: confirm local server root, matching folder paths, native script/style loading and image decoding.
+- Example fixture failure: use HTTP, locate actual scenario JSON and ensure the named control is present.
+- Unresponsive host field: inspect required ID, native button/input semantics, valid bounds, load order and duplicate IDs.
+- Candidate art/HTML missing: intentional. Provide independent compatible host presentation, not held artwork/runtime.
+- Registry version unconfirmed: use authorized source; do not guess a package endpoint, authenticate unnecessarily, switch registries or poll deferred publication.
 
-| Situation | Recommended route | Requires network? | Result |
-| --- | --- | --- | --- |
-| Exploring the live unofficial fan project | GitHub Pages URL | Yes, to load public Pages | Illustrated interactive gallery |
-| Working from your own downloaded or cloned source | Local static server | No, once all files are present | Illustrated gallery, components and executable fixtures |
-| Reusing a single component from a local archive | npm pack/install with offline flags | No, if archive is available | Installed static component folder |
-| Reusing original code without fan artwork | GitHub Release code-only tarball | Only to obtain archive | Neutral decoration, original software |
-| Installing a published version by npm name | GitHub Packages after version and access verification | Yes, registry access | Code-only package installed under node_modules |
-
-Use a modern browser with native HTML inputs, CSS and JavaScript enabled. Node/npm are development and packaging tools, not requirements for opening the static runtime. The test workflow uses a pinned Playwright dependency and managed Chromium separately from the component itself.
-
-## Reproducible one-panel local archive
-
-Run from the collection checkout to create the archive in a separate, writable folder. Keep source and output distinct so generated archives are not committed:
-
-```sh
-mkdir -p /tmp/bleach-example-archives
-npm pack ./scroll-index --offline --ignore-scripts --pack-destination /tmp/bleach-example-archives
-mkdir -p /tmp/bleach-consumer
-cd /tmp/bleach-consumer
-npm install --offline --ignore-scripts --no-audit --no-fund /tmp/bleach-example-archives/brajesh31-dev-bleach-scroll-index-0.1.0.tgz
-```
-
-Use an empty, temporary directory or a project you own. The package's entry is the HTML page; the package is not an ES module or React library. For a local demonstration of the installed static source:
-
-```sh
-cd /tmp/bleach-consumer/node_modules/@brajesh31-dev/bleach-scroll-index
-python3 -m http.server 8080 --bind 127.0.0.1
-```
-
-Open the root of that local server; choose Garden then search A04. This is the same interaction described in [Scroll Index usage](../scroll-index/docs/usage.md). Separately, open examples/ over HTTP to exercise the fixture harness. Do not run an arbitrary script from a package; source archives have no runtime lifecycle scripts.
-
-## When installing from the GitHub registry
-
-GitHub registry authentication is distinct from the public visibility of the package. Public package status is not proof of anonymous npm authentication; check the official registry documentation. Keep authentication configuration outside source checkout, avoid copying shell history or tokens to an issue, and use a least-privilege read:packages token under your own account.
-
-Examples in the component catalog show the actual package name and exact version. If npm reports 404, verify both the owner's package page and the version first; do not switch the endpoint to registry.npmjs.org. If it reports 401/403, inspect authorized access and token scope without sharing credentials. A package candidate that has been packed and installed locally is not yet a published registry version.
-
-## Hosting and file paths
-
-Deploy each static component with its sibling CSS, JS and matching asset directory. Gallery paths are project-relative, so serving beneath a site subdirectory is supported provided the projected folder structure is preserved. When embedding a component from your own static site, use a relative titled iframe, or explicitly serve the component folder. The fixture harness tests a same-origin frame; it cannot inspect cross-origin pages. A browser loading a bare file URL can often run the standalone HTML but may block JSON fixture fetches. Use HTTP rather than trying to turn off browser origin safeguards.
-
-## Install verification
-
-Confirm the intended edition and exact file set (HTML, named CSS/JS and associated artwork or neutral SVG). Try the component's documented sample and compare actual output. Do not substitute clicking a picture for an interaction test. To verify a maintainer archive, compare its SHA256 against the release manifest from the same tagged commit; the [package guide](PACKAGES.md) distinguishes integrity evidence from availability and licensing.
-
-A standalone archive contains its own component documents, examples and tests, but not the full parent collection guides or shared tools. Component documentation therefore links collection-wide guides to the public repository. Commands referencing tools/ must be run from the source checkout; standalone runtime operation remains offline.
+The development runtime is pinned and separate. Use an already available compatible Playwright/Chromium setup when available; otherwise document pending browser evidence without retrying blocked installers. See [package editions](PACKAGES.md), [source examples](EXAMPLES.md), [verification](TESTING.md) and [architecture](ARCHITECTURE.md).
