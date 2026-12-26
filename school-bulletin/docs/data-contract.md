@@ -8,6 +8,10 @@ Three inputs supply title, message, and date. The draw routine mirrors values in
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Whitespace is preserved in preview textContent, while readiness evaluates trimmed title and body. Changing date presents the native input ISO date value, not a localized calendar label. NOTICE READY does not mean bulletin sent, scheduled, saved or validated beyond these presence checks. The script listens to every input/textarea in its standalone document, so keep it isolated from unrelated form controls.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
