@@ -4,7 +4,7 @@
 
 ## State model
 
-The stock object maps Moon archive, Garden record and Festival log to either null or one fictional borrower value. A row displays Available when null and the borrower otherwise. The source accepts only the three offered borrower values. Counts are the number of truthy assignments, not a transaction tally.
+The stock object maps Moon archive, Garden record and Festival log to either null or one fictional borrower value. A row displays Available when null and the borrower otherwise. The existing illustrated HTML offers three named fictional borrower options, but the script reads selected borrower text without a separate whitelist. Do not infer a runtime validation API from native select options. The named HTML and fixtures remain source-only; a compatible eligible code-only consumer supplies authorized neutral borrower options. Counts are the number of truthy assignments, not a transaction tally.
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
