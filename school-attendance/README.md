@@ -19,13 +19,9 @@ npm pack ./school-attendance --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-school-attendance-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only GitHub Packages command, once the corresponding version is visibly published, is:
+The historical illustrated v0.1.0 source/registry records remain unchanged. This component is held out of the separately reviewed v0.1.1 code-only release because its original runtime contains franchise character names. No new component registry install is offered; do not infer eligibility from the absence of raster artwork. Preserve the existing source and rights notice; public npm submission remains deferred.
 
-```sh
-npm install @brajesh31-dev/bleach-school-attendance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Illustrated source and independently reviewed software distributions have distinct rights boundaries. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
 
 ## Detailed reference
 
