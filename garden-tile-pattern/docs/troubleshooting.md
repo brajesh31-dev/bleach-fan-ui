@@ -20,7 +20,11 @@ TEST_ONLY=garden-tile-pattern node tools/test-components.cjs
 TEST_ONLY=garden-tile-pattern node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/garden-tile-pattern.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/garden-tile-pattern.webp` decodes in the illustrated source; the new v0.1.1 code-only preview omits HTML and all artwork, including neutral SVG placeholders. Test compatible authorized consumer markup rather than expecting an illustrated standalone page from the new archive.
+
+## Actual state diagnostic
+
+Mirror maps same column across top/bottom rows; preferences only affect future placements. Every click snapshots entire 16-cell array even if painting same color. Undo restores all prior tile values, not selected color or Mirror preference. Tile click redraw restores focus at clicked index; Undo redraw does not explicitly restore grid focus. No reset other than reload/individual Clear choices.
 
 ## When to report an issue
 
