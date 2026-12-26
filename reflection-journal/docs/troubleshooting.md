@@ -20,7 +20,7 @@ TEST_ONLY=reflection-journal node tools/test-components.cjs
 TEST_ONLY=reflection-journal node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/reflection-journal.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/reflection-journal.webp` decodes in the illustrated source; the proposed exact v0.1.1 code-only artifact contains no HTML, raster or neutral SVG artwork; verify the compatible host markup and independently authorized decoration separately.
 
 ## When to report an issue
 
