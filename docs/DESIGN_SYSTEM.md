@@ -2,7 +2,7 @@
 
 The illustrated gallery uses tranquil Japanese archive and stationery imagery with ivory paper, near-black ink, vermilion accents and lavender. Preserve legible text and distinguish action state from visual decoration. Each component's design token file is a snapshot of its actual CSS custom properties; if a CSS update changes a token, update its contract too.
 
-Historical v0.1.0 neutral SVG was distinct from fan illustration. Proposed v0.1.1 lacks HTML/art, neutral fallback and examples. Supply compatible original host markup and licensed art; Archive Curator and School Attendance remain source-only.
+Historical v0.1.0 neutral SVG was distinct from fan illustration. Verified v0.1.1 lacks HTML/art, neutral fallback and examples. Supply compatible original host markup and licensed art; Archive Curator and School Attendance remain source-only.
 
 ## Current component styling contract
 
