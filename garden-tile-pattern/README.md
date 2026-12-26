@@ -4,7 +4,7 @@
 
 Create an ornamental stepping-stone pattern on a decorative 4×4 garden illustration with optional symmetrical pairs. This independent interactive panel uses browser-native controls and a local visual model; there is no framework, external service or account requirement.
 
-**Category:** Courtyard · **Version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/garden-tile-pattern/) · [Runnable worked example](examples/index.html)
+**Category:** Courtyard · **Source version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/garden-tile-pattern/) · [Runnable worked example](examples/index.html)
 
 ## Start here
 
@@ -12,20 +12,30 @@ Open [the standalone component](index.html) and follow the [worked scenario](doc
 
 ## Install or embed
 
-From the collection checkout:
+From the collection checkout, for the historical illustrated local source archive (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./garden-tile-pattern --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-garden-tile-pattern-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only GitHub Packages command, once the corresponding version is visibly published, is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 code-only preview includes exact eligible original JS/CSS, existing vetted type-only DOM declarations, package metadata and original-software notices. It excludes HTML, all artwork, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized native markup; types are declarations, not exported runtime APIs.
+
+After actual verified v0.1.1 availability and registry authentication, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/bleach-garden-tile-pattern@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bleach-garden-tile-pattern@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+This is not a claim of current v0.1.1 publication. Public npm preparation is separate and actual npmjs.org submission is deferred.
+
+See [integration](docs/integration.md) for actual iframe and source-folder requirements, and the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) for registry authentication.
+
+### Actual model boundary
+
+Mirror maps same column across top/bottom rows; preferences only affect future placements. Every click snapshots entire 16-cell array even if painting same color. Undo restores all prior tile values, not selected color or Mirror preference. Tile click redraw restores focus at clicked index; Undo redraw does not explicitly restore grid focus. No reset other than reload/individual Clear choices.
 
 ## Detailed reference
 
