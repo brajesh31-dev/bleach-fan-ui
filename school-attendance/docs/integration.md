@@ -29,13 +29,9 @@ npm pack ./school-attendance --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-school-attendance-0.1.0.tgz --ignore-scripts
 ```
 
-For the public code-only GitHub Packages distribution, authenticate to GitHub's registry as described in [installation](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) and check that version 0.1.0 is actually published before use:
+The historical illustrated v0.1.0 source/registry records remain unchanged. This component is held out of the separately reviewed v0.1.1 code-only release because its original runtime contains franchise character names. No new component registry install is offered; do not infer eligibility from the absence of raster artwork. Preserve the existing source and rights notice; public npm submission remains deferred.
 
-```sh
-npm install @brajesh31-dev/bleach-school-attendance@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The installed package is not a JavaScript module with a supported import API: serve or copy the complete package-relative runtime directory, including its own artwork/fallback and styles. Illustrated source does not convey an anime-art license. The staged distribution replaces WebP art with neutral original geometric SVG decoration.
+The historical illustrated source uses sibling HTML, JS, CSS and assets. Preserve that layout in source and retain the rights notice; any separately reviewed code-only distribution has a different artifact boundary.
 
 ## State and event integration
 
