@@ -8,6 +8,10 @@ The phrase input is assigned to #ink using textContent. Orientation selector set
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+The native direction choice changes a data attribute that drives CSS writing-mode; it does not transliterate, reorder, generate calligraphy strokes or change language direction metadata. Empty phrase is allowed and still yields the selected orientation summary. The original maxlength constrains native editing, not a separate validator. Color is a CSS value and arbitrary palette choices need manual contrast review.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
