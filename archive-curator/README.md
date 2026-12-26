@@ -4,7 +4,7 @@
 
 Solve a five-character illustrated archive categorization puzzle by assigning each reader to a unique folio desk. Check clues, undo assignments, and reset. This independent interactive panel uses browser-native controls and a local visual model; there is no framework, external service or account requirement.
 
-**Category:** Archive · **Version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/archive-curator/) · [Runnable worked example](examples/index.html)
+**Category:** Archive · **Source version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/archive-curator/) · [Runnable worked example](examples/index.html)
 
 ## Start here
 
@@ -12,20 +12,22 @@ Open [the standalone component](index.html) and follow the [worked scenario](doc
 
 ## Install or embed
 
-From the collection checkout:
+From the collection checkout, for the historical illustrated local source archive (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./archive-curator --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-archive-curator-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only GitHub Packages command, once the corresponding version is visibly published, is:
+### Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/bleach-archive-curator@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+This chapter is held source-only from the new v0.1.1 original-code-only preview: exact source JS contains named franchise identities and CSS hardcodes fan-inspired portrait artwork. Existing illustrated source and historical v0.1.0 artifact records are unchanged; no new package installation command is supplied. Do not strip, replace, or reproduce the portrait/data to bypass this hold. Actual public npm submission is deferred.
 
-See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+See [integration](docs/integration.md) for actual iframe and source-folder requirements, and the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) for registry authentication.
+
+### Actual model boundary
+
+An unassigned reader placed on occupied desk replaces the former occupant; already assigned reader moves by swapping old and target slots. Selecting a reader does not create an undo snapshot. Repeated assignment to current desk is a no-op and retains any existing correctness markers; successful assignment, reset or undo returns markers to pending. Reset is undoable, selected reader is not restored by undo. Named data and artwork are source-only.
 
 ## Detailed reference
 
