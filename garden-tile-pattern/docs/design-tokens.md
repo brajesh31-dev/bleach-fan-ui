@@ -19,7 +19,7 @@ Preserve the conceptual four-column relationship so the documented opposite-row 
 
 ## Safe customization
 
-Add overrides after the supplied stylesheet in a copy you control. Start with a single palette change, inspect focus outlines, disabled buttons and summary/message contrast, and repeat the actual panel scenario. Do not remove labels, native semantics or reduced-motion handling to achieve a screenshot aesthetic. Keep the layout usable at 930, 390 and 320 CSS pixels. If redistributing software, supply your own authorized decoration or the neutral staged assets; the underlying anime imagery is excluded from the original-code MIT license.
+Add overrides after the supplied stylesheet in a copy you control. Start with a single palette change, inspect focus outlines, disabled buttons and summary/message contrast, and repeat the actual panel scenario. Do not remove labels, native semantics or reduced-motion handling to achieve a screenshot aesthetic. Keep the layout usable at 930, 390 and 320 CSS pixels. Underlying anime imagery remains excluded from the original-code MIT license. The separate planned v0.1.1 code-only preview includes exact JS/CSS and existing vetted type-only declarations but no HTML or artwork, including neutral replacements. Supply compatible authorized consumer markup and independently authorized decoration if needed.
 
 ## Review before changing a token
 
