@@ -6,7 +6,7 @@ Yes, once you have the complete intended folder of static files. Serve the illus
 
 ## Why is the art different in my installed code-only package?
 
-The illustrated public source and Pages use original unofficial fan-inspired art. The software-only distribution deliberately features neutral original SVG geometry, while preserving the underlying controls and model. The software license does not relicense the anime property or fan illustrations. This distinction is intentional and must remain in derivative package documentation.
+The illustrated public source and Pages use original unofficial fan-inspired art. Historical v0.1.0 featured neutral geometry and HTML. Proposed deferred v0.1.1 excludes all markup/art and two held runtimes; it requires host-owned markup and licensed presentation. The software license does not relicense the anime property or fan illustrations. This distinction is intentional and must remain in derivative package documentation.
 
 ## Why does a search result show zero while an export contains data?
 
