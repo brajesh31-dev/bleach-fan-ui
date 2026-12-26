@@ -8,6 +8,10 @@ The fixed array contains Ichigo, Rukia, Uryu, Orihime and Chad. Checkbox state i
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+All and Clear update the existing checkbox nodes, not rebuilt rows, so the roster remains in its original order and the invoking button remains available. Export snapshots all five entries, including absent entries; it does not include the date or a real student identifier. The fictional character names are embedded in the source script itself, so removing illustrations alone cannot make this a code-only release candidate.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
