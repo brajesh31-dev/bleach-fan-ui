@@ -18,4 +18,4 @@ We do not claim a paid support SLA, guarantee every browser configuration, provi
 
 ## Identify the edition
 
-The illustrated source/Pages, historical neutral v0.1.0 and deferred JS/CSS-only v0.1.1 are distinct. Archive Curator and School Attendance remain source-only. The proposed candidate has no markup/art/examples. Use authorized source if a new artifact is unavailable; do not guess registry names, poll or authenticate unnecessarily. Include exact source revision, chapter and fictional native actions in a support request.
+The illustrated source/Pages, historical neutral v0.1.0 and deferred JS/CSS-only v0.1.1 are distinct. Archive Curator and School Attendance remain source-only. The verified edition has no markup/art/examples. Use authorized source if a new artifact is unavailable; do not guess registry names, poll or authenticate unnecessarily. Include exact source revision, chapter and fictional native actions in a support request.
