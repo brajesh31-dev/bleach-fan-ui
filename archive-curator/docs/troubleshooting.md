@@ -20,7 +20,11 @@ TEST_ONLY=archive-curator node tools/test-components.cjs
 TEST_ONLY=archive-curator node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/archive-curator.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/archive-curator.webp` decodes in the illustrated source; this chapter is held source-only in v0.1.1, with no replacement art or new code-only package.
+
+## Actual state diagnostic
+
+An unassigned reader placed on occupied desk replaces the former occupant; already assigned reader moves by swapping old and target slots. Selecting a reader does not create an undo snapshot. Repeated assignment to current desk is a no-op and retains any existing correctness markers; successful assignment, reset or undo returns markers to pending. Reset is undoable, selected reader is not restored by undo. Named data and artwork are source-only.
 
 ## When to report an issue
 
