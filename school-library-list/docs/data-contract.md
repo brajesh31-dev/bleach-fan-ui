@@ -8,6 +8,10 @@ Four fixed fictional titles are Moon stories, Paper folios, Garden notebook and 
 
 The state is page-local; refreshing restores the defaults (the checked fields are listed in [initial-state.json](../tests/fixtures/initial-state.json)). This is not an API that accepts external or personal records.
 
+## Source-specific edge behavior
+
+Clear empties the completion Set but preserves the selected filter. Under Read, this can intentionally leave an empty list. Summary continues to count all four titles. Unchecking under Read or checking under Unread removes that row immediately; there is no explicit focus restoration when the checkbox DOM is rebuilt. Select All to recover the full list.
+
 ## Native inputs
 
 | Document selector | Native control | Initial state and accepted options |
