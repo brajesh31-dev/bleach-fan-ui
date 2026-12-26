@@ -8,17 +8,21 @@ Use an authorized source checkout, then serve the repository root via local HTTP
 
 Open http://127.0.0.1:8080/. The gallery search and categories select a real local component iframe; the standalone link opens the same chapter document. Retain relative asset/script/style paths. Example scenarios need an HTTP origin for local fixture JSON; no production runtime npm dependency or account is needed.
 
-For an original-source example, open [Archive Curator](../archive-curator/index.html) and inspect its five reader/desk assignments, local uniqueness and Undo. Its named character records and artwork CSS atlas are source dependencies, so it remains held from proposed v0.1.1. [School Attendance](../school-attendance/index.html) likewise remains source-only due to named character records. All 25 source controls remain intact.
+For an original-source example, open [Archive Curator](../archive-curator/index.html) and inspect its five reader/desk assignments, local uniqueness and Undo. Its named character records and artwork CSS atlas are source dependencies, so it remains held from verified v0.1.1. [School Attendance](../school-attendance/index.html) likewise remains source-only due to named character records. All 25 source controls remain intact.
 
-## Historical v0.1.0 and proposed v0.1.1
+## Historical v0.1.0 and verified v0.1.1
 
-The earlier neutral geometry/HTML package edition is historical; preserve existing v0.1.0 versions and artifacts. Proposed v0.1.1 instead contains reviewed original JS/CSS, audited existing type-only declaration files and approved code-focused docs/license/metadata only. No HTML, WebP, neutral SVG replacements, artwork, examples or held runtime. The 23 technical candidates plus umbrella require exact review.
+The earlier neutral geometry/HTML package edition is historical; preserve existing v0.1.0 versions and artifacts. Verified v0.1.1 instead contains reviewed original JS/CSS, audited existing type-only declaration files and approved code-focused docs/license/metadata only. No HTML, WebP, neutral SVG replacements, artwork, examples or held runtime. The 23 eligible controls plus umbrella passed exact review and are public on GitHub Packages.
 
-Actual npm staging, login, registry polling/submission and new publication remain deferred. If a specific reviewed local code-only archive is later available under authorization, install the exact artifact in a clean consumer directory with scripts disabled:
+Public npm staging, login, registry polling/submission remain deferred. Download the specific reviewed GitHub release archive and install that exact artifact in a clean consumer with scripts disabled:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-This example path is conditional, not an available artifact or permission to prepare an archive now.
+Use the actual archive from [verified distribution inventory](STAGING-INVENTORY.md). Alternatively with GitHub Packages authentication, install the public umbrella:
+
+    npm install @brajesh31-dev/bleach-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+
+Individual commands appear in eligible chapter guides. Public npm submissions remain deferred.
 
 ## Compatible consumer document
 
@@ -32,6 +36,6 @@ A future code-only consumer must independently supply compatible markup and appr
 - Example fixture failure: use HTTP, locate actual scenario JSON and ensure the named control is present.
 - Unresponsive host field: inspect required ID, native button/input semantics, valid bounds, load order and duplicate IDs.
 - Candidate art/HTML missing: intentional. Provide independent compatible host presentation, not held artwork/runtime.
-- Registry version unconfirmed: use authorized source; do not guess a package endpoint, authenticate unnecessarily, switch registries or poll deferred publication.
+- If GitHub Packages is inaccessible, use the exact reviewed release archive or authorized source. Public npm submissions remain deferred.
 
 The development runtime is pinned and separate. Use an already available compatible Playwright/Chromium setup when available; otherwise document pending browser evidence without retrying blocked installers. See [package editions](PACKAGES.md), [source examples](EXAMPLES.md), [verification](TESTING.md) and [architecture](ARCHITECTURE.md).
