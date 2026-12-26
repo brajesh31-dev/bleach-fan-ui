@@ -15,7 +15,7 @@ Submit genuine reproducible problems through the issue templates; privately repo
 | Gallery search shows zero chapters | Query/group filter | Clear query then choose All; the gallery should have 25 cards |
 | Gallery loads but selected panel is blank | Runtime path or iframe | Try Open standalone; verify component entry/CSS/JS/art paths |
 | Standalone works but sample runner fails | HTTP origin, fixture or selector | Run local server; inspect scenario/expected text; compare actual DOM ID and values |
-| Image missing in source but neutral placeholder appears in package | Edition and asset path | Verify source WebP versus code-only replacement SVG; do not expect fan art in code-only distribution |
+| Artwork absent from proposed strict package | Edition and asset path | Historical neutral v0.1.0 differs from deferred v0.1.1, which includes no artwork or markup; supply host-owned assets. |
 | Data appears hidden | Component model semantics | Read current filters and count; Reflection Journal search hides saved entries rather than deleting them |
 | Another click does not increase count | Duplicate, overwrite or boundary rule | For Scroll Tags duplicate selection is rejected, and moving a Classroom Desk Map name retains unique occupancy |
 | Existing archive install works but registry install fails | Authentication or version availability | Check GitHub package name, published version and appropriate read scope; avoid the public npm endpoint |
