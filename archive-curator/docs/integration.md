@@ -22,20 +22,18 @@ Keep a titled iframe and allow scrolling if host content needs it. The surroundi
 
 ## Option B: install the package
 
-Build an illustrated archive from a clone, then install it in an existing npm project (replace the path to the archive with its actual location):
+Build a historical illustrated local source archive from a clone (not the v0.1.1 code-only preview), then install it in an existing npm project (replace the path to the archive with its actual location):
 
 ```sh
 npm pack ./archive-curator --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-archive-curator-0.1.0.tgz --ignore-scripts
 ```
 
-For the public code-only GitHub Packages distribution, authenticate to GitHub's registry as described in [installation](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) and check that version 0.1.0 is actually published before use:
+### Separate v0.1.1 software-only preview
 
-```sh
-npm install @brajesh31-dev/bleach-archive-curator@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+This chapter is held source-only from the new v0.1.1 original-code-only preview: exact source JS contains named franchise identities and CSS hardcodes fan-inspired portrait artwork. Existing illustrated source and historical v0.1.0 artifact records are unchanged; no new package installation command is supplied. Do not strip, replace, or reproduce the portrait/data to bypass this hold. Actual public npm submission is deferred.
 
-The installed package is not a JavaScript module with a supported import API: serve or copy the complete package-relative runtime directory, including its own artwork/fallback and styles. Illustrated source does not convey an anime-art license. The staged distribution replaces WebP art with neutral original geometric SVG decoration.
+The illustrated source still uses companion HTML/JS/CSS and original art. Its immediately invoked script expects a compatible document, not a module with an import API, custom element, runtime exports or custom events. This chapter is held and has no new v0.1.1 code-only package. Preserve the illustrated source and actual local native events.
 
 ## State and event integration
 
