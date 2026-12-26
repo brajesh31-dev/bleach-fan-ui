@@ -20,7 +20,11 @@ TEST_ONLY=scroll-tags node tools/test-components.cjs
 TEST_ONLY=scroll-tags node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/scroll-tags.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/scroll-tags.webp` decodes in the illustrated source; the new v0.1.1 code-only preview omits HTML and all artwork, including neutral SVG placeholders. Test compatible authorized consumer markup rather than expecting an illustrated standalone page from the new archive.
+
+## Actual state diagnostic
+
+Add duplicate leaves Set intact and writes Tag already attached. A later accepted add or removal does not clear that status, so inspect current tag rows/count. Removal then re-add appends to insertion order. Export is scroll-tags.json array of strings in insertion order, pretty-printed plus trailing newline, and disabled when empty. No upload or case metadata.
 
 ## When to report an issue
 
