@@ -19,13 +19,15 @@ npm pack ./calligraphy-card --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-calligraphy-card-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only GitHub Packages command, once the corresponding version is visibly published, is:
+The historical v0.1.0 illustrated source and registry records remain unchanged. The separately proposed v0.1.1 exact code-only artifact is subject to individual eligibility and verification and includes original JS/CSS, vetted existing type-only declarations and required package metadata/license/notices, not the host HTML, raster/neutral artwork, illustrated examples or source presentation assets. Supply compatible independently authorized same-origin markup and decoration. Planned subpaths are browser script `.` or `./script.js`, CSS `./style.css` and type-only declarations `./types`; umbrella equivalents `./calligraphy-card`, `./calligraphy-card/style.css`, `./calligraphy-card/types`. No runtime class or mount API is exported, and the browser JS must not execute at Node import time. Public npm submission remains deferred; new publication is not asserted.
+
+Only after the exact eligible v0.1.1 artifact is visibly published and the appropriate registry access is available, use:
 
 ```sh
-npm install @brajesh31-dev/bleach-calligraphy-card@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bleach-calligraphy-card@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Illustrated source and independently reviewed software distributions have distinct rights boundaries. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
 
 ## Detailed reference
 
