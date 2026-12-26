@@ -22,20 +22,26 @@ Keep a titled iframe and allow scrolling if host content needs it. The surroundi
 
 ## Option B: install the package
 
-Build an illustrated archive from a clone, then install it in an existing npm project (replace the path to the archive with its actual location):
+Build a historical illustrated local source archive from a clone (not the v0.1.1 code-only preview), then install it in an existing npm project (replace the path to the archive with its actual location):
 
 ```sh
 npm pack ./courtyard-tea-tray --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-courtyard-tea-tray-0.1.0.tgz --ignore-scripts
 ```
 
-For the public code-only GitHub Packages distribution, authenticate to GitHub's registry as described in [installation](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) and check that version 0.1.0 is actually published before use:
+### Separate v0.1.1 software-only preview
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 code-only preview includes exact eligible original JS/CSS, existing vetted type-only DOM declarations, package metadata and original-software notices. It excludes HTML, all artwork, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized native markup; types are declarations, not exported runtime APIs.
+
+After actual verified v0.1.1 availability and registry authentication, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/bleach-courtyard-tea-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bleach-courtyard-tea-tray@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The installed package is not a JavaScript module with a supported import API: serve or copy the complete package-relative runtime directory, including its own artwork/fallback and styles. Illustrated source does not convey an anime-art license. The staged distribution replaces WebP art with neutral original geometric SVG decoration.
+This is not a claim of current v0.1.1 publication. Public npm preparation is separate and actual npmjs.org submission is deferred.
+
+The illustrated source still uses companion HTML/JS/CSS and original art. Its immediately invoked script expects a compatible document, not a module with an import API, custom element, runtime exports or custom events. A separate eligible code-only package provides no source HTML or artwork; supply appropriately authorized markup and preserve the actual native events and selectors.
 
 ## State and event integration
 
