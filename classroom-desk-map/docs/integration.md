@@ -29,9 +29,9 @@ npm pack ./classroom-desk-map --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-classroom-desk-map-0.1.0.tgz --ignore-scripts
 ```
 
-The historical v0.1.0 illustrated source and registry records remain unchanged. The separately proposed v0.1.1 exact code-only artifact is subject to individual eligibility and verification and includes original JS/CSS, vetted existing type-only declarations and required package metadata/license/notices, not the host HTML, raster/neutral artwork, illustrated examples or source presentation assets. Supply compatible independently authorized same-origin markup and decoration. Planned subpaths are browser script `.` or `./script.js`, CSS `./style.css` and type-only declarations `./types`; umbrella equivalents `./classroom-desk-map`, `./classroom-desk-map/style.css`, `./classroom-desk-map/types`. No runtime class or mount API is exported, and the browser JS must not execute at Node import time. Public npm submission remains deferred; new publication is not asserted.
+The historical v0.1.0 illustrated source and registry records remain unchanged. The separately verified v0.1.1 exact code-only artifact is individually audited and verified and includes original JS/CSS, vetted existing type-only declarations and required package metadata/license/notices, not the host HTML, raster/neutral artwork, illustrated examples or source presentation assets. Supply compatible independently authorized same-origin markup and decoration. Verified subpaths are browser script `.` or `./script.js`, CSS `./style.css` and type-only declarations `./types`; umbrella equivalents `./classroom-desk-map`, `./classroom-desk-map/style.css`, `./classroom-desk-map/types`. No runtime class or mount API is exported, and the browser JS must not execute at Node import time. Public npm submission remains deferred; GitHub Packages v0.1.1 publication is verified.
 
-Only after the exact eligible v0.1.1 artifact is visibly published and the appropriate registry access is available, use:
+The exact eligible v0.1.1 artifact is visibly published on GitHub Packages; with appropriate registry access, use:
 
 ```sh
 npm install @brajesh31-dev/bleach-classroom-desk-map@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
