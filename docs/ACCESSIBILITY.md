@@ -28,7 +28,7 @@ A browser action that sets a value programmatically is not proof that all keyboa
 
 Many panels allow user-selected colors. Contrast of arbitrary hex choices against paper, ink or ivory cannot be prevalidated by three responsive tests. For a new theme, check both normal and focus states, selected/disabled actions, summary text, and meaningful data labels. Don't rely only on red/green or lavender/vermilion distinctions; e.g. courtyard tokens have named empty/color states, while Ink Swatches prints hex text and opacity summary.
 
-Decorative imagery contributes atmosphere, while the actual controls expose behavior without requiring character recognition. The neutral code-only SVG is deliberately different artwork but the native interactions should remain reachable. Keep meaningful image alternatives when artwork is present, and avoid substituting an image for text labels or actual clickable elements.
+Decorative imagery contributes atmosphere, while the actual controls expose behavior without requiring character recognition. The historical v0.1.0 neutral SVG was deliberately different artwork but the native interactions should remain reachable. Keep meaningful image alternatives when artwork is present, and avoid substituting an image for text labels or actual clickable elements.
 
 ## Reporting a defect
 
