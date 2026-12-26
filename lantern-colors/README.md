@@ -21,15 +21,15 @@ npm install --offline ./brajesh31-dev-bleach-lantern-colors-0.1.0.tgz --ignore-s
 
 ### Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 code-only preview includes exact eligible original JS/CSS, existing vetted type-only DOM declarations, package metadata and original-software notices. It excludes HTML, all artwork, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized native markup; types are declarations, not exported runtime APIs.
+Historical v0.1.0 source and release/package records remain unchanged. The separate verified v0.1.1 code-only preview includes exact eligible original JS/CSS, existing vetted type-only DOM declarations, package metadata and original-software notices. It excludes HTML, all artwork, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized native markup; types are declarations, not exported runtime APIs.
 
-After actual verified v0.1.1 availability and registry authentication, the conditional command is:
+The verified v0.1.1 GitHub Packages install command, after registry authentication, is:
 
 ```sh
 npm install @brajesh31-dev/bleach-lantern-colors@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is not a claim of current v0.1.1 publication. Public npm preparation is separate and actual npmjs.org submission is deferred.
+GitHub Packages v0.1.1 publication is verified. Public npm preparation is separate and actual npmjs.org submission is deferred.
 
 See [integration](docs/integration.md) for actual iframe and source-folder requirements, and the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) for registry authentication.
 
