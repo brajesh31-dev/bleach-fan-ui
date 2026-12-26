@@ -1,17 +1,17 @@
 # Release preservation and deferred candidate gates
 
-The existing historical v0.1.0 package/release edition used neutral geometric artwork and HTML. Keep earlier artifacts, package versions and tags intact. Proposed v0.1.1 is a separate original-code-only candidate; no new publication has been verified and actual npm staging/submission remains deferred.
+The existing historical v0.1.0 package/release edition used neutral geometric artwork and HTML. Keep earlier artifacts, package versions and tags intact. Verified v0.1.1 is a separate verified original-code-only GitHub edition; actual public npm staging/submission remains deferred.
 
-## Proposed artifact scope
+## Verified artifact scope
 
 - Preserve all 25 source controls and 26 existing source illustrations.
 - Hold Archive Curator (named character identities and CSS artwork atlas) and School Attendance (named character records) source-only.
-- The remaining 23 technical candidates plus umbrella, 24 candidate artifacts, require exact review.
+- The remaining 23 controls plus umbrella, 24 GitHub artifacts, passed exact review.
 - Include approved original runtime JS/CSS, audited existing type-only declarations, code-focused docs/license and necessary metadata.
 - No component HTML, gallery, original/neutral art, examples or held runtime code in candidate.
-- Actual npm staging, registry polling, login, submission and new release operations are deferred.
+- Public npm staging, registry polling, login and submission remain deferred.
 
-The legacy neutral stage and publisher belong to historical v0.1.0, not evidence for the proposed candidate. Do not dispatch older publication routines, overwrite versions or use artwork substitution to bypass held scope. Offline compatible scope variants validate local archives only; no registry operation is implied.
+The legacy neutral stage and publisher belong to historical v0.1.0, not evidence for the verified edition. Do not dispatch older publication routines, overwrite versions or use artwork substitution to bypass held scope. Offline compatible scope variants validate local archives only; no registry operation is implied.
 
 ## Verification preflight
 
@@ -35,3 +35,7 @@ See [packages](PACKAGES.md), [testing](TESTING.md), [workflow runbook](WORKFLOW_
 ## Exact-source GitHub preview
 
 The revised manual GitHub-only release workflow requires the exact verified main SHA and successful source, installed-package and gallery checks, with actual CodeQL review before publication. It may publish the 23 eligible original-code individual components and umbrella, each with a named v0.1.1 preview, exact archive, evidence JSON and SHA-256 checksum. The two art/name-dependent controls stay source-only in this new edition; historical v0.1.0 versions and umbrella release are preserved. No public npm submission takes place.
+
+## Verified publication
+
+[Distribution inventory](STAGING-INVENTORY.md) records exact public package histories and release attachments.
