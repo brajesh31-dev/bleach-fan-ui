@@ -20,7 +20,7 @@ TEST_ONLY=school-attendance node tools/test-components.cjs
 TEST_ONLY=school-attendance node tools/test-examples.cjs
 ```
 
-The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/school-attendance.webp` decodes in the illustrated source; a neutral code-only SVG fallback is intentional in the distributable edition.
+The latter two use the installed version-locked Playwright runtime described in [testing](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/TESTING.md). These commands run the real scenario and embedding check at three widths, not a visual snapshot alone. If the issue affects artwork, check that `assets/school-attendance.webp` decodes in the illustrated source; this component is held from proposed v0.1.1 distribution because the runtime itself contains franchise character names.
 
 ## When to report an issue
 
