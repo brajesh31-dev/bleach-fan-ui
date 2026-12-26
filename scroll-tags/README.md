@@ -4,7 +4,7 @@
 
 Apply one or more distinct category tags to an imaginary archive case and export the tag list. This independent interactive panel uses browser-native controls and a local visual model; there is no framework, external service or account requirement.
 
-**Category:** Archive · **Version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/scroll-tags/) · [Runnable worked example](examples/index.html)
+**Category:** Archive · **Source version:** 0.1.0 · [Live panel](https://brajesh31-dev.github.io/bleach-fan-ui/scroll-tags/) · [Runnable worked example](examples/index.html)
 
 ## Start here
 
@@ -12,20 +12,30 @@ Open [the standalone component](index.html) and follow the [worked scenario](doc
 
 ## Install or embed
 
-From the collection checkout:
+From the collection checkout, for the historical illustrated local source archive (not the v0.1.1 code-only preview):
 
 ```sh
 npm pack ./scroll-tags --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bleach-scroll-tags-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only GitHub Packages command, once the corresponding version is visibly published, is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 code-only preview includes exact eligible original JS/CSS, existing vetted type-only DOM declarations, package metadata and original-software notices. It excludes HTML, all artwork, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized native markup; types are declarations, not exported runtime APIs.
+
+After actual verified v0.1.1 availability and registry authentication, the conditional command is:
 
 ```sh
-npm install @brajesh31-dev/bleach-scroll-tags@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bleach-scroll-tags@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-See [integration](docs/integration.md) for an actual iframe snippet and asset/folder requirements. Source fan illustrations are excluded from the code-only software package. GitHub registry authentication details are in the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md).
+This is not a claim of current v0.1.1 publication. Public npm preparation is separate and actual npmjs.org submission is deferred.
+
+See [integration](docs/integration.md) for actual iframe and source-folder requirements, and the [collection installer guide](https://github.com/brajesh31-dev/bleach-fan-ui/blob/main/docs/INSTALLATION.md) for registry authentication.
+
+### Actual model boundary
+
+Add duplicate leaves Set intact and writes Tag already attached. A later accepted add or removal does not clear that status, so inspect current tag rows/count. Removal then re-add appends to insertion order. Export is scroll-tags.json array of strings in insertion order, pretty-printed plus trailing newline, and disabled when empty. No upload or case metadata.
 
 ## Detailed reference
 
