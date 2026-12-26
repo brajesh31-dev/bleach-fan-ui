@@ -1,45 +1,32 @@
-# Package editions
+# Package editions and original-code boundaries
 
-| Edition | Where | Contains art? | Intended use |
-| --- | --- | --- | --- |
-| Illustrated source | Repository / Pages / local npm pack | Original unofficial WebP with rights notice | Browse or run local fan project |
-| GitHub Packages | GitHub's npm registry, scoped to brajesh31-dev | Neutral original geometric SVG, no fan WebPs | Reuse original software |
-| GitHub Release | Release assets | Code-only archives and checksum manifest | Offline download |
+The existing repository contains 25 independent source chapters, 26 HTML documents including the gallery and 26 fan-inspired WebP assets. Its private source manifests protect artwork-bearing folders from accidental registry publication.
 
-Raw source manifests are private to prevent accidental direct publish. Staging creates a separate directory, removes fan WebP files, replaces artwork references with neutral vector decoration and creates explicit GitHub-only publishConfig metadata. It does not alter or relicense the illustrated source. Gallery, workflows and tests remain independently reviewable.
+| Edition | Status | Archive boundary |
+|---|---|---|
+| Illustrated source | Existing native source/gallery | Complete chapter HTML, CSS, JavaScript, local illustrations, examples and developer aid files. Artwork is not included in MIT original-code grant. |
+| Historical v0.1.0 | Preserve earlier release/package versions | Historical neutral geometric artwork and HTML archive design, not proposed v0.1.1. |
+| Proposed v0.1.1 | Deferred, no new publication verified | 23 candidate original JS/CSS runtimes, audited existing type-only declarations and approved code-focused docs/license/metadata; no HTML, art, neutral replacements or examples. |
+| Source-only holds | Archive Curator and School Attendance | Curator pairs named character identities with artwork CSS atlas; Attendance contains named character records. Preserve exact existing source, not candidate artifacts. |
 
-Never run `npm publish` from the illustrated source. Only the maintainer's manually dispatched, tested GitHub Packages workflow publishes staged archives; it does not target npmjs.org. GitHub's default package visibility and repository access must be checked after first publication.
+The 23 technical candidates plus umbrella (24 candidate artifacts) require exact path review. The full 25-control illustrated gallery remains intact. Do not substitute neutral artwork or move held code into the umbrella to work around scope. Historical package and release versions must remain immutable.
 
-**Billing and visibility:** the first personal-account package defaults to private; repository association does not automatically make the package public. Check available private-package storage/transfer quota before dispatch and verify package visibility after publication. Making a package public cannot be undone. Review the [official visibility guidance](https://docs.github.com/en/packages/learn-github-packages/configuring-a-packages-access-control-and-visibility) and [billing guidance](https://docs.github.com/en/billing/concepts/product-billing/github-packages). The project does not authorize charges.
+## Source and proposed candidate boundaries
 
-## What's in the umbrella versus standalone package
+The old stage-code-packages.cjs and publisher script belong to historical neutral-edition verification. Their full markup/artwork archive layout does not match proposed v0.1.1. Legacy offline source packs include local illustration assets and examples, for local inspection only; do not upload them. Automatic GitHub tag source snapshots may likewise include existing artwork.
 
-The umbrella source manifest lists the gallery, all 25 component directories, cover and shared developer documentation. A single component manifest has its own entry page, stylesheet, script, asset, license, readme, metadata/contracts/types and integration examples/tests. The packages are independently useful: there is no runtime dependency on the umbrella package. A component can be loaded directly in a static browser without importing the gallery.
+For the deferred original-code-only candidate review exact original JS/CSS files, existing declaration bytes and valid original-code documents/license and necessary packaging metadata. Exclude component HTML, gallery, original images, replacement SVGs, examples, named-character held runtimes and any unapproved content. Runtime creation of original decorative SVG geometry is distinct from packaging an SVG artwork file, and does not grant rights in other visual material.
 
-A source clone also contains tools and GitHub workflows needed for maintainer verification. The staged publishable distribution removes root developer scripts because the source toolchain is not a supported runtime dependency of an installed package.
+## Consumer contract verification
 
-## Why the code-only stage is separate
+When separately authorized, build only an explicit reviewed allowlist. Compare exact digest/manifest identity and install the actual local archive into a clean consumer offline with lifecycle scripts disabled. A host must provide compatible native markup and own appropriately licensed visuals; existing IIFEs require expected DOM IDs and have no mounting or framework import API. Use separate authorized source markup/art test fixtures outside the package. Test that browser actually loads installed JS/CSS from exact path and exact original bytes, compare native output and declarations, and reject runtime fallback to the source checkout.
 
-`tools/stage-code-packages.cjs` builds in a separate empty destination. It walks allowlisted paths, declines symlinks/unexpected materials, substitutes original neutral SVG geometry for WebPs and rewrites relative artwork references in text files. It rewrites staged manifests for the GitHub npm registry and removes their private guard only inside the stage. The original illustrated source files stay unchanged.
+## No new registry operations
 
-For verification, the script packs the umbrella plus 25 independent archives with explicit offline and ignore-scripts flags; each installs in a fresh temporary folder with an isolated npm cache. It checks expected HTML/CSS/JS/asset/license paths and rejects WebP/secret/git/node_modules paths in the resulting code-only archive. Each resulting archive receives SHA256 and SHA512 integrity metadata; the artifact manifest is an evidence record, not merely a list of package names.
+Actual npm staging, registry login/polling, submission and release actions remain deferred. Offline compatible scope variants are local preparation/verification only, not publication. Proposed package names are candidate identities, not endpoints proven available. Do not invoke historical publisher, overwrite earlier versions, change package visibility or incur costs without separate approval. A later authorized publication requires exact artifact and destination, real source/installed verification and independent remote confirmation.
 
-## Local package candidate (no registry write)
+Read [installation](INSTALLATION.md), [release](RELEASE.md), [testing](TESTING.md) and [notice](../NOTICE.md).
 
-From the repository checkout, select a new staging directory. A preexisting nonempty destination is rejected:
+## Exact-source archive preparation
 
-```sh
-node tools/stage-code-packages.cjs /tmp/bleach-code-only-candidate
-cd /tmp/bleach-code-only-candidate/archives
-sha256sum -c SHA256SUMS
-```
-
-Inspect the code-only archive contents with `tar -tzf` and install one locally with explicit offline/ignore-scripts. Run the browser tests against the staged component/gallery and examples by pointing COMPONENT_ROOT, GALLERY_ROOT and EXAMPLE_ROOT to the sibling staged directory. This verifies runtime functionality after art substitution and package metadata changes, rather than assuming these changes are harmless.
-
-## Public GitHub Packages are not the public npm registry
-
-The publish script requires CI identity, main ref and the workflow token, and fixes the registry to https://npm.pkg.github.com. It checks each candidate's SHA512 and verifies the existing named version before publishing. An existing exact integrity match may be skipped; a conflicting existing version stops the operation rather than overwriting it. Authentication or other lookup failure is not treated as proof that a package is absent.
-
-The project owner has chosen public code-only packages; initial GitHub package visibility still needs to be checked. Public visibility is a separate site setting and may not be reversible. The provider's included storage/transfer allowance must be rechecked before dispatch; nothing here authorizes payment or new billing commitments. No anime art redistribution rights are granted; the original public repository and illustrated Pages links are distinct from the original-code-only package contents.
-
-[Installation](INSTALLATION.md) covers consumer authentication and static usage. [Release](RELEASE.md) covers tagging and integrity checks. Do not equate a candidate manifest with an actual published version.
+The [source audit](../tools/source-audit.json) identifies the 23 individually eligible original JS/CSS controls, their original audited type-only declarations and the two source-only holds. Run `node tools/build-bleach-code-packages.mjs --source . --output /tmp/bleach-code-only` against an empty destination then `node tools/verify-bleach-code-packages.mjs --source . --output /tmp/bleach-code-only`. All 72 three-scope archives installed offline, with 414 original source/type byte comparisons, 624 resolved package exports, and 147 deterministic replay files verified. Source HTML, artwork, media, neutral replacements and examples are excluded. Public npm submission remains deferred; historical v0.1.0 is preserved.
