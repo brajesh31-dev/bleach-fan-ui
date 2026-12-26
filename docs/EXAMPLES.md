@@ -43,7 +43,7 @@ The installed examples intentionally use a fixed local sample with ordinary inpu
 
 - Source example: real iframe and local scenario, result text exact, image decode, width check, no HTTP/page errors, and reloading restores the harness's run capability.
 - Built Pages: the same test-examples runner can point to an explicitly built artifact using EXAMPLE_ROOT; this checks that all example runtime and scenario files actually got copied.
-- Code-only stage: point EXAMPLE_ROOT to its staged directory after package staging; neutral SVG should decode and the same interactions must succeed.
+- Historical neutral stage example checks belong to v0.1.0. Proposed v0.1.1 contains no examples or HTML; use authorized source fixtures separately and load actual installed JS/CSS bytes for any future approved consumer verification.
 - Manual review: run samples with real keyboard interactions, assess focus after dynamic updates, and compare output without art. A programmatic event is not a complete keyboard test.
 
 Use [test recipes](TESTING.md) for commands and [API reference](API_REFERENCE.md) for the precise fixture contract and actual state-pattern examples.
