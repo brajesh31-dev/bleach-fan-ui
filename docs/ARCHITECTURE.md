@@ -4,7 +4,7 @@ The root gallery builds cards from its chapter catalog, filters by category/sear
 
 The independent component manifest points to DOM contracts, design tokens, example and browser test. The root catalog indexes them. Per-component fixture/contract checks catch mismatched IDs, package names, paths and expected state. The browser runner loads each scenario and checks actual control transitions. Examples load a local fixture, interact with native controls and compare output text; they are not replacements for the deeper scenario tests.
 
-Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Release staging is separate and substitutes neutral decoration before packing code-only archives.
+Development-only dependencies are version and integrity locked under tools/test-runtime. Pages assembly copies runtime HTML, CSS, JS, art and executable examples. Historical v0.1.0 staging substituted neutral decoration; proposed v0.1.1 excludes all markup/art, examples and held runtime.
 
 See [testing](TESTING.md) and [package editions](PACKAGES.md).
 
@@ -38,7 +38,7 @@ The fixture runner acts through the real native elements in the iframe. It does 
 
 The Pages build copies the root HTML/CSS/JS, cover, catalog and eight runtime/example paths per component. For 25 components this is 205 files, including 51 HTML documents and 26 WebP images. Developer docs, workflows, tests and package fixtures do not have to be uploaded to serve the gallery. GitHub's repository view is the source of the expanded documentation.
 
-The code-only package projection instead copies allowlisted source paths into a new staging directory, replaces WebP files with neutral original SVG decoration, rewrites asset references, removes private from staged package manifests and applies GitHub-only publishConfig. Illustrated source stays private to npm publication as a guard; its Git repository remains public. Separate archive installs and browser runs verify the staged code still functions with neutral decoration.
+Historical v0.1.0 projected source onto a different neutral HTML/art layout. Proposed separate v0.1.1 is exact reviewed original JS/CSS plus existing declaration/code docs/license/metadata only, no markup/art/examples, Archive Curator and School Attendance held. Installed consumer tests must verify exact runtime paths/bytes using authorized source markup as a separate fixture; no source fallback.
 
 ## Change impact checklist
 
